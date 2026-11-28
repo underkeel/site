@@ -1,0 +1,635 @@
+{
+ "schema": 1,
+ "slug": "changes-2026-11-b",
+ "url": "https://underkeel.xyz/notes/changes-2026-11-b.html",
+ "title": "A $1M wstETH sale went from 0.07% to 63.7% when Fluid paused swaps",
+ "kind": "changes",
+ "snapshot": "2026-11-28T06:22Z",
+ "data_sha256": "6b5a954f",
+ "commit": "b2d5456",
+ "method": "Clearance v3",
+ "published": "2026-11-28T18:22:48Z",
+ "numbers": [
+  {
+   "id": "window",
+   "what": "The snapshots of this review: from the one the first review froze at to the latest",
+   "text": [
+    "at the last review"
+   ],
+   "value": [
+    "2026-11-20T06:22:53Z",
+    "2026-11-28T06:22:51Z"
+   ],
+   "at": "2026-11-28T06:22Z",
+   "source": "every version of data/exit-depth.json from commit a72e8e8 (2026-11-20T06:22Z) to b2d5456 (2026-11-28T06:22Z), github.com/underkeel/site"
+  },
+  {
+   "id": "snapshot_before",
+   "what": "The last snapshot before the pause",
+   "text": [
+    "On the evening of 26 November",
+    "26 Nov 18:23"
+   ],
+   "value": "2026-11-26T18:23:05Z",
+   "at": "2026-11-26T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-26T18:23Z (commit 3cdd412 of github.com/underkeel/site)"
+  },
+  {
+   "id": "snapshot_after",
+   "what": "The first snapshot after the pause, 5 h 59 min after the one before it (2026-11-26T18:23:05Z, 18:23 UTC: 'the evening of 26 November')",
+   "text": [
+    "Six hours later"
+   ],
+   "value": "2026-11-27T00:22:52Z",
+   "at": "2026-11-27T00:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-27T00:22Z (commit 310a732 of github.com/underkeel/site)"
+  },
+  {
+   "id": "snapshot_frozen",
+   "what": "The snapshot all figures are frozen at",
+   "text": [
+    "28 Nov 06:22",
+    "the latest snapshot"
+   ],
+   "value": "2026-11-28T06:22:51Z",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "sizes",
+   "what": "Sale sizes the site measures",
+   "text": [
+    "$1M",
+    "$200k",
+    "$25k"
+   ],
+   "value": [
+    25000,
+    200000,
+    1000000
+   ],
+   "unit": "USD",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wst_weth_lltv",
+   "what": "wstETH collateral, WETH loan, LLTV 94.5% and 96.5%",
+   "text": [
+    "wstETH/WETH 94.5%",
+    "wstETH/WETH 94.5% and 96.5%"
+   ],
+   "value": [
+    0.945,
+    0.965
+   ],
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wst_usdc_eurc_lltv",
+   "what": "wstETH collateral, USDC and EURC loans, LLTV 86%",
+   "text": [
+    "wstETH/USDC 86%",
+    "wstETH/EURC 86%"
+   ],
+   "value": 0.86,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "weeth_lltv",
+   "what": "weETH collateral, WETH loan, LLTV 94.5% and 91.5%",
+   "text": [
+    "weETH/WETH 94.5% and 91.5%"
+   ],
+   "value": [
+    0.945,
+    0.915
+   ],
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "be_945",
+   "what": "Break-even exit cost at LLTV 94.5%: 1 - 1/(1 + bonus)",
+   "text": [
+    "is 1.65%",
+    "1.65%, 1.05%",
+    "1.65%, 2.55%"
+   ],
+   "value": 0.0165,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "be_965",
+   "what": "Break-even exit cost at LLTV 96.5%",
+   "text": [
+    "1.65%, 1.05%"
+   ],
+   "value": 0.0105,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "be_86",
+   "what": "Break-even exit cost at LLTV 86%",
+   "text": [
+    "4.20%"
+   ],
+   "value": 0.042,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "be_915",
+   "what": "Break-even exit cost at LLTV 91.5% (weETH/WETH and USDe/USDC)",
+   "text": [
+    "1.65%, 2.55%",
+    "against 2.55%"
+   ],
+   "value": 0.0255,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wst_1m_before",
+   "what": "$1M wstETH -> WETH, exit cost, last snapshot before the pause (wstETH/WETH 94.5% and 96.5%: one route)",
+   "text": [
+    "from 0.07% to 63.7%",
+    "cost 0.07%",
+    "0.07%"
+   ],
+   "value": 0.000734,
+   "unit": "share",
+   "at": "2026-11-26T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-26T18:23Z (commit 3cdd412 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wst_1m_after",
+   "what": "$1M wstETH -> WETH, exit cost, first snapshot after the pause",
+   "text": [
+    "from 0.07% to 63.7%",
+    "it cost 63.7%"
+   ],
+   "value": 0.637437,
+   "unit": "share",
+   "at": "2026-11-27T00:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-27T00:22Z (commit 310a732 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wst_1m_frozen",
+   "what": "$1M wstETH -> WETH, exit cost",
+   "text": [
+    "and 62.62% at the latest snapshot",
+    "62.62%"
+   ],
+   "value": 0.626194,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wst_200k_before",
+   "what": "$200k wstETH -> WETH, exit cost before the pause",
+   "text": [
+    "0.04%"
+   ],
+   "value": 0.000418,
+   "unit": "share",
+   "at": "2026-11-26T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-26T18:23Z (commit 3cdd412 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wst_200k_frozen",
+   "what": "$200k wstETH -> WETH, exit cost",
+   "text": [
+    "Now a $200k sale costs 3.40%",
+    "3.40%"
+   ],
+   "value": 0.034004,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wusdc_200k_before",
+   "what": "wstETH/USDC 86%, $200k, before the pause",
+   "text": [
+    "0.10%"
+   ],
+   "value": 0.000988,
+   "unit": "share",
+   "at": "2026-11-26T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-26T18:23Z (commit 3cdd412 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wusdc_200k_frozen",
+   "what": "wstETH/USDC 86%, $200k",
+   "text": [
+    "4.55%"
+   ],
+   "value": 0.045494,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wusdc_1m_before",
+   "what": "wstETH/USDC 86%, $1M, before the pause",
+   "text": [
+    "0.16%"
+   ],
+   "value": 0.001625,
+   "unit": "share",
+   "at": "2026-11-26T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-26T18:23Z (commit 3cdd412 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wusdc_1m_frozen",
+   "what": "wstETH/USDC 86%, $1M",
+   "text": [
+    "65.83%"
+   ],
+   "value": 0.658267,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "weur_200k_before",
+   "what": "wstETH/EURC 86%, $200k, before the pause",
+   "text": [
+    "0.18%"
+   ],
+   "value": 0.001798,
+   "unit": "share",
+   "at": "2026-11-26T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-26T18:23Z (commit 3cdd412 of github.com/underkeel/site)"
+  },
+  {
+   "id": "weur_200k_frozen",
+   "what": "wstETH/EURC 86%, $200k",
+   "text": [
+    "7.59%"
+   ],
+   "value": 0.07588,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "weur_1m_before",
+   "what": "wstETH/EURC 86%, $1M, before the pause",
+   "text": [
+    "2.72%"
+   ],
+   "value": 0.027202,
+   "unit": "share",
+   "at": "2026-11-26T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-26T18:23Z (commit 3cdd412 of github.com/underkeel/site)"
+  },
+  {
+   "id": "weur_1m_frozen",
+   "what": "wstETH/EURC 86%, $1M",
+   "text": [
+    "66.02%"
+   ],
+   "value": 0.66024,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wee_200k_before",
+   "what": "weETH -> WETH, $200k, before the pause (both weETH/WETH markets: one route)",
+   "text": [
+    "0.02%"
+   ],
+   "value": 0.000198,
+   "unit": "share",
+   "at": "2026-11-26T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-26T18:23Z (commit 3cdd412 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wee_200k_frozen",
+   "what": "weETH -> WETH, $200k",
+   "text": [
+    "9.15%"
+   ],
+   "value": 0.091535,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wee_1m_before",
+   "what": "weETH -> WETH, $1M, before the pause",
+   "text": [
+    "0.06%"
+   ],
+   "value": 0.000644,
+   "unit": "share",
+   "at": "2026-11-26T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-26T18:23Z (commit 3cdd412 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wee_1m_frozen",
+   "what": "weETH -> WETH, $1M",
+   "text": [
+    "61.27%"
+   ],
+   "value": 0.61275,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "six_borrowed",
+   "what": "Borrowed in the six markets that sold through Fluid's pools",
+   "text": [
+    "$7.7M borrowed"
+   ],
+   "value": 7688991.07,
+   "unit": "USD",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "pause_at",
+   "what": "Block time of the first block in which Fluid's wstETH/ETH pool on Base answers a swap with error 51043 (DexT1__SwapAndArbitragePaused)",
+   "text": [
+    "at 20:23 UTC",
+    "26 November"
+   ],
+   "value": "2026-11-26T20:23:39Z",
+   "at": "2026-11-26T20:23Z",
+   "source": "Fluid's DEX pools on Base, read with eth_call through the public node mainnet.base.org: DexReservesResolver getAllPools and getPoolReserves, and each pool's swapIn estimate (a call that only returns the result or the error)"
+  },
+  {
+   "id": "paused_pools",
+   "what": "Fluid pools on Base whose swaps were paused in that block (FLUID/ETH, USDai/USDC, ezETH/ETH, rsETH/ETH, sUSDai/USDC, syrupUSDC/USDC, weETH/ETH, wstETH/ETH, yoBTC/cbBTC, yoETH/ETH, yoUSD/USDC); paused before 14 Nov: EURC/USDC, USDC/wstUSR, USDe/GHO, USDe/USDC, sUSDS/wstETH, sUSDe/USDC; never initialized: sUSDe/GHO",
+   "text": [
+    "11 of its pools on Base",
+    "Its other seven pools on Base were already paused or never opened"
+   ],
+   "value": 11,
+   "unit": "pools",
+   "at": "2026-11-26T20:23Z",
+   "source": "Fluid's DEX pools on Base, read with eth_call through the public node mainnet.base.org: DexReservesResolver getAllPools and getPoolReserves, and each pool's swapIn estimate (a call that only returns the result or the error)"
+  },
+  {
+   "id": "first_site_snapshot",
+   "what": "The site's snapshots before the pause: the first published one (2026-11-14T21:23Z) to the last before the pause (2026-11-26T18:23Z), 49 in all",
+   "text": [
+    "In every snapshot from 14 November to the pause"
+   ],
+   "value": [
+    "2026-11-14T21:23:11Z",
+    "2026-11-26T18:23:05Z"
+   ],
+   "at": "2026-11-14T21:23Z",
+   "source": "every version of data/exit-depth.json from the site's first snapshot (2026-11-14T21:23Z, commit a772784) to 2026-11-26T18:23Z (commit 3cdd412), github.com/underkeel/site"
+  },
+  {
+   "id": "fluid_share",
+   "what": "Fluid's share of the $1M wstETH route in each of the 49 snapshots from the site's first to the last before the pause: smallest and largest",
+   "text": [
+    "carried three-quarters or more of the $1M wstETH route"
+   ],
+   "value": [
+    0.7676,
+    1.0
+   ],
+   "unit": "share",
+   "at": "2026-11-26T18:23Z",
+   "source": "every version of data/exit-depth.json from the site's first snapshot (2026-11-14T21:23Z, commit a772784) to 2026-11-26T18:23Z (commit 3cdd412), github.com/underkeel/site"
+  },
+  {
+   "id": "pool_eth",
+   "what": "Deposits (collateral-side real reserves) of Fluid's wstETH/ETH pool on Base, in the block before the pause and at the frozen snapshot: 158.955313 / 158.955650 wstETH and 381.879035 / 381.893259 ETH (value: the ETH side); weETH/ETH pool, ETH side: 560.466029 / 560.486906; the differences are accrued interest",
+   "text": [
+    "Both held the same deposits in the block before the pause and at the latest snapshot, give or take interest"
+   ],
+   "value": [
+    381.879035,
+    381.893259
+   ],
+   "unit": "ETH",
+   "at": "2026-11-28T06:22Z",
+   "source": "Fluid's DEX pools on Base, read with eth_call through the public node mainnet.base.org: DexReservesResolver getAllPools and getPoolReserves, and each pool's swapIn estimate (a call that only returns the result or the error)"
+  },
+  {
+   "id": "paused_answer",
+   "what": "Error the wstETH/ETH pool answers to every swap estimate tried (eth_call swapIn for 0.001, 1 and 100 wstETH) after the pause: 51043, DexT1__SwapAndArbitragePaused",
+   "text": [
+    "Every swap quote I asked the wstETH/ETH pool for",
+    "swap and arbitrage paused"
+   ],
+   "value": 51043,
+   "at": "2026-11-28T06:22Z",
+   "source": "Fluid's DEX pools on Base, read with eth_call through the public node mainnet.base.org: DexReservesResolver getAllPools and getPoolReserves, and each pool's swapIn estimate (a call that only returns the result or the error)"
+  },
+  {
+   "id": "count_range",
+   "what": "Markets that lose money on a single liquidation at some size (website.metrics.breakdown, group loss) in the 34 snapshots of this review: smallest and largest",
+   "text": [
+    "that count ran from 10 to 18"
+   ],
+   "value": [
+    10,
+    18
+   ],
+   "unit": "markets",
+   "at": "2026-11-28T06:22Z",
+   "source": "every version of data/exit-depth.json from commit a72e8e8 (2026-11-20T06:22Z) to b2d5456 (2026-11-28T06:22Z), github.com/underkeel/site"
+  },
+  {
+   "id": "count_step",
+   "what": "The count in the last snapshot before the pause and the first after it; the six markets joined in that step, none left",
+   "text": [
+    "The pause added these six in one step"
+   ],
+   "value": [
+    10,
+    16
+   ],
+   "unit": "markets",
+   "at": "2026-11-27T00:22Z",
+   "source": "every version of data/exit-depth.json from commit a72e8e8 (2026-11-20T06:22Z) to b2d5456 (2026-11-28T06:22Z), github.com/underkeel/site"
+  },
+  {
+   "id": "on_the_line",
+   "what": "Moves in or out of the count between consecutive snapshots: cbHYPE/USDC 62.5% 17, cbXRP/USDC 62.5% 12, of 53 moves in all (6 of them the pause)",
+   "text": [
+    "both at 62.5%"
+   ],
+   "value": 0.625,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "every version of data/exit-depth.json from commit a72e8e8 (2026-11-20T06:22Z) to b2d5456 (2026-11-28T06:22Z), github.com/underkeel/site"
+  },
+  {
+   "id": "cbxrp_borrow",
+   "what": "cbXRP/USDC 62.5% borrowed (between $47.5M and $48.9M in the review's snapshots)",
+   "text": [
+    "The second has $48.6M borrowed"
+   ],
+   "value": 48641817.98,
+   "unit": "USD",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "cbxrp_be",
+   "what": "cbXRP/USDC 62.5% break-even",
+   "text": [
+    "its 11.25% break-even"
+   ],
+   "value": 0.1125,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "cbxrp_clear",
+   "what": "Snapshots in which cbXRP/USDC 62.5% was out of the count (its $1M sale under the break-even), of 34; RFQ makers had 41-60% of the $1M route in each of them; without RFQ quotes the $1M sale cost 16.45% or more in every snapshot",
+   "text": [
+    "in 9 of 34 snapshots",
+    "the liquidation lost money in all 34"
+   ],
+   "value": [
+    9,
+    34
+   ],
+   "unit": "snapshots",
+   "at": "2026-11-28T06:22Z",
+   "source": "every version of data/exit-depth.json from commit a72e8e8 (2026-11-20T06:22Z) to b2d5456 (2026-11-28T06:22Z), github.com/underkeel/site"
+  },
+  {
+   "id": "usde_lltv",
+   "what": "USDe collateral, USDC loan, LLTV 91.5%",
+   "text": [
+    "USDe/USDC 91.5%"
+   ],
+   "value": 0.915,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "usde_borrow",
+   "what": "USDe/USDC 91.5% borrowed: at the first review's snapshot and at the latest; within 0.1% of the latest from 2026-11-24T12:24:06Z (rounds to $50.8M from 2026-11-24T00:23Z)",
+   "text": [
+    "$234.4M at the last review to $50.8M"
+   ],
+   "value": [
+    234350955.83,
+    50775768.59
+   ],
+   "unit": "USD",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-20T06:22Z, data sha256 f703e5a1 (commit a72e8e8 of github.com/underkeel/site); data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "usde_1m",
+   "what": "$1M USDe -> USDC exit cost",
+   "text": [
+    "A $1M USDe sale still costs 39.9%"
+   ],
+   "value": 0.398706,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  },
+  {
+   "id": "liq_30d",
+   "what": "Liquidations in the USDe/USDC pair: none from 2026-10-29 to 2026-11-28 in data/liquidations.json and none since 2026-11-01 in the recorder (MEASURE.md §3.6); wstETH/WETH and weETH/WETH also none in the 30 days",
+   "text": [
+    "with no liquidation in the pair"
+   ],
+   "value": [
+    0,
+    0,
+    0
+   ],
+   "unit": "liquidations",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/liquidations.json of the snapshot 2026-11-28T06:22Z (commit b2d5456 of github.com/underkeel/site): pairs with a liquidation from 2026-10-29 to 2026-11-28"
+  },
+  {
+   "id": "liq_after_pause",
+   "what": "Liquidations in the six markets from the pause to the frozen snapshot",
+   "text": [
+    "No position in the six markets has been liquidated since the pause",
+    "Nobody has paid these costs yet"
+   ],
+   "value": 0,
+   "unit": "liquidations",
+   "at": "2026-11-28T06:22Z",
+   "source": "Morpho Blue Liquidate events on Base, the record behind data/liquidations.json; Morpho public API marketTransactions"
+  },
+  {
+   "id": "liq_window",
+   "what": "Liquidations in the six markets from the window's start (2026-11-20T06:22:53Z) to the pause: count, first and last day, all within 22 h of the window's start (wstETH/USDC 86%: 5, wstETH/EURC 86%: 4)",
+   "text": [
+    "the six had nine liquidations in this review's first day, all in wstETH/USDC and wstETH/EURC"
+   ],
+   "value": [
+    9,
+    "2026-11-20",
+    "2026-11-21"
+   ],
+   "unit": "liquidations",
+   "at": "2026-11-28T06:22Z",
+   "source": "Morpho Blue Liquidate events on Base in the six markets, 2026-11-20T06:22:53Z to the pause (2026-11-26T20:23:39Z)"
+  },
+  {
+   "id": "liq_window_debt",
+   "what": "Debt repaid in those nine liquidations, USD at the time of each",
+   "text": [
+    "with $76k of debt between them"
+   ],
+   "value": 75951.56,
+   "unit": "USD",
+   "at": "2026-11-28T06:22Z",
+   "source": "Morpho Blue Liquidate events on Base in the six markets, 2026-11-20T06:22:53Z to the pause (2026-11-26T20:23:39Z)"
+  },
+  {
+   "id": "liq_window_small",
+   "what": "Of the nine, those that seized less than $25k of collateral (USD at the time); the ninth seized more than $25k",
+   "text": [
+    "Eight of the nine seized less than $25k of collateral"
+   ],
+   "value": [
+    8,
+    9
+   ],
+   "unit": "liquidations",
+   "at": "2026-11-28T06:22Z",
+   "source": "Morpho Blue Liquidate events on Base in the six markets, 2026-11-20T06:22:53Z to the pause (2026-11-26T20:23:39Z)"
+  },
+  {
+   "id": "small_exit_frozen",
+   "what": "$25k wstETH -> USDC and wstETH -> EURC, exit cost on the best route (the site clips a route that returns at or above the oracle value to 0)",
+   "text": [
+    "where the sale still costs nothing"
+   ],
+   "value": [
+    0.0,
+    0.0
+   ],
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z, data sha256 6b5a954f (commit b2d5456 of github.com/underkeel/site)"
+  }
+ ]
+}
