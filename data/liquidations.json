@@ -3,18 +3,18 @@
  "days": 30,
  "since": "2026-10-30",
  "until": "2026-11-29",
- "count": 15938,
- "bonus_usd": 10881228.351375258,
- "auction_bonus_usd": 10196618.935339712,
- "auction_bids_usd": 8205345.101709082,
- "repaid_usd": 220028508.56295788,
+ "count": 15930,
+ "bonus_usd": 10881226.634042187,
+ "auction_bonus_usd": 10196618.913396813,
+ "auction_bids_usd": 8205345.082697897,
+ "repaid_usd": 220028494.6219741,
  "bad_debt_usd": 1.3998115379999998e-05,
  "pairs": [
   {
    "pair": "cbBTC/USDC",
-   "count": 8487,
-   "bonus_usd": 8213371.7622934515,
-   "auction_bonus_usd": 7832659.278764822
+   "count": 8481,
+   "bonus_usd": 8213371.735970371,
+   "auction_bonus_usd": 7832659.256821923
   },
   {
    "pair": "cbXRP/USDC",
@@ -173,15 +173,15 @@
    "auction_bonus_usd": 13.219240750672327
   },
   {
-   "pair": "NVDAc/USDC",
-   "count": 5,
-   "bonus_usd": 5.250560593326193,
-   "auction_bonus_usd": 0.0
-  },
-  {
    "pair": "LBTC/USDC",
    "count": 1,
    "bonus_usd": 3.657028901658961,
+   "auction_bonus_usd": 0.0
+  },
+  {
+   "pair": "NVDAc/USDC",
+   "count": 3,
+   "bonus_usd": 3.5595506006760322,
    "auction_bonus_usd": 0.0
   },
   {
@@ -218,8 +218,8 @@
  "by_day": [
   {
    "day": "2026-10-30",
-   "bonus_usd": 19649.067615818592,
-   "repaid_usd": 448161.0722955069,
+   "bonus_usd": 19647.35028274507,
+   "repaid_usd": 448147.13131172705,
    "bad_debt_usd": 0.0
   },
   {

@@ -1,7 +1,7 @@
 {
  "schema": 3,
- "at": "2026-11-29 12:22 UTC",
- "at_iso": "2026-11-29T12:22:37Z",
+ "at": "2026-11-29 18:22 UTC",
+ "at_iso": "2026-11-29T18:22:30Z",
  "min_borrow_usd": 100000.0,
  "sizes": [
   "25000",
@@ -15,136 +15,146 @@
    "loan": "USDC",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 1412056591.0016174,
+   "borrow_usd": 1413479773.8912227,
    "exit": {
-    "25000": 0.0005735001432964904,
-    "200000": 0.0007446556951378192,
-    "1000000": 0.0014068228784402947
+    "25000": 0.00029447197804077785,
+    "200000": 0.0008880046386308127,
+    "1000000": 0.002054567731607726
    },
    "exit_no_rfq": {
-    "25000": 0.0005735001432964904,
-    "200000": 0.0007104623267858434,
-    "1000000": 0.0008553745944295255
+    "25000": 0.00029447197804077785,
+    "200000": 0.0008880046386308127,
+    "1000000": 0.0
    },
    "venues": {
     "25000": [
      {
       "venue": "hanji",
       "kind": "amm",
-      "share": 1.0
+      "share": 0.7896
+     },
+     {
+      "venue": "kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.1215
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.0631
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.0258
      }
     ],
     "200000": [
      {
       "venue": "hanji",
       "kind": "amm",
-      "share": 0.4453
+      "share": 0.5472
      },
      {
       "venue": "metric-propamm/aero-cl",
       "kind": "maker_pool",
-      "share": 0.2981
+      "share": 0.2
      },
      {
       "venue": "kipseli-prop",
       "kind": "maker_pool",
-      "share": 0.1478
+      "share": 0.16
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.0595
-     },
-     {
-      "venue": "bebop/aero-cl",
-      "kind": "rfq",
-      "share": 0.0257
-     },
-     {
-      "venue": "pancake-v3",
-      "kind": "amm",
-      "share": 0.0237
+      "share": 0.0928
      }
     ],
     "1000000": [
      {
       "venue": "pmm-19/aero-cl",
       "kind": "rfq",
-      "share": 0.4011
+      "share": 0.363
      },
      {
       "venue": "hanji",
       "kind": "amm",
-      "share": 0.1224
-     },
-     {
-      "venue": "native-v2/aero-cl",
-      "kind": "rfq",
-      "share": 0.1075
-     },
-     {
-      "venue": "metric-propamm/aero-cl",
-      "kind": "maker_pool",
-      "share": 0.0977
+      "share": 0.1127
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.0771
+      "share": 0.0874
      },
      {
-      "venue": "pmm-13/pancake-v3",
+      "venue": "native-v2/aero-cl",
       "kind": "rfq",
-      "share": 0.04
+      "share": 0.08
      },
      {
-      "venue": "elfomofi",
-      "kind": "amm",
-      "share": 0.0393
-     },
-     {
-      "venue": "woofi-v3/elfomofi",
+      "venue": "metric-propamm/aero-cl",
       "kind": "maker_pool",
-      "share": 0.0343
+      "share": 0.0747
      },
      {
       "venue": "kipseli-prop",
       "kind": "maker_pool",
-      "share": 0.0296
+      "share": 0.0578
      },
      {
-      "venue": "pmm-1/elfomofi",
+      "venue": "pmm-13/uniswapv3",
+      "kind": "rfq",
+      "share": 0.04
+     },
+     {
+      "venue": "pmm-21/uniswapv3",
+      "kind": "rfq",
+      "share": 0.04
+     },
+     {
+      "venue": "woofi-v3/uniswapv3",
+      "kind": "maker_pool",
+      "share": 0.04
+     },
+     {
+      "venue": "metric-propamm/uniswapv3",
+      "kind": "maker_pool",
+      "share": 0.0323
+     },
+     {
+      "venue": "bebop/aero-cl",
+      "kind": "rfq",
+      "share": 0.022
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.02
+     },
+     {
+      "venue": "pmm-1/aero-cl",
       "kind": "rfq",
       "share": 0.02
      },
      {
-      "venue": "pmm-21/elfomofi",
-      "kind": "rfq",
-      "share": 0.0184
-     },
-     {
-      "venue": "bebop/pancake-v3",
+      "venue": "pmm-1/uniswapv3",
       "kind": "rfq",
       "share": 0.01
-     },
-     {
-      "venue": "metric-propamm/pancake-v3",
-      "kind": "maker_pool",
-      "share": 0.0026
      }
     ]
    },
    "near": {
-    "1.1": 37460103.23565205,
-    "1.25": 536568550.5388369
+    "1.1": 5533602.357242859,
+    "1.25": 437086604.41033006
    },
    "exit_large": {
-    "5000000": 0.02507833736322196,
-    "20000000": 0.048024056295264184
+    "5000000": 0.006959671304644033,
+    "20000000": 0.02796741812588832
    },
    "exit_large_no_rfq": {
-    "5000000": 0.024449176970247954,
-    "20000000": 0.04945143014156528
+    "5000000": 0.007660968165846382,
+    "20000000": 0.028683317484202275
    }
   },
   {
@@ -153,151 +163,181 @@
    "loan": "USDC",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 86291220.11412977,
+   "borrow_usd": 86432352.68012598,
    "exit": {
-    "25000": 0.0018147093229652356,
-    "200000": 0.0022342713850846962,
-    "1000000": 0.002161966864745013
+    "25000": 0.0005094230269224731,
+    "200000": 0.00147748694231431,
+    "1000000": 0.0012114249869967786
    },
    "exit_no_rfq": {
-    "25000": 0.0018147093229652356,
-    "200000": 0.0019264915622860812,
-    "1000000": 0.0014382735390475743
+    "25000": 0.0005094230269224731,
+    "200000": 0.0007497146934656307,
+    "1000000": 0.0004233387480626627
    },
    "venues": {
     "25000": [
      {
-      "venue": "metric-propamm/aero-cl",
+      "venue": "spire-prop",
       "kind": "maker_pool",
-      "share": 1.0
+      "share": 0.3464
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.2456
+     },
+     {
+      "venue": "flux-prop",
+      "kind": "maker_pool",
+      "share": 0.2357
+     },
+     {
+      "venue": "lunarbase",
+      "kind": "amm",
+      "share": 0.1724
      }
     ],
     "200000": [
      {
       "venue": "hanji",
       "kind": "amm",
-      "share": 0.3679
+      "share": 0.3199
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.2189
-     },
-     {
-      "venue": "metric-propamm/manta-prop",
-      "kind": "maker_pool",
-      "share": 0.12
-     },
-     {
-      "venue": "manta-prop",
-      "kind": "maker_pool",
-      "share": 0.08
-     },
-     {
-      "venue": "kipseli-prop",
-      "kind": "maker_pool",
-      "share": 0.0695
-     },
-     {
-      "venue": "pmm-13/aero-cl",
-      "kind": "rfq",
-      "share": 0.0501
-     },
-     {
-      "venue": "pmm-13/manta-prop",
-      "kind": "rfq",
-      "share": 0.0489
-     },
-     {
-      "venue": "flux-prop",
-      "kind": "maker_pool",
-      "share": 0.0321
+      "share": 0.2309
      },
      {
       "venue": "spire-prop",
       "kind": "maker_pool",
-      "share": 0.0126
+      "share": 0.1615
+     },
+     {
+      "venue": "metric-propamm/kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.08
+     },
+     {
+      "venue": "lunarbase",
+      "kind": "amm",
+      "share": 0.0607
+     },
+     {
+      "venue": "manta-prop",
+      "kind": "maker_pool",
+      "share": 0.0558
+     },
+     {
+      "venue": "kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.0499
+     },
+     {
+      "venue": "flux-prop",
+      "kind": "maker_pool",
+      "share": 0.0412
+     },
+     {
+      "venue": "pmm-13/maverick-v1",
+      "kind": "rfq",
+      "share": 0.0
      }
     ],
     "1000000": [
      {
       "venue": "pmm-19/uniswapv3",
       "kind": "rfq",
-      "share": 0.36
+      "share": 0.16
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.117
+      "share": 0.1292
      },
      {
-      "venue": "metric-propamm/aero-cl",
+      "venue": "metric-propamm/uniswapv3",
       "kind": "maker_pool",
       "share": 0.08
      },
      {
-      "venue": "native-v2/aero-cl",
+      "venue": "native-v2/uniswapv3",
       "kind": "rfq",
       "share": 0.08
      },
      {
       "venue": "hanji",
       "kind": "amm",
-      "share": 0.0698
+      "share": 0.0727
      },
      {
-      "venue": "pmm-20/aero-cl",
+      "venue": "bebop/uniswapv3",
       "kind": "rfq",
-      "share": 0.0679
+      "share": 0.0721
      },
      {
-      "venue": "bebop/aero-cl",
-      "kind": "rfq",
-      "share": 0.0552
+      "venue": "woofi-v3/uniswapv3",
+      "kind": "maker_pool",
+      "share": 0.0697
      },
      {
       "venue": "kipseli-prop",
       "kind": "maker_pool",
-      "share": 0.0524
+      "share": 0.053
      },
      {
       "venue": "manta-prop",
       "kind": "maker_pool",
-      "share": 0.0524
+      "share": 0.053
+     },
+     {
+      "venue": "pmm-20/uniswapv3",
+      "kind": "rfq",
+      "share": 0.05
+     },
+     {
+      "venue": "dodo-dpp",
+      "kind": "maker_pool",
+      "share": 0.04
+     },
+     {
+      "venue": "pmm-1/aero-cl",
+      "kind": "rfq",
+      "share": 0.04
      },
      {
       "venue": "spire-prop",
       "kind": "maker_pool",
-      "share": 0.0261
-     },
-     {
-      "venue": "pmm-13/uniswapv3",
-      "kind": "rfq",
-      "share": 0.02
+      "share": 0.0323
      },
      {
       "venue": "lunarbase",
       "kind": "amm",
-      "share": 0.0116
+      "share": 0.0255
      },
      {
-      "venue": "uniswapv3",
+      "venue": "elfomofi",
       "kind": "amm",
-      "share": 0.0077
+      "share": 0.025
+     },
+     {
+      "venue": "metric-propamm/aero-cl",
+      "kind": "maker_pool",
+      "share": 0.0174
      }
     ]
    },
    "near": {
-    "1.1": 2331047.37865477,
-    "1.25": 37033456.1589574
+    "1.1": 1286049.845551594,
+    "1.25": 33503706.887942567
    },
    "exit_large": {
-    "5000000": 0.0025007678368955677,
-    "20000000": 0.01894772057056049
+    "5000000": 0.0035777117273126935,
+    "20000000": 0.017109167179337192
    },
    "exit_large_no_rfq": {
-    "5000000": 0.0030106480381620893,
-    "20000000": 0.019992745626049135
+    "5000000": 0.0039679978263582605,
+    "20000000": 0.017556036491440996
    }
   },
   {
@@ -306,7 +346,7 @@
    "loan": "USDC",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 82889975.45190728,
+   "borrow_usd": 82887637.38319597,
    "exit": {
     "25000": null,
     "200000": null,
@@ -334,16 +374,16 @@
    "loan": "USDC",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 50789451.8656508,
+   "borrow_usd": 50787720.02835347,
    "exit": {
-    "25000": 0.0005836850235280133,
-    "200000": 0.0010045585329483409,
-    "1000000": 0.39950800987053847
+    "25000": 0.0,
+    "200000": 0.47884644665765486,
+    "1000000": 0.6867554653560443
    },
    "exit_no_rfq": {
-    "25000": 0.0005836850235280133,
-    "200000": 0.0010045585329483409,
-    "1000000": 0.3996332648139458
+    "25000": 0.0,
+    "200000": 0.47884644665765486,
+    "1000000": 0.3925577735867416
    },
    "venues": {
     "25000": [
@@ -364,17 +404,17 @@
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.6021
+      "share": 0.6022
      },
      {
       "venue": "kyberswap-limit-order-v2/aerodrome",
       "kind": "rfq",
-      "share": 0.1282
+      "share": 0.128
      },
      {
       "venue": "kyberswap-limit-order-v2/uniswap-v4",
       "kind": "rfq",
-      "share": 0.0861
+      "share": 0.0858
      },
      {
       "venue": "kyberswap-limit-order-v2",
@@ -384,18 +424,18 @@
      {
       "venue": "kyberswap-limit-order-v2/uniswap",
       "kind": "rfq",
-      "share": 0.0642
+      "share": 0.0641
      },
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.0353
+      "share": 0.0357
      }
     ]
    },
    "near": {
-    "1.1": 56914243.07819848,
-    "1.25": 56931463.975997366
+    "1.1": 56919091.94350057,
+    "1.25": 56936314.30845089
    }
   },
   {
@@ -404,98 +444,98 @@
    "loan": "USDC",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 48750558.63162331,
+   "borrow_usd": 48790440.788768716,
    "exit": {
-    "25000": 0.0019502638745972911,
-    "200000": 0.007316067085272437,
-    "1000000": 0.31398197618606616
+    "25000": 0.0028326280591154385,
+    "200000": 0.010046633276261319,
+    "1000000": 0.21073599344435512
    },
    "exit_no_rfq": {
-    "25000": 0.0015556324280050493,
-    "200000": 0.008036466974134848,
-    "1000000": 0.33093470761075017
+    "25000": 0.001081827578859773,
+    "200000": 0.001771510322291281,
+    "1000000": 0.2162421497858893
    },
    "venues": {
     "25000": [
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.76
+      "share": 0.564
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.24
+      "share": 0.3187
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.1173
      }
     ],
     "200000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.4592
-     },
-     {
-      "venue": "pmm-19",
-      "kind": "rfq",
-      "share": 0.3908
+      "share": 0.4714
      },
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.12
+      "share": 0.2
      },
      {
-      "venue": "pmm-21",
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.1836
+     },
+     {
+      "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.03
+      "share": 0.1184
+     },
+     {
+      "venue": "bebop",
+      "kind": "rfq",
+      "share": 0.0266
      }
     ],
     "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.48
+      "share": 0.5425
      },
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.16
+      "share": 0.2575
      },
      {
-      "venue": "pmm-19/uniswap-v4",
+      "venue": "pmm-19/uniswapv3",
       "kind": "rfq",
-      "share": 0.08
-     },
-     {
-      "venue": "aerodrome-cl-3",
-      "kind": "amm",
-      "share": 0.08
+      "share": 0.0996
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.08
+      "share": 0.0504
      },
      {
-      "venue": "aerodrome",
-      "kind": "amm",
-      "share": 0.07
-     },
-     {
-      "venue": "aerodrome-cl",
+      "venue": "aerodrome-cl-3",
       "kind": "amm",
       "share": 0.04
      },
      {
-      "venue": "kyberswap-limit-order-v2/uniswap-v4-fee",
-      "kind": "rfq",
+      "venue": "uniswap",
+      "kind": "amm",
       "share": 0.01
      }
     ]
    },
    "near": {
-    "1.1": 3889075.473846145,
-    "1.25": 26331655.826614674
+    "1.1": 447038.3481431408,
+    "1.25": 21060906.699228782
    }
   },
   {
@@ -504,47 +544,62 @@
    "loan": "USDC",
    "lltv": 0.77,
    "bonus": 0.07411385606874332,
-   "borrow_usd": 15661391.601296483,
+   "borrow_usd": 15672150.63159791,
    "exit": {
-    "25000": 0.0012130829123266906,
-    "200000": 0.0015511536221011202,
-    "1000000": 0.0075862961159761655
+    "25000": 0.0013610183162048317,
+    "200000": 0.0005549983082416832,
+    "1000000": 0.005966218836963355
    },
    "exit_no_rfq": {
-    "25000": 0.0012130829123266906,
-    "200000": 0.0015511536221011202,
-    "1000000": 0.007661335580425921
+    "25000": 0.0013610183162048317,
+    "200000": 0.0005549983082416832,
+    "1000000": 0.005966218836963355
    },
    "venues": {
     "25000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 1.0
+      "share": 0.6333
+     },
+     {
+      "venue": "solidly-v3",
+      "kind": "amm",
+      "share": 0.1881
+     },
+     {
+      "venue": "maverick-v2",
+      "kind": "amm",
+      "share": 0.103
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.0755
      }
     ],
     "200000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.9289
-     },
-     {
-      "venue": "hydrex-v4",
-      "kind": "amm",
-      "share": 0.0553
+      "share": 0.92
      },
      {
       "venue": "solidly-v3",
       "kind": "amm",
-      "share": 0.0158
+      "share": 0.04
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.04
      }
     ],
     "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.4859
+      "share": 0.486
      },
      {
       "venue": "aerodrome-cl",
@@ -554,7 +609,12 @@
      {
       "venue": "curve",
       "kind": "amm",
-      "share": 0.0741
+      "share": 0.0801
+     },
+     {
+      "venue": "alien-base-cl",
+      "kind": "amm",
+      "share": 0.0731
      },
      {
       "venue": "hydrex-v4",
@@ -567,41 +627,31 @@
       "share": 0.04
      },
      {
-      "venue": "aerodrome-cl-2",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
       "venue": "pancake-v3",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
-      "venue": "alien-base-cl",
       "kind": "amm",
       "share": 0.04
      },
      {
       "venue": "solidly-v3",
       "kind": "amm",
-      "share": 0.02
+      "share": 0.0308
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.02
+      "share": 0.01
      }
     ]
    },
    "near": {
-    "1.1": 91590.1114283813,
-    "1.25": 3932430.7998389625
+    "1.1": 9963.689289973798,
+    "1.25": 3401007.7055413905
    },
    "exit_large": {
-    "5000000": 0.7179787781950233
+    "5000000": 0.7186413908761695
    },
    "exit_large_no_rfq": {
-    "5000000": 0.7232578884123744
+    "5000000": 0.7241581238083779
    }
   },
   {
@@ -610,82 +660,33 @@
    "loan": "USDC",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 6287332.137033321,
+   "borrow_usd": 6303405.948953421,
    "exit": {
-    "25000": 0.0019120284529035025,
-    "200000": 0.0032040753690051327,
-    "1000000": 0.020493650859259804
+    "25000": 0.0016111651425475548,
+    "200000": 0.0035770516039317357,
+    "1000000": 0.0244816136822682
    },
    "exit_no_rfq": {
-    "25000": 0.001204790032219849,
-    "200000": 0.0030425539116309963,
-    "1000000": 0.024006598092645715
+    "25000": 0.00010817722879796765,
+    "200000": 0.007095253665285295,
+    "1000000": 0.026021675489677265
    },
    "venues": {
     "25000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.7019
-     },
-     {
-      "venue": "pmm-19/aero-cl",
-      "kind": "rfq",
-      "share": 0.1599
-     },
-     {
-      "venue": "pmm-8/aero-cl",
-      "kind": "rfq",
-      "share": 0.0604
-     },
-     {
-      "venue": "pancake-v3",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
-      "venue": "bebop/aero-cl",
-      "kind": "rfq",
-      "share": 0.0377
-     }
-    ],
-    "200000": [
-     {
-      "venue": "bebop",
-      "kind": "rfq",
-      "share": 0.4996
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.2877
+      "share": 0.52
      },
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.16
+      "share": 0.2
      },
      {
-      "venue": "pancake-v3",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
-      "venue": "pmm-21",
+      "venue": "pmm-8",
       "kind": "rfq",
-      "share": 0.0127
-     }
-    ],
-    "1000000": [
-     {
-      "venue": "bebop",
-      "kind": "rfq",
-      "share": 0.6004
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.2445
+      "share": 0.08
      },
      {
       "venue": "pancake-v3",
@@ -693,15 +694,179 @@
       "share": 0.08
      },
      {
+      "venue": "bebop",
+      "kind": "rfq",
+      "share": 0.08
+     },
+     {
+      "venue": "pmm-21",
+      "kind": "rfq",
+      "share": 0.04
+     }
+    ],
+    "200000": [
+     {
+      "venue": "bebop",
+      "kind": "rfq",
+      "share": 0.499
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.304
+     },
+     {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.0751
+      "share": 0.1167
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.0399
+     },
+     {
+      "venue": "pmm-21",
+      "kind": "rfq",
+      "share": 0.0299
+     },
+     {
+      "venue": "pmm-8",
+      "kind": "rfq",
+      "share": 0.0106
+     }
+    ],
+    "1000000": [
+     {
+      "venue": "bebop",
+      "kind": "rfq",
+      "share": 0.6057
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.2239
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.0904
+     },
+     {
+      "venue": "pmm-19",
+      "kind": "rfq",
+      "share": 0.08
      }
     ]
    },
    "near": {
-    "1.1": 85859.79780167514,
-    "1.25": 2159513.1071754023
+    "1.1": 3.886055236582298e-06,
+    "1.25": 1598972.3393762822
+   }
+  },
+  {
+   "market": "0x84662b4f95b85d6b082b68d32cf71bb565b3f22f216a65509cc2ede7dccdfe8c",
+   "collateral": "cbETH",
+   "loan": "WETH",
+   "lltv": 0.945,
+   "bonus": 0.016776817488561413,
+   "borrow_usd": 5267550.511677145,
+   "exit": {
+    "25000": 0.0,
+    "200000": 0.0,
+    "1000000": 0.00351172320989368
+   },
+   "exit_no_rfq": {
+    "25000": 0.0,
+    "200000": 0.0,
+    "1000000": 0.00351172320989368
+   },
+   "venues": {
+    "25000": [
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.76
+     },
+     {
+      "venue": "solidly-v3",
+      "kind": "amm",
+      "share": 0.12
+     },
+     {
+      "venue": "maverick-v2",
+      "kind": "amm",
+      "share": 0.08
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.04
+     }
+    ],
+    "200000": [
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.8828
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.0542
+     },
+     {
+      "venue": "solidly-v3",
+      "kind": "amm",
+      "share": 0.0501
+     },
+     {
+      "venue": "maverick-v2",
+      "kind": "amm",
+      "share": 0.0129
+     }
+    ],
+    "1000000": [
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.485
+     },
+     {
+      "venue": "aerodrome-cl",
+      "kind": "amm",
+      "share": 0.2035
+     },
+     {
+      "venue": "curve",
+      "kind": "amm",
+      "share": 0.0805
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.0651
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.0591
+     },
+     {
+      "venue": "alien-base-cl",
+      "kind": "amm",
+      "share": 0.0577
+     },
+     {
+      "venue": "quickswap-v4",
+      "kind": "amm",
+      "share": 0.0491
+     }
+    ]
+   },
+   "near": {
+    "1.1": 2021024.4061536887,
+    "1.25": 6064522.159088477
    }
   },
   {
@@ -710,7 +875,7 @@
    "loan": "USDC",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 5212176.595959096,
+   "borrow_usd": 5212029.681691631,
    "exit": {
     "25000": null,
     "200000": null,
@@ -733,126 +898,21 @@
    "gap": "no_route"
   },
   {
-   "market": "0x84662b4f95b85d6b082b68d32cf71bb565b3f22f216a65509cc2ede7dccdfe8c",
-   "collateral": "cbETH",
-   "loan": "WETH",
-   "lltv": 0.945,
-   "bonus": 0.016776817488561413,
-   "borrow_usd": 5211579.93524938,
-   "exit": {
-    "25000": 0.0,
-    "200000": 0.0,
-    "1000000": 0.004228081284307517
-   },
-   "exit_no_rfq": {
-    "25000": 0.0,
-    "200000": 0.0,
-    "1000000": 0.004013176743276725
-   },
-   "venues": {
-    "25000": [
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.8651
-     },
-     {
-      "venue": "maverick-v2",
-      "kind": "amm",
-      "share": 0.0949
-     },
-     {
-      "venue": "aerodrome-cl-2",
-      "kind": "amm",
-      "share": 0.04
-     }
-    ],
-    "200000": [
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.92
-     },
-     {
-      "venue": "hydrex-v4",
-      "kind": "amm",
-      "share": 0.0374
-     },
-     {
-      "venue": "solidly-v3",
-      "kind": "amm",
-      "share": 0.0302
-     },
-     {
-      "venue": "maverick-v2",
-      "kind": "amm",
-      "share": 0.0124
-     }
-    ],
-    "1000000": [
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.4872
-     },
-     {
-      "venue": "aerodrome-cl",
-      "kind": "amm",
-      "share": 0.1937
-     },
-     {
-      "venue": "curve",
-      "kind": "amm",
-      "share": 0.0695
-     },
-     {
-      "venue": "pancake-v3",
-      "kind": "amm",
-      "share": 0.0626
-     },
-     {
-      "venue": "hydrex-v4",
-      "kind": "amm",
-      "share": 0.0551
-     },
-     {
-      "venue": "aerodrome-cl-2",
-      "kind": "amm",
-      "share": 0.0463
-     },
-     {
-      "venue": "alien-base-cl",
-      "kind": "amm",
-      "share": 0.0433
-     },
-     {
-      "venue": "quickswap-v4",
-      "kind": "amm",
-      "share": 0.0422
-     }
-    ]
-   },
-   "near": {
-    "1.1": 1994828.7397642985,
-    "1.25": 5985916.379362699
-   }
-  },
-  {
    "market": "0x09276541cfecb6920a80679a1deced4dde3ae64bf5fc2c9c1f9c21e0c152e1a5",
    "collateral": "JitoSOL",
    "loan": "USDC",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 4085228.4823740576,
+   "borrow_usd": 4100939.321540745,
    "exit": {
-    "25000": 0.0029040280258971762,
-    "200000": 0.0231267480491254,
-    "1000000": 0.45257598127694354
+    "25000": 0.0006163699214625229,
+    "200000": 0.018072550741618842,
+    "1000000": 0.4455628373192201
    },
    "exit_no_rfq": {
-    "1000000": 0.45257598127694354,
-    "25000": 0.002605161135292855,
-    "200000": 0.022211315612772453
+    "1000000": 0.4455628373192201,
+    "25000": 0.0072029393104957595,
+    "200000": 0.01892815429586525
    },
    "venues": {
     "25000": [
@@ -871,30 +931,30 @@
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.7514
+      "share": 0.7648
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.2486
+      "share": 0.2352
      }
     ],
     "1000000": [
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.8497
+      "share": 0.847
      },
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.1503
+      "share": 0.153
      }
     ]
    },
    "near": {
-    "1.1": 16594.583191867867,
-    "1.25": 688843.241252263
+    "1.1": 0.0,
+    "1.25": 575330.3666752614
    }
   },
   {
@@ -903,107 +963,55 @@
    "loan": "EURC",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 3856167.9322047923,
+   "borrow_usd": 3862401.854404902,
    "exit": {
-    "25000": 0.0011834988555736725,
-    "200000": 0.002079192523839035,
-    "1000000": 0.018429546801638663
+    "25000": 0.0009998394337227268,
+    "200000": 0.0030739159862466225,
+    "1000000": 0.023265247966827496
    },
    "exit_no_rfq": {
-    "25000": 0.0011834988555736725,
-    "200000": 0.017761412915132002,
-    "1000000": 0.036876826752725744
+    "25000": 0.0009998394337227268,
+    "200000": 0.0004453547783561662,
+    "1000000": 0.022591401980830428
    },
    "venues": {
     "25000": [
      {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.4242
-     },
-     {
-      "venue": "metric-propamm/hanji",
-      "kind": "maker_pool",
-      "share": 0.3892
-     },
-     {
       "venue": "kipseli-prop",
       "kind": "maker_pool",
-      "share": 0.1466
+      "share": 0.72
      },
      {
-      "venue": "aerodrome-cl-3",
+      "venue": "hanji",
       "kind": "amm",
-      "share": 0.04
+      "share": 0.16
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.12
      }
     ],
     "200000": [
      {
       "venue": "hanji",
       "kind": "amm",
-      "share": 0.3542
+      "share": 0.32
      },
      {
       "venue": "metric-propamm/aero-cl",
       "kind": "maker_pool",
-      "share": 0.32
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.1658
+      "share": 0.28
      },
      {
       "venue": "kipseli-prop",
       "kind": "maker_pool",
-      "share": 0.12
+      "share": 0.2
      },
-     {
-      "venue": "pmm-13/aero-cl",
-      "kind": "rfq",
-      "share": 0.04
-     }
-    ],
-    "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.3049
-     },
-     {
-      "venue": "pmm-19/aero-cl",
-      "kind": "rfq",
-      "share": 0.16
-     },
-     {
-      "venue": "hanji",
-      "kind": "amm",
-      "share": 0.1138
-     },
-     {
-      "venue": "metric-propamm/aero-cl",
-      "kind": "maker_pool",
-      "share": 0.0979
-     },
-     {
-      "venue": "native-v2/aero-cl",
-      "kind": "rfq",
-      "share": 0.08
-     },
-     {
-      "venue": "elfomofi",
-      "kind": "amm",
-      "share": 0.08
-     },
-     {
-      "venue": "woofi-v3/aero-cl",
-      "kind": "maker_pool",
-      "share": 0.0438
-     },
-     {
-      "venue": "pmm-21/aero-cl",
-      "kind": "rfq",
-      "share": 0.04
+      "share": 0.12
      },
      {
       "venue": "pmm-13/pancake-v3",
@@ -1011,20 +1019,77 @@
       "share": 0.04
      },
      {
-      "venue": "kipseli-prop",
+      "venue": "metric-propamm/pancake-v3",
       "kind": "maker_pool",
-      "share": 0.0296
+      "share": 0.04
+     }
+    ],
+    "1000000": [
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.1953
      },
      {
-      "venue": "pmm-13/uniswapv3",
+      "venue": "pmm-19/aero-cl",
       "kind": "rfq",
+      "share": 0.1448
+     },
+     {
+      "venue": "woofi-v3/aero-cl",
+      "kind": "maker_pool",
+      "share": 0.12
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.12
+     },
+     {
+      "venue": "hanji",
+      "kind": "amm",
+      "share": 0.1128
+     },
+     {
+      "venue": "metric-propamm/aero-cl",
+      "kind": "maker_pool",
+      "share": 0.0806
+     },
+     {
+      "venue": "native-v2/aero-cl",
+      "kind": "rfq",
+      "share": 0.08
+     },
+     {
+      "venue": "kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.0591
+     },
+     {
+      "venue": "pmm-13/pancake-v3",
+      "kind": "rfq",
+      "share": 0.04
+     },
+     {
+      "venue": "metric-propamm/pancake-v3",
+      "kind": "maker_pool",
+      "share": 0.03
+     },
+     {
+      "venue": "elfomofi",
+      "kind": "amm",
       "share": 0.01
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.0074
      }
     ]
    },
    "near": {
-    "1.1": 1478.9164724745365,
-    "1.25": 2321593.2234503627
+    "1.1": 0.0,
+    "1.25": 2390941.45585042
    }
   },
   {
@@ -1033,7 +1098,7 @@
    "loan": "USDC",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 3505521.9391785786,
+   "borrow_usd": 3505442.5826858003,
    "exit": {
     "25000": null,
     "200000": null,
@@ -1051,7 +1116,7 @@
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 3910633.1744257556
+    "1.25": 3911399.9218015783
    },
    "gap": "no_route"
   },
@@ -1061,128 +1126,123 @@
    "loan": "WETH",
    "lltv": 0.945,
    "bonus": 0.016776817488561413,
-   "borrow_usd": 3235627.312132746,
+   "borrow_usd": 3253713.3553007906,
    "exit": {
-    "25000": 0.0012784571996472538,
-    "200000": 0.04515540834000398,
-    "1000000": 0.6185859991150995
+    "25000": 0.0012486935395992216,
+    "200000": 0.09387638900084716,
+    "1000000": 0.6574031940326583
    },
    "exit_no_rfq": {
-    "25000": 0.0012661209930138195,
-    "200000": 0.04457531465763542,
-    "1000000": 0.6102191653630752
+    "200000": 0.09387638900084716,
+    "1000000": 0.6574031940326583,
+    "25000": 0.001353729735108944
    },
    "venues": {
     "25000": [
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.2889
+      "share": 0.3087
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.2011
+      "share": 0.28
      },
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.1817
+      "share": 0.1713
      },
      {
       "venue": "quickswap-v4",
       "kind": "amm",
-      "share": 0.1303
-     },
-     {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.1
+      "share": 0.1199
      },
      {
       "venue": "kyberswap-limit-order-v2/quickswap-v4",
       "kind": "rfq",
-      "share": 0.0979
-     }
-    ],
-    "200000": [
-     {
-      "venue": "quickswap-v4",
-      "kind": "amm",
-      "share": 0.2918
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.2273
-     },
-     {
-      "venue": "maverick-v2",
-      "kind": "amm",
-      "share": 0.1684
-     },
-     {
-      "venue": "aerodrome",
-      "kind": "amm",
-      "share": 0.1241
-     },
-     {
-      "venue": "aerodrome-cl",
-      "kind": "amm",
-      "share": 0.1015
-     },
-     {
-      "venue": "uniswap-v4",
-      "kind": "amm",
-      "share": 0.0437
+      "share": 0.08
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.0433
+      "share": 0.04
+     }
+    ],
+    "200000": [
+     {
+      "venue": "aerodrome",
+      "kind": "amm",
+      "share": 0.36
+     },
+     {
+      "venue": "quickswap-v4",
+      "kind": "amm",
+      "share": 0.2921
+     },
+     {
+      "venue": "maverick-v2",
+      "kind": "amm",
+      "share": 0.1697
+     },
+     {
+      "venue": "aerodrome-cl",
+      "kind": "amm",
+      "share": 0.1007
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.0401
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.0373
      }
     ],
     "1000000": [
      {
       "venue": "aerodrome",
       "kind": "amm",
-      "share": 0.7331
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.0745
+      "share": 0.8337
      },
      {
       "venue": "quickswap-v4",
       "kind": "amm",
-      "share": 0.0584
-     },
-     {
-      "venue": "aerodrome-cl",
-      "kind": "amm",
-      "share": 0.0409
-     },
-     {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.04
+      "share": 0.0585
      },
      {
       "venue": "maverick-v2",
       "kind": "amm",
-      "share": 0.0337
+      "share": 0.0339
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.0235
+     },
+     {
+      "venue": "aerodrome-cl",
+      "kind": "amm",
+      "share": 0.0231
      },
      {
       "venue": "aero-v2-volatile",
       "kind": "amm",
-      "share": 0.0193
+      "share": 0.0167
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.0106
      }
     ]
    },
    "near": {
-    "1.1": 3444451.1954514766,
-    "1.25": 3555700.7880171835
+    "1.1": 3454084.754181844,
+    "1.25": 3566231.974863427
    }
   },
   {
@@ -1191,82 +1251,127 @@
    "loan": "USDC",
    "lltv": 0.77,
    "bonus": 0.07411385606874332,
-   "borrow_usd": 3193052.614532862,
+   "borrow_usd": 3193214.826760942,
    "exit": {
-    "25000": 0.0019524329402443863,
-    "200000": 0.004518559464756766,
-    "1000000": 0.022178723510709153
+    "25000": 0.0018441994234305037,
+    "200000": 0.006199047839995142,
+    "1000000": 0.030146975601212156
    },
    "exit_no_rfq": {
-    "25000": 0.0020660727295052084,
-    "200000": 0.0062402458141258554,
-    "1000000": 0.043716304079855495
+    "25000": 0.0013589420126697282,
+    "200000": 0.0,
+    "1000000": 0.004641094292377357
    },
    "venues": {
     "25000": [
      {
-      "venue": "pmm-19/uniswapv3",
-      "kind": "rfq",
-      "share": 0.96
-     },
-     {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.04
-     }
-    ],
-    "200000": [
-     {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.4701
-     },
-     {
-      "venue": "pmm-19/uniswapv3",
-      "kind": "rfq",
-      "share": 0.4329
-     },
-     {
-      "venue": "bebop/uniswapv3",
-      "kind": "rfq",
-      "share": 0.0634
+      "share": 0.3893
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.0206
-     },
-     {
-      "venue": "metric-propamm/aero-cl",
-      "kind": "maker_pool",
-      "share": 0.013
-     }
-    ],
-    "1000000": [
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.4037
-     },
-     {
-      "venue": "pmm-19/uniswapv3",
-      "kind": "rfq",
-      "share": 0.24
-     },
-     {
-      "venue": "bebop/uniswapv3",
-      "kind": "rfq",
-      "share": 0.1422
-     },
-     {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.08
+      "share": 0.28
      },
      {
       "venue": "aero-v2-volatile",
       "kind": "amm",
+      "share": 0.1254
+     },
+     {
+      "venue": "aerodrome",
+      "kind": "amm",
+      "share": 0.0976
+     },
+     {
+      "venue": "uniswap-v4",
+      "kind": "amm",
+      "share": 0.0675
+     },
+     {
+      "venue": "aerodrome-cl",
+      "kind": "amm",
       "share": 0.04
+     },
+     {
+      "venue": "pmm-8/nami-v4",
+      "kind": "rfq",
+      "share": 0.0003
+     }
+    ],
+    "200000": [
+     {
+      "venue": "pmm-19",
+      "kind": "rfq",
+      "share": 0.2097
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.1866
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.147
+     },
+     {
+      "venue": "bebop",
+      "kind": "rfq",
+      "share": 0.1466
+     },
+     {
+      "venue": "pmm-1",
+      "kind": "rfq",
+      "share": 0.1428
+     },
+     {
+      "venue": "metric-propamm",
+      "kind": "maker_pool",
+      "share": 0.0761
+     },
+     {
+      "venue": "aero-v2-volatile",
+      "kind": "amm",
+      "share": 0.0476
+     },
+     {
+      "venue": "aerodrome",
+      "kind": "amm",
+      "share": 0.0436
+     }
+    ],
+    "1000000": [
+     {
+      "venue": "pmm-19",
+      "kind": "rfq",
+      "share": 0.2
+     },
+     {
+      "venue": "bebop",
+      "kind": "rfq",
+      "share": 0.2
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.1827
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.1671
+     },
+     {
+      "venue": "pmm-1",
+      "kind": "rfq",
+      "share": 0.1234
+     },
+     {
+      "venue": "aero-v2-volatile",
+      "kind": "amm",
+      "share": 0.0592
      },
      {
       "venue": "aerodrome",
@@ -1274,20 +1379,20 @@
       "share": 0.04
      },
      {
-      "venue": "pmm-1/uniswapv3",
-      "kind": "rfq",
-      "share": 0.0295
+      "venue": "metric-propamm",
+      "kind": "maker_pool",
+      "share": 0.0152
      },
      {
-      "venue": "pmm-1/aerodrome-cl",
-      "kind": "rfq",
-      "share": 0.0246
+      "venue": "aerodrome-cl",
+      "kind": "amm",
+      "share": 0.0124
      }
     ]
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 4426664.963634676
+    "1.25": 4560151.670090862
    }
   },
   {
@@ -1296,7 +1401,7 @@
    "loan": "USDC",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 3039875.0266881133,
+   "borrow_usd": 3039829.1011091773,
    "exit": {
     "25000": null,
     "200000": null,
@@ -1314,7 +1419,7 @@
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 2743975.9466473428
+    "1.25": 2744131.857123148
    },
    "gap": "no_route"
   },
@@ -1324,73 +1429,58 @@
    "loan": "USDC",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 3012467.9059338677,
+   "borrow_usd": 3004384.4077137425,
    "exit": {
-    "25000": 0.016037500316914755,
-    "200000": 0.09102333037802834,
-    "1000000": 0.7951936310574477
+    "25000": 0.0,
+    "200000": 0.015813066203790638,
+    "1000000": 0.4939076597650758
    },
    "exit_no_rfq": {
-    "25000": 0.016037500316914755,
-    "200000": 0.09102333037802834,
-    "1000000": 0.7951936310574477
+    "25000": 0.0,
+    "200000": 0.015813066203790638,
+    "1000000": 0.4939076597650758
    },
    "venues": {
     "25000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.657
-     },
-     {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.314
-     },
-     {
-      "venue": "uniswap-v4",
-      "kind": "amm",
-      "share": 0.0291
+      "share": 1.0
      }
     ],
     "200000": [
      {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.4938
-     },
-     {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.4439
+      "share": 0.9155
      },
      {
-      "venue": "uniswap-v4",
+      "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.0623
+      "share": 0.0845
      }
     ],
     "1000000": [
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.784
-     },
-     {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.127
+      "share": 0.4671
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.0891
+      "share": 0.3582
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.1747
      }
     ]
    },
    "near": {
-    "1.1": 26116.000453619454,
-    "1.25": 289797.33712900255
+    "1.1": 0.0,
+    "1.25": 192925.85881322945
    }
   },
   {
@@ -1399,55 +1489,55 @@
    "loan": "USDC",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 2184426.165746337,
+   "borrow_usd": 2184453.3472649124,
    "exit": {
-    "25000": 0.0018426310830416126,
-    "200000": 0.0972023722739469,
-    "1000000": 0.6861004927722336
+    "25000": 0.0017893022051601593,
+    "200000": 0.10331526159040327,
+    "1000000": 0.6808946368534412
    },
    "exit_no_rfq": {
-    "25000": 0.0014614055024699812,
-    "200000": 0.0888871650265931,
-    "1000000": 0.7311807953750187
+    "200000": 0.10331526159040327,
+    "25000": 0.0026159226953725856,
+    "1000000": 0.667145865233401
    },
    "venues": {
     "25000": [
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.32
+      "share": 0.3086
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.24
-     },
-     {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.12
-     },
-     {
-      "venue": "quickswap-v4",
-      "kind": "amm",
-      "share": 0.12
+      "share": 0.2872
      },
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.12
+      "share": 0.1545
+     },
+     {
+      "venue": "quickswap-v4",
+      "kind": "amm",
+      "share": 0.1197
      },
      {
       "venue": "kyberswap-limit-order-v2/aerodrome-cl",
       "kind": "rfq",
       "share": 0.08
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.05
      }
     ],
     "200000": [
      {
       "venue": "aerodrome",
       "kind": "amm",
-      "share": 0.36
+      "share": 0.37
      },
      {
       "venue": "quickswap-v4",
@@ -1465,7 +1555,7 @@
       "share": 0.08
      },
      {
-      "venue": "uniswap-v4",
+      "venue": "aero-cl",
       "kind": "amm",
       "share": 0.04
      },
@@ -1475,16 +1565,16 @@
       "share": 0.04
      },
      {
-      "venue": "aero-cl",
+      "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.04
+      "share": 0.03
      }
     ],
     "1000000": [
      {
       "venue": "aerodrome",
       "kind": "amm",
-      "share": 0.73
+      "share": 0.8126
      },
      {
       "venue": "quickswap-v4",
@@ -1492,35 +1582,35 @@
       "share": 0.08
      },
      {
-      "venue": "aerodrome-cl",
+      "venue": "maverick-v2",
       "kind": "amm",
-      "share": 0.04
+      "share": 0.0362
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.04
+      "share": 0.0233
+     },
+     {
+      "venue": "aerodrome-cl",
+      "kind": "amm",
+      "share": 0.0216
      },
      {
       "venue": "aero-v2-volatile",
       "kind": "amm",
-      "share": 0.04
-     },
-     {
-      "venue": "maverick-v2",
-      "kind": "amm",
-      "share": 0.0359
+      "share": 0.016
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.0341
+      "share": 0.0104
      }
     ]
    },
    "near": {
-    "1.1": 17647.536627814145,
-    "1.25": 112301.53033243294
+    "1.1": 2544.6891882350037,
+    "1.25": 109173.96131337016
    }
   },
   {
@@ -1529,98 +1619,98 @@
    "loan": "USDC",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 1967274.1616908754,
+   "borrow_usd": 1967197.5110562865,
    "exit": {
-    "25000": 0.07062677085511959,
-    "200000": 0.1166689398517744,
-    "1000000": 0.7170836601159557
+    "25000": 0.071238560829739,
+    "200000": 0.17426668971086945,
+    "1000000": 0.714973456802859
    },
    "exit_no_rfq": {
-    "25000": 0.429770366297307,
-    "200000": 0.9251698607459133,
-    "1000000": 0.9849908326178848
+    "25000": 0.29284343043657446,
+    "200000": 0.9070848498845466,
+    "1000000": 0.9812775237597747
    },
    "venues": {
     "25000": [
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.7455
+      "share": 0.6865
      },
      {
       "venue": "bebop",
       "kind": "rfq",
-      "share": 0.1637
+      "share": 0.1631
      },
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.0675
+      "share": 0.09
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.0232
+      "share": 0.0603
      }
     ],
     "200000": [
      {
-      "venue": "pmm-19",
-      "kind": "rfq",
-      "share": 0.6726
-     },
-     {
       "venue": "bebop",
       "kind": "rfq",
-      "share": 0.2939
+      "share": 0.636
+     },
+     {
+      "venue": "pmm-19",
+      "kind": "rfq",
+      "share": 0.3209
      },
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.0335
+      "share": 0.043
      }
     ],
     "1000000": [
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.4718
+      "share": 0.5298
      },
      {
       "venue": "bebop",
       "kind": "rfq",
-      "share": 0.2092
+      "share": 0.2081
      },
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.1399
+      "share": 0.1392
      },
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.08
+      "share": 0.0608
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.08
+      "share": 0.0421
      },
      {
       "venue": "kyberswap-limit-order-v2",
       "kind": "rfq",
-      "share": 0.0143
+      "share": 0.0147
      },
      {
       "venue": "hydrex-v4",
       "kind": "amm",
-      "share": 0.0048
+      "share": 0.0054
      }
     ]
    },
    "near": {
-    "1.1": 10947.201220332952,
-    "1.25": 900247.4415984305
+    "1.1": 0.0,
+    "1.25": 724837.9173288433
    }
   },
   {
@@ -1629,77 +1719,112 @@
    "loan": "USDC",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 1943207.9039735217,
+   "borrow_usd": 1945127.4281177258,
    "exit": {
-    "25000": 0.06594161547280353,
-    "200000": 0.09129051427250601,
-    "1000000": 0.7986053186735655
+    "25000": 0.053724313646323574,
+    "200000": 0.2446226398128919,
+    "1000000": 0.7943107670331903
    },
    "exit_no_rfq": {
-    "25000": 0.10006088648850486,
-    "200000": 0.8849058980610722,
-    "1000000": 0.9769536214141462
+    "25000": 0.0657286547123258,
+    "200000": 0.8704268463582973,
+    "1000000": 0.9737873511629396
    },
    "venues": {
     "25000": [
      {
       "venue": "bebop",
       "kind": "rfq",
-      "share": 0.9681
+      "share": 0.6941
+     },
+     {
+      "venue": "pmm-21",
+      "kind": "rfq",
+      "share": 0.2265
      },
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.0319
+      "share": 0.0793
      }
     ],
     "200000": [
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.6928
+      "share": 0.3725
      },
      {
       "venue": "bebop",
       "kind": "rfq",
-      "share": 0.2906
+      "share": 0.2901
      },
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.0165
+      "share": 0.0795
+     },
+     {
+      "venue": "pmm-21",
+      "kind": "rfq",
+      "share": 0.063
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.0444
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.0412
+     },
+     {
+      "venue": "aerodrome-cl",
+      "kind": "amm",
+      "share": 0.04
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.04
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.0209
+     },
+     {
+      "venue": "kyberswap-limit-order-v2",
+      "kind": "rfq",
+      "share": 0.0085
      }
     ],
     "1000000": [
      {
       "venue": "hydrex-v4",
       "kind": "amm",
-      "share": 0.332
+      "share": 0.3784
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.2019
+      "share": 0.2352
      },
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.1398
+      "share": 0.139
      },
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.1084
-     },
-     {
-      "venue": "pancake-v3",
-      "kind": "amm",
-      "share": 0.08
+      "share": 0.1113
      },
      {
       "venue": "bebop",
       "kind": "rfq",
-      "share": 0.0581
+      "share": 0.058
      },
      {
       "venue": "aerodrome-cl",
@@ -1709,23 +1834,28 @@
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.0298
+      "share": 0.0242
      },
      {
       "venue": "uniswap-v4-fee",
       "kind": "amm",
-      "share": 0.01
+      "share": 0.0088
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.0049
      },
      {
       "venue": "kyberswap-limit-order-v2",
       "kind": "rfq",
-      "share": 0.0001
+      "share": 0.0002
      }
     ]
    },
    "near": {
-    "1.1": 16339.395202454178,
-    "1.25": 1110155.1673501215
+    "1.1": 3.2968665146274164e-06,
+    "1.25": 567958.4254725806
    }
   },
   {
@@ -1734,98 +1864,98 @@
    "loan": "USDC",
    "lltv": 0.77,
    "bonus": 0.07411385606874332,
-   "borrow_usd": 1705353.2526873767,
+   "borrow_usd": 1705308.1625340774,
    "exit": {
-    "25000": 0.0019502638745972911,
-    "200000": 0.007316067085272437,
-    "1000000": 0.31398197618606616
+    "25000": 0.0028326280591154385,
+    "200000": 0.010046633276261319,
+    "1000000": 0.21073599344435512
    },
    "exit_no_rfq": {
-    "25000": 0.0015556324280050493,
-    "200000": 0.008036466974134848,
-    "1000000": 0.33093470761075017
+    "25000": 0.001081827578859773,
+    "200000": 0.001771510322291281,
+    "1000000": 0.2162421497858893
    },
    "venues": {
     "25000": [
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.76
+      "share": 0.564
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.24
+      "share": 0.3187
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.1173
      }
     ],
     "200000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.4592
-     },
-     {
-      "venue": "pmm-19",
-      "kind": "rfq",
-      "share": 0.3908
+      "share": 0.4714
      },
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.12
+      "share": 0.2
      },
      {
-      "venue": "pmm-21",
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.1836
+     },
+     {
+      "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.03
+      "share": 0.1184
+     },
+     {
+      "venue": "bebop",
+      "kind": "rfq",
+      "share": 0.0266
      }
     ],
     "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.48
+      "share": 0.5425
      },
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.16
+      "share": 0.2575
      },
      {
-      "venue": "pmm-19/uniswap-v4",
+      "venue": "pmm-19/uniswapv3",
       "kind": "rfq",
-      "share": 0.08
-     },
-     {
-      "venue": "aerodrome-cl-3",
-      "kind": "amm",
-      "share": 0.08
+      "share": 0.0996
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.08
+      "share": 0.0504
      },
      {
-      "venue": "aerodrome",
-      "kind": "amm",
-      "share": 0.07
-     },
-     {
-      "venue": "aerodrome-cl",
+      "venue": "aerodrome-cl-3",
       "kind": "amm",
       "share": 0.04
      },
      {
-      "venue": "kyberswap-limit-order-v2/uniswap-v4-fee",
-      "kind": "rfq",
+      "venue": "uniswap",
+      "kind": "amm",
       "share": 0.01
      }
     ]
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 665267.4678578576
+    "1.25": 30520.144846255676
    }
   },
   {
@@ -1834,38 +1964,38 @@
    "loan": "EURC",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 955597.9538930905,
+   "borrow_usd": 956803.9785908895,
    "exit": {
-    "25000": 0.004080881122530133,
-    "200000": 0.10272230362264267,
-    "1000000": 0.6869318742675199
+    "25000": 0.005764850653883213,
+    "200000": 0.11881368427687489,
+    "1000000": 0.6869975269060022
    },
    "exit_no_rfq": {
-    "25000": 0.0032749747041888044,
-    "200000": 0.0998345407259299,
-    "1000000": 0.6762468475513018
+    "25000": 0.003447927001445139,
+    "200000": 0.11716125748757611,
+    "1000000": 0.6776801099245098
    },
    "venues": {
     "25000": [
      {
       "venue": "quickswap-v4",
       "kind": "amm",
-      "share": 0.3199
+      "share": 0.3109
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.2438
+      "share": 0.2842
      },
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.1852
+      "share": 0.2
      },
      {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.0812
+      "venue": "kyberswap-limit-order-v2/aerodrome-cl",
+      "kind": "rfq",
+      "share": 0.0898
      },
      {
       "venue": "aerodrome-cl",
@@ -1873,9 +2003,9 @@
       "share": 0.08
      },
      {
-      "venue": "kyberswap-limit-order-v2/aerodrome-cl",
-      "kind": "rfq",
-      "share": 0.08
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.0251
      },
      {
       "venue": "hydrex-v4",
@@ -1887,12 +2017,12 @@
      {
       "venue": "aerodrome",
       "kind": "amm",
-      "share": 0.3595
+      "share": 0.3997
      },
      {
       "venue": "quickswap-v4",
       "kind": "amm",
-      "share": 0.2918
+      "share": 0.2922
      },
      {
       "venue": "maverick-v2",
@@ -1905,11 +2035,6 @@
       "share": 0.08
      },
      {
-      "venue": "uniswap-v4",
-      "kind": "amm",
-      "share": 0.0437
-     },
-     {
       "venue": "uniswapv3",
       "kind": "amm",
       "share": 0.04
@@ -1917,7 +2042,7 @@
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.025
+      "share": 0.0281
      }
     ],
     "1000000": [
@@ -1949,18 +2074,18 @@
      {
       "venue": "maverick-v2",
       "kind": "amm",
-      "share": 0.0359
+      "share": 0.0362
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.0341
+      "share": 0.0338
      }
     ]
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 98141.73098592315
+    "1.25": 87870.3572838504
    }
   },
   {
@@ -1969,57 +2094,67 @@
    "loan": "USDC",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 874643.106863654,
+   "borrow_usd": 872962.8393796652,
    "exit": {
-    "25000": 0.0025711060922211093,
-    "200000": 0.003933618028577945,
-    "1000000": 0.006577730328881093
+    "25000": 0.0,
+    "200000": 0.0,
+    "1000000": 0.0003320467152697626
    },
    "exit_no_rfq": {
-    "25000": 0.0005914101927456672,
-    "200000": 0.004246171172405666,
-    "1000000": 0.0059957240109962395
+    "25000": 0.0009687889571718955,
+    "200000": 0.0020883743857241788,
+    "1000000": 0.00737031770818386
    },
    "venues": {
     "25000": [
      {
-      "venue": "pmm-19/aero-v2-volatile",
-      "kind": "rfq",
-      "share": 0.6568
-     },
-     {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.18
+      "share": 0.7212
      },
      {
-      "venue": "bebop/aero-cl",
+      "venue": "aero-v2-volatile",
+      "kind": "amm",
+      "share": 0.2166
+     },
+     {
+      "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.1632
+      "share": 0.0622
      }
     ],
     "200000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.68
+      "share": 0.4519
      },
      {
-      "venue": "pmm-19/aero-v2-volatile",
+      "venue": "pmm-19",
       "kind": "rfq",
       "share": 0.24
      },
      {
       "venue": "bebop/aero-v2-volatile",
       "kind": "rfq",
-      "share": 0.08
+      "share": 0.16
+     },
+     {
+      "venue": "aero-v2-volatile",
+      "kind": "amm",
+      "share": 0.12
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.0281
      }
     ],
     "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.8106
+      "share": 0.7411
      },
      {
       "venue": "pmm-19/aero-cl",
@@ -2027,20 +2162,20 @@
       "share": 0.12
      },
      {
-      "venue": "bebop/aero-cl",
-      "kind": "rfq",
-      "share": 0.04
-     },
-     {
       "venue": "aero-v2-volatile",
       "kind": "amm",
-      "share": 0.0294
+      "share": 0.08
+     },
+     {
+      "venue": "bebop/aero-cl",
+      "kind": "rfq",
+      "share": 0.0589
      }
     ]
    },
    "near": {
-    "1.1": 1170.5726926817024,
-    "1.25": 43978.54919996529
+    "1.1": 0.0,
+    "1.25": 7835.281515113763
    }
   },
   {
@@ -2049,16 +2184,16 @@
    "loan": "USDC",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 846535.3976629006,
+   "borrow_usd": 851745.1748837369,
    "exit": {
-    "25000": 0.003166487694044595,
-    "200000": 0.006218165880527482,
-    "1000000": 0.6748959243689363
+    "25000": 0.007851346580318275,
+    "200000": 0.013342995516314238,
+    "1000000": 0.7000423252947223
    },
    "exit_no_rfq": {
-    "25000": 0.003166487694044595,
-    "200000": 0.006218165880527482,
-    "1000000": 0.6748959243689363
+    "25000": 0.007851346580318275,
+    "1000000": 0.7000423252947223,
+    "200000": 0.0014904641275477193
    },
    "venues": {
     "25000": [
@@ -2072,35 +2207,40 @@
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.9896
+      "share": 0.9734
      },
      {
-      "venue": "uniswap-v4",
+      "venue": "uniswap-v4-fee",
       "kind": "amm",
-      "share": 0.0104
+      "share": 0.0266
      }
     ],
     "1000000": [
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.698
+      "share": 0.7216
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.2996
+      "share": 0.2642
+     },
+     {
+      "venue": "uniswap-v4-fee",
+      "kind": "amm",
+      "share": 0.0117
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.0025
+      "share": 0.0026
      }
     ]
    },
    "near": {
-    "1.1": 17209.441043828916,
-    "1.25": 109890.71419953679
+    "1.1": 0.0,
+    "1.25": 40276.215568322725
    }
   },
   {
@@ -2109,98 +2249,98 @@
    "loan": "USDC",
    "lltv": 0.77,
    "bonus": 0.07411385606874332,
-   "borrow_usd": 825893.3722045078,
+   "borrow_usd": 825854.1171363812,
    "exit": {
-    "25000": 0.07062677085511959,
-    "200000": 0.1166689398517744,
-    "1000000": 0.7170836601159557
+    "25000": 0.071238560829739,
+    "200000": 0.17426668971086945,
+    "1000000": 0.714973456802859
    },
    "exit_no_rfq": {
-    "25000": 0.429770366297307,
-    "200000": 0.9251698607459133,
-    "1000000": 0.9849908326178848
+    "25000": 0.29284343043657446,
+    "200000": 0.9070848498845466,
+    "1000000": 0.9812775237597747
    },
    "venues": {
     "25000": [
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.7455
+      "share": 0.6865
      },
      {
       "venue": "bebop",
       "kind": "rfq",
-      "share": 0.1637
+      "share": 0.1631
      },
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.0675
+      "share": 0.09
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.0232
+      "share": 0.0603
      }
     ],
     "200000": [
      {
-      "venue": "pmm-19",
-      "kind": "rfq",
-      "share": 0.6726
-     },
-     {
       "venue": "bebop",
       "kind": "rfq",
-      "share": 0.2939
+      "share": 0.636
+     },
+     {
+      "venue": "pmm-19",
+      "kind": "rfq",
+      "share": 0.3209
      },
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.0335
+      "share": 0.043
      }
     ],
     "1000000": [
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.4718
+      "share": 0.5298
      },
      {
       "venue": "bebop",
       "kind": "rfq",
-      "share": 0.2092
+      "share": 0.2081
      },
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.1399
+      "share": 0.1392
      },
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.08
+      "share": 0.0608
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.08
+      "share": 0.0421
      },
      {
       "venue": "kyberswap-limit-order-v2",
       "kind": "rfq",
-      "share": 0.0143
+      "share": 0.0147
      },
      {
       "venue": "hydrex-v4",
       "kind": "amm",
-      "share": 0.0048
+      "share": 0.0054
      }
     ]
    },
    "near": {
-    "1.1": 2.414217981039293e-06,
-    "1.25": 11794.872794367046
+    "1.1": 2.4773798743706238e-06,
+    "1.25": 12103.455740540663
    }
   },
   {
@@ -2209,47 +2349,62 @@
    "loan": "USDC",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 777788.5115139806,
+   "borrow_usd": 777763.6721539462,
    "exit": {
-    "25000": 0.0012130829123266906,
-    "200000": 0.0015511536221011202,
-    "1000000": 0.0075862961159761655
+    "25000": 0.0013610183162048317,
+    "200000": 0.0005549983082416832,
+    "1000000": 0.005966218836963355
    },
    "exit_no_rfq": {
-    "25000": 0.0012130829123266906,
-    "200000": 0.0015511536221011202,
-    "1000000": 0.007661335580425921
+    "25000": 0.0013610183162048317,
+    "200000": 0.0005549983082416832,
+    "1000000": 0.005966218836963355
    },
    "venues": {
     "25000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 1.0
+      "share": 0.6333
+     },
+     {
+      "venue": "solidly-v3",
+      "kind": "amm",
+      "share": 0.1881
+     },
+     {
+      "venue": "maverick-v2",
+      "kind": "amm",
+      "share": 0.103
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.0755
      }
     ],
     "200000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.9289
-     },
-     {
-      "venue": "hydrex-v4",
-      "kind": "amm",
-      "share": 0.0553
+      "share": 0.92
      },
      {
       "venue": "solidly-v3",
       "kind": "amm",
-      "share": 0.0158
+      "share": 0.04
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.04
      }
     ],
     "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.4859
+      "share": 0.486
      },
      {
       "venue": "aerodrome-cl",
@@ -2259,7 +2414,12 @@
      {
       "venue": "curve",
       "kind": "amm",
-      "share": 0.0741
+      "share": 0.0801
+     },
+     {
+      "venue": "alien-base-cl",
+      "kind": "amm",
+      "share": 0.0731
      },
      {
       "venue": "hydrex-v4",
@@ -2272,35 +2432,25 @@
       "share": 0.04
      },
      {
-      "venue": "aerodrome-cl-2",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
       "venue": "pancake-v3",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
-      "venue": "alien-base-cl",
       "kind": "amm",
       "share": 0.04
      },
      {
       "venue": "solidly-v3",
       "kind": "amm",
-      "share": 0.02
+      "share": 0.0308
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.02
+      "share": 0.01
      }
     ]
    },
    "near": {
-    "1.1": 9.34468309037865,
-    "1.25": 130312.38330365285
+    "1.1": 0.06432367965524351,
+    "1.25": 127039.54620708225
    }
   },
   {
@@ -2309,16 +2459,16 @@
    "loan": "WETH",
    "lltv": 0.945,
    "bonus": 0.016776817488561413,
-   "borrow_usd": 723126.6994720323,
+   "borrow_usd": 730892.4526871914,
    "exit": {
-    "25000": 0.0004505043169729106,
-    "200000": 0.00019246460634603224,
-    "1000000": 0.0042083489421325115
+    "25000": 0.00010486405883114447,
+    "200000": 0.0002130916662141935,
+    "1000000": 0.0029590021976669822
    },
    "exit_no_rfq": {
-    "25000": 0.0004505043169729106,
-    "200000": 0.00019246460634603224,
-    "1000000": 0.0042083489421325115
+    "25000": 0.00010486405883114447,
+    "200000": 0.0002130916662141935,
+    "1000000": 0.0029590021976669822
    },
    "venues": {
     "25000": [
@@ -2339,28 +2489,28 @@
      {
       "venue": "fluid-dex-t1",
       "kind": "amm",
-      "share": 0.8937
+      "share": 0.9065
      },
      {
       "venue": "quickswap-v4",
       "kind": "amm",
-      "share": 0.0656
+      "share": 0.0529
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.0345
+      "share": 0.036
      },
      {
       "venue": "aerodrome",
       "kind": "amm",
-      "share": 0.0061
+      "share": 0.0046
      }
     ]
    },
    "near": {
-    "1.1": 592358.3542308537,
-    "1.25": 629213.9731559901
+    "1.1": 599937.4808283007,
+    "1.25": 637264.6612662709
    }
   },
   {
@@ -2369,47 +2519,62 @@
    "loan": "USDC",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 688463.9003573334,
+   "borrow_usd": 688439.5234619624,
    "exit": {
-    "25000": 0.0012130829123266906,
-    "200000": 0.0015511536221011202,
-    "1000000": 0.0075862961159761655
+    "25000": 0.0013610183162048317,
+    "200000": 0.0005549983082416832,
+    "1000000": 0.005966218836963355
    },
    "exit_no_rfq": {
-    "25000": 0.0012130829123266906,
-    "200000": 0.0015511536221011202,
-    "1000000": 0.007661335580425921
+    "25000": 0.0013610183162048317,
+    "200000": 0.0005549983082416832,
+    "1000000": 0.005966218836963355
    },
    "venues": {
     "25000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 1.0
+      "share": 0.6333
+     },
+     {
+      "venue": "solidly-v3",
+      "kind": "amm",
+      "share": 0.1881
+     },
+     {
+      "venue": "maverick-v2",
+      "kind": "amm",
+      "share": 0.103
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.0755
      }
     ],
     "200000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.9289
-     },
-     {
-      "venue": "hydrex-v4",
-      "kind": "amm",
-      "share": 0.0553
+      "share": 0.92
      },
      {
       "venue": "solidly-v3",
       "kind": "amm",
-      "share": 0.0158
+      "share": 0.04
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.04
      }
     ],
     "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.4859
+      "share": 0.486
      },
      {
       "venue": "aerodrome-cl",
@@ -2419,7 +2584,12 @@
      {
       "venue": "curve",
       "kind": "amm",
-      "share": 0.0741
+      "share": 0.0801
+     },
+     {
+      "venue": "alien-base-cl",
+      "kind": "amm",
+      "share": 0.0731
      },
      {
       "venue": "hydrex-v4",
@@ -2432,35 +2602,25 @@
       "share": 0.04
      },
      {
-      "venue": "aerodrome-cl-2",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
       "venue": "pancake-v3",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
-      "venue": "alien-base-cl",
       "kind": "amm",
       "share": 0.04
      },
      {
       "venue": "solidly-v3",
       "kind": "amm",
-      "share": 0.02
+      "share": 0.0308
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.02
+      "share": 0.01
      }
     ]
    },
    "near": {
-    "1.1": 1051.7795882710789,
-    "1.25": 909838.2838638576
+    "1.1": 1.358670706257563e-06,
+    "1.25": 8369.29937958604
    }
   },
   {
@@ -2469,7 +2629,7 @@
    "loan": "USDC",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 650480.797904911,
+   "borrow_usd": 650465.1780740437,
    "exit": {
     "25000": null,
     "200000": null,
@@ -2497,58 +2657,58 @@
    "loan": "SOL",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 634616.6891477685,
+   "borrow_usd": 646494.8233814792,
    "exit": {
-    "25000": 0.0012452167288078408,
-    "200000": 0.019674558154734068,
-    "1000000": 0.46296499635705346
+    "25000": 0.0008203413848547614,
+    "200000": 0.016939314624154878,
+    "1000000": 0.483815506643523
    },
    "exit_no_rfq": {
-    "25000": 0.0017896335840521527,
-    "200000": 0.017899406421086894,
-    "1000000": 0.46109075489552986
+    "25000": 0.0024079536620109643,
+    "200000": 0.018074601920133326,
+    "1000000": 0.4543909089786726
    },
    "venues": {
     "25000": [
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.9633
+      "share": 0.7647
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.0367
+      "share": 0.2353
      }
     ],
     "200000": [
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.7518
+      "share": 0.7648
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.2482
+      "share": 0.2352
      }
     ],
     "1000000": [
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.8496
+      "share": 0.88
      },
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.1504
+      "share": 0.12
      }
     ]
    },
    "near": {
-    "1.1": 728536.0932946064,
-    "1.25": 730105.1816073743
+    "1.1": 541038.1499640518,
+    "1.25": 744413.1602327788
    }
   },
   {
@@ -2557,82 +2717,45 @@
    "loan": "USDC",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 592294.4583899681,
+   "borrow_usd": 592200.9154511642,
    "exit": {
-    "25000": 0.027078509763834857,
-    "200000": 0.7096923535408399,
-    "1000000": 0.9419186293981265
+    "25000": 0.03042973793662429,
+    "200000": 0.6764873187944165,
+    "1000000": 0.9352845954994058
    },
    "exit_no_rfq": {
-    "25000": 0.027078509763834857,
-    "200000": 0.70992821813298,
-    "1000000": 0.9419786324121655
+    "25000": 0.03042973793662429,
+    "200000": 0.6764873187944165,
+    "1000000": 0.9352845954994058
    },
    "venues": {
     "25000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.7721
+      "share": 0.7701
      },
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.2279
+      "share": 0.2299
      }
     ],
     "200000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.3253
+      "share": 0.4
      },
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.32
-     },
-     {
-      "venue": "uniswap",
-      "kind": "amm",
-      "share": 0.1647
-     },
-     {
-      "venue": "aerodrome-cl",
-      "kind": "amm",
-      "share": 0.1
-     },
-     {
-      "venue": "hydrex-v4",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
-      "venue": "kyberswap-limit-order-v2",
-      "kind": "rfq",
-      "share": 0.04
+      "share": 0.28
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.01
-     }
-    ],
-    "1000000": [
-     {
-      "venue": "uniswap-v4",
-      "kind": "amm",
-      "share": 0.6537
-     },
-     {
-      "venue": "hydrex-v4",
-      "kind": "amm",
-      "share": 0.0963
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.0803
+      "share": 0.12
      },
      {
       "venue": "aerodrome-cl",
@@ -2642,23 +2765,50 @@
      {
       "venue": "uniswap",
       "kind": "amm",
-      "share": 0.0795
+      "share": 0.08
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.04
+     }
+    ],
+    "1000000": [
+     {
+      "venue": "uniswap-v4",
+      "kind": "amm",
+      "share": 0.48
+     },
+     {
+      "venue": "uniswap",
+      "kind": "amm",
+      "share": 0.16
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.12
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.01
+      "share": 0.12
      },
      {
-      "venue": "kyberswap-limit-order-v2",
-      "kind": "rfq",
-      "share": 0.0002
+      "venue": "aerodrome-cl",
+      "kind": "amm",
+      "share": 0.08
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.04
      }
     ]
    },
    "near": {
-    "1.1": 40961.33633956466,
-    "1.25": 248325.79351022115
+    "1.1": 16862.103633566956,
+    "1.25": 154099.8588343612
    }
   },
   {
@@ -2667,98 +2817,98 @@
    "loan": "USDC",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 567332.5940562082,
+   "borrow_usd": 567317.0848246063,
    "exit": {
-    "25000": 0.0019502638745972911,
-    "200000": 0.007316067085272437,
-    "1000000": 0.31398197618606616
+    "25000": 0.0028326280591154385,
+    "200000": 0.010046633276261319,
+    "1000000": 0.21073599344435512
    },
    "exit_no_rfq": {
-    "25000": 0.0015556324280050493,
-    "200000": 0.008036466974134848,
-    "1000000": 0.33093470761075017
+    "25000": 0.001081827578859773,
+    "200000": 0.001771510322291281,
+    "1000000": 0.2162421497858893
    },
    "venues": {
     "25000": [
      {
       "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.76
+      "share": 0.564
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.24
+      "share": 0.3187
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.1173
      }
     ],
     "200000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.4592
-     },
-     {
-      "venue": "pmm-19",
-      "kind": "rfq",
-      "share": 0.3908
+      "share": 0.4714
      },
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.12
+      "share": 0.2
      },
      {
-      "venue": "pmm-21",
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.1836
+     },
+     {
+      "venue": "pmm-19",
       "kind": "rfq",
-      "share": 0.03
+      "share": 0.1184
+     },
+     {
+      "venue": "bebop",
+      "kind": "rfq",
+      "share": 0.0266
      }
     ],
     "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.48
+      "share": 0.5425
      },
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.16
+      "share": 0.2575
      },
      {
-      "venue": "pmm-19/uniswap-v4",
+      "venue": "pmm-19/uniswapv3",
       "kind": "rfq",
-      "share": 0.08
-     },
-     {
-      "venue": "aerodrome-cl-3",
-      "kind": "amm",
-      "share": 0.08
+      "share": 0.0996
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.08
+      "share": 0.0504
      },
      {
-      "venue": "aerodrome",
-      "kind": "amm",
-      "share": 0.07
-     },
-     {
-      "venue": "aerodrome-cl",
+      "venue": "aerodrome-cl-3",
       "kind": "amm",
       "share": 0.04
      },
      {
-      "venue": "kyberswap-limit-order-v2/uniswap-v4-fee",
-      "kind": "rfq",
+      "venue": "uniswap",
+      "kind": "amm",
       "share": 0.01
      }
     ]
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 613891.0725533884
+    "1.25": 113309.20751038192
    }
   },
   {
@@ -2767,16 +2917,16 @@
    "loan": "USDC",
    "lltv": 0.77,
    "bonus": 0.07411385606874332,
-   "borrow_usd": 523981.8308871621,
+   "borrow_usd": 523966.8881781156,
    "exit": {
-    "25000": 0.0013623298211670187,
-    "200000": 0.0008995649816577744,
-    "1000000": 0.0029810550025911597
+    "25000": 0.0,
+    "200000": 0.0054894419155100405,
+    "1000000": 0.006707944037608327
    },
    "exit_no_rfq": {
-    "25000": 0.0013623298211670187,
-    "200000": 0.0008995649816577744,
-    "1000000": 0.0015919551505531038
+    "25000": 0.0,
+    "200000": 0.001262696636828986,
+    "1000000": 0.002686938006943529
    },
    "venues": {
     "25000": [
@@ -2802,8 +2952,8 @@
     ]
    },
    "near": {
-    "1.1": 1757.4258123782092,
-    "1.25": 226405.0486023182
+    "1.1": 1778.2074289480754,
+    "1.25": 110445.13318430225
    }
   },
   {
@@ -2812,33 +2962,33 @@
    "loan": "cbBTC",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 426156.9450371636,
+   "borrow_usd": 432790.56523333624,
    "exit": {
-    "25000": 0.0016122286719540968,
-    "200000": 0.0024002936359620586,
-    "1000000": 0.0028876542576342645
+    "25000": 0.013532727269975231,
+    "200000": 0.014265754358792182,
+    "1000000": 0.014847377936016315
    },
    "exit_no_rfq": {
-    "25000": 0.0016122286719540968,
-    "200000": 0.0024002936359620586,
-    "1000000": 0.0028876542576342645
+    "25000": 0.013532727269975231,
+    "200000": 0.014265754358792182,
+    "1000000": 0.014847377936016315
    },
    "venues": {
     "25000": [
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.6506
+      "share": 0.653
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.3081
+      "share": 0.3037
      },
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.0413
+      "share": 0.0434
      }
     ],
     "200000": [
@@ -2862,8 +3012,8 @@
     ]
    },
    "near": {
-    "1.1": 197817.38820377842,
-    "1.25": 450926.8603817921
+    "1.1": 200941.52344818984,
+    "1.25": 458048.3602153628
    }
   },
   {
@@ -2872,72 +3022,102 @@
    "loan": "EURC",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 348404.38050751074,
+   "borrow_usd": 348843.2135627379,
    "exit": {
-    "25000": 0.0013189307561619623,
-    "200000": 0.0024106792683558087,
-    "1000000": 0.018660040105407782
+    "25000": 0.01123686466072138,
+    "200000": 0.012223149999240679,
+    "1000000": 0.03264111871232489
    },
    "exit_no_rfq": {
-    "25000": 0.0013189307561619623,
-    "200000": 0.0015386462144912905,
-    "1000000": 0.017667830248292993
+    "25000": 0.0,
+    "200000": 0.000885341108817217,
+    "1000000": 0.02310415598502058
    },
    "venues": {
     "25000": [
      {
-      "venue": "hanji",
+      "venue": "manta-prop",
+      "kind": "maker_pool",
+      "share": 0.5298
+     },
+     {
+      "venue": "pmm-13/spire-prop",
+      "kind": "rfq",
+      "share": 0.2
+     },
+     {
+      "venue": "pmm-13/aero-cl",
+      "kind": "rfq",
+      "share": 0.1927
+     },
+     {
+      "venue": "lunarbase",
       "kind": "amm",
-      "share": 1.0
+      "share": 0.04
+     },
+     {
+      "venue": "spire-prop",
+      "kind": "maker_pool",
+      "share": 0.0375
      }
     ],
     "200000": [
      {
-      "venue": "hanji",
-      "kind": "amm",
-      "share": 0.4895
-     },
-     {
-      "venue": "kipseli-prop",
+      "venue": "manta-prop",
       "kind": "maker_pool",
-      "share": 0.1475
+      "share": 0.2596
      },
      {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.12
+      "venue": "pmm-13/aero-cl",
+      "kind": "rfq",
+      "share": 0.1793
      },
      {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.1043
+      "venue": "spire-prop",
+      "kind": "maker_pool",
+      "share": 0.16
      },
      {
       "venue": "metric-propamm/kipseli-prop",
       "kind": "maker_pool",
-      "share": 0.08
+      "share": 0.1392
      },
      {
-      "venue": "manta-prop",
-      "kind": "maker_pool",
-      "share": 0.0587
-     }
-    ],
-    "1000000": [
-     {
-      "venue": "uniswapv3",
+      "venue": "lunarbase",
       "kind": "amm",
-      "share": 0.2962
+      "share": 0.0873
      },
      {
-      "venue": "metric-propamm/uniswapv3",
+      "venue": "bebop/aero-cl",
+      "kind": "rfq",
+      "share": 0.04
+     },
+     {
+      "venue": "flux-prop",
       "kind": "maker_pool",
-      "share": 0.1553
+      "share": 0.04
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.1269
+      "share": 0.04
+     },
+     {
+      "venue": "kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.04
+     },
+     {
+      "venue": "metric-propamm/aero-cl",
+      "kind": "maker_pool",
+      "share": 0.0146
+     }
+    ],
+    "1000000": [
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.3481
      },
      {
       "venue": "pmm-19/uniswapv3",
@@ -2947,21 +3127,36 @@
      {
       "venue": "hanji",
       "kind": "amm",
-      "share": 0.0628
+      "share": 0.1159
+     },
+     {
+      "venue": "metric-propamm/uniswapv3",
+      "kind": "maker_pool",
+      "share": 0.0892
      },
      {
       "venue": "woofi-v3/uniswapv3",
       "kind": "maker_pool",
-      "share": 0.0603
-     },
-     {
-      "venue": "kipseli-prop",
-      "kind": "maker_pool",
-      "share": 0.0524
+      "share": 0.0711
      },
      {
       "venue": "manta-prop",
       "kind": "maker_pool",
+      "share": 0.053
+     },
+     {
+      "venue": "native-v2/uniswapv3",
+      "kind": "rfq",
+      "share": 0.0505
+     },
+     {
+      "venue": "kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.04
+     },
+     {
+      "venue": "elfomofi",
+      "kind": "amm",
       "share": 0.04
      },
      {
@@ -2972,23 +3167,13 @@
      {
       "venue": "spire-prop",
       "kind": "maker_pool",
-      "share": 0.0261
-     },
-     {
-      "venue": "elfomofi",
-      "kind": "amm",
-      "share": 0.01
-     },
-     {
-      "venue": "pmm-13/manta-prop",
-      "kind": "rfq",
-      "share": 0.01
+      "share": 0.0323
      }
     ]
    },
    "near": {
-    "1.1": 0.0004136943876275889,
-    "1.25": 128251.43154969491
+    "1.1": 5.739257474558183e-05,
+    "1.25": 122803.67722645831
    }
   },
   {
@@ -2997,16 +3182,16 @@
    "loan": "WETH",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 315528.7362770996,
+   "borrow_usd": 318918.3957892813,
    "exit": {
-    "25000": 0.0004505043169729106,
-    "200000": 0.00019246460634603224,
-    "1000000": 0.0042083489421325115
+    "25000": 0.00010486405883114447,
+    "200000": 0.0002130916662141935,
+    "1000000": 0.0029590021976669822
    },
    "exit_no_rfq": {
-    "25000": 0.0004505043169729106,
-    "200000": 0.00019246460634603224,
-    "1000000": 0.0042083489421325115
+    "25000": 0.00010486405883114447,
+    "200000": 0.0002130916662141935,
+    "1000000": 0.0029590021976669822
    },
    "venues": {
     "25000": [
@@ -3027,28 +3212,28 @@
      {
       "venue": "fluid-dex-t1",
       "kind": "amm",
-      "share": 0.8937
+      "share": 0.9065
      },
      {
       "venue": "quickswap-v4",
       "kind": "amm",
-      "share": 0.0656
+      "share": 0.0529
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.0345
+      "share": 0.036
      },
      {
       "venue": "aerodrome",
       "kind": "amm",
-      "share": 0.0061
+      "share": 0.0046
      }
     ]
    },
    "near": {
-    "1.1": 333860.90387221216,
-    "1.25": 351676.62159557507
+    "1.1": 338132.598596044,
+    "1.25": 356176.26546384837
    }
   },
   {
@@ -3057,72 +3242,67 @@
    "loan": "USDC",
    "lltv": 0.77,
    "bonus": 0.07411385606874332,
-   "borrow_usd": 288190.10588826647,
+   "borrow_usd": 289645.825799659,
    "exit": {
-    "25000": 0.0029189220269562055,
-    "200000": 0.02216375720853292,
-    "1000000": 0.5860314570098796
+    "25000": 0.0,
+    "200000": 0.015360572696371144,
+    "1000000": 0.5418285597189604
    },
    "exit_no_rfq": {
-    "25000": 0.0029189220269562055,
-    "200000": 0.02216375720853292,
-    "1000000": 0.5866931220834964
+    "25000": 0.0,
+    "200000": 0.015360572696371144,
+    "1000000": 0.5418285597189604
    },
    "venues": {
     "25000": [
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.5787
+      "share": 0.5314
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.4
-     },
-     {
-      "venue": "uniswap-v4-fee",
-      "kind": "amm",
-      "share": 0.0213
+      "share": 0.4686
      }
     ],
     "200000": [
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.5171
+      "share": 0.5294
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.47
+      "share": 0.4569
      },
      {
       "venue": "uniswap-v4-fee",
       "kind": "amm",
-      "share": 0.0129
+      "share": 0.0137
      }
     ],
     "1000000": [
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.351
+      "share": 0.3031
      },
      {
       "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.2609
+      "share": 0.2911
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.2424
+      "share": 0.2458
      },
      {
       "venue": "uniswap-v4-doppler",
       "kind": "amm",
-      "share": 0.1056
+      "share": 0.12
      },
      {
       "venue": "uniswap-v4-fee",
@@ -3132,8 +3312,8 @@
     ]
    },
    "near": {
-    "1.1": 433.47341745615915,
-    "1.25": 38235.38770218273
+    "1.1": 434.6600287179839,
+    "1.25": 42944.40485911872
    }
   },
   {
@@ -3142,103 +3322,108 @@
    "loan": "XSGD",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 248264.30615075649,
+   "borrow_usd": 249925.41995708653,
    "exit": {
-    "25000": 0.0011292219963938699,
-    "200000": 0.009308616940442604,
-    "1000000": 0.6764892266153568
+    "25000": 0.00023285673275597052,
+    "200000": 0.008045732980214826,
+    "1000000": 0.6665313431143001
    },
    "exit_no_rfq": {
-    "25000": 0.0011292219963938699,
-    "1000000": 0.6764892266153568,
-    "200000": 0.02514867289912881
+    "25000": 0.00023285673275597052,
+    "200000": 0.019682776367076382,
+    "1000000": 0.6742673268891941
    },
    "venues": {
     "25000": [
      {
-      "venue": "hanji",
-      "kind": "amm",
-      "share": 0.9813
+      "venue": "metric-propamm/kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.64
      },
      {
-      "venue": "aero-cl",
+      "venue": "kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.32
+     },
+     {
+      "venue": "pancake-v3",
       "kind": "amm",
-      "share": 0.0187
+      "share": 0.04
      }
     ],
     "200000": [
      {
       "venue": "hanji",
       "kind": "amm",
-      "share": 0.3696
+      "share": 0.4252
      },
      {
-      "venue": "metric-propamm/elfomofi",
+      "venue": "metric-propamm/aero-cl",
       "kind": "maker_pool",
-      "share": 0.2
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.16
+      "share": 0.3739
      },
      {
       "venue": "kipseli-prop",
       "kind": "maker_pool",
-      "share": 0.12
+      "share": 0.16
      },
      {
-      "venue": "pmm-13/aero-cl",
-      "kind": "rfq",
-      "share": 0.0732
-     },
-     {
-      "venue": "bebop/aero-cl",
-      "kind": "rfq",
-      "share": 0.04
-     },
-     {
-      "venue": "uniswapv3",
+      "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.03
+      "share": 0.0324
      },
      {
-      "venue": "pmm-21/kipseli-prop",
+      "venue": "pmm-13/kipseli-prop",
       "kind": "rfq",
-      "share": 0.0072
+      "share": 0.0085
      }
     ],
     "1000000": [
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.5953
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.186
+      "share": 0.5193
      },
      {
       "venue": "hanji",
       "kind": "amm",
-      "share": 0.1098
+      "share": 0.111
      },
      {
       "venue": "metric-propamm/aero-cl",
       "kind": "maker_pool",
-      "share": 0.0847
+      "share": 0.08
+     },
+     {
+      "venue": "kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.08
+     },
+     {
+      "venue": "native-v2/aero-cl",
+      "kind": "rfq",
+      "share": 0.08
+     },
+     {
+      "venue": "pmm-19/aero-cl",
+      "kind": "rfq",
+      "share": 0.0661
+     },
+     {
+      "venue": "pmm-13/aero-cl",
+      "kind": "rfq",
+      "share": 0.04
      },
      {
       "venue": "aero-v2-volatile",
       "kind": "amm",
-      "share": 0.0242
+      "share": 0.0235
      }
     ]
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 1619.427482446029
+    "1.25": 1248.911706070361
    }
   },
   {
@@ -3247,16 +3432,16 @@
    "loan": "USDC",
    "lltv": 0.77,
    "bonus": 0.07411385606874332,
-   "borrow_usd": 238586.97864671508,
+   "borrow_usd": 238587.77340458828,
    "exit": {
-    "25000": 0.8162469388973386,
-    "200000": 0.9786179257412833,
-    "1000000": 0.999818220548351
+    "25000": 0.8133249496448739,
+    "200000": 0.9888307524710395,
+    "1000000": 0.9998153302146306
    },
    "exit_no_rfq": {
-    "25000": 0.8162469388973386,
-    "1000000": 0.999818220548351,
-    "200000": 0.9887331773098729
+    "25000": 0.8133249496448739,
+    "1000000": 0.9998153302146306,
+    "200000": 0.9884135562765646
    },
    "venues": {
     "25000": [
@@ -3268,12 +3453,12 @@
      {
       "venue": "aerodrome-cl-3",
       "kind": "amm",
-      "share": 0.1772
+      "share": 0.18
      },
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.1428
+      "share": 0.14
      },
      {
       "venue": "aerodrome",
@@ -3285,29 +3470,29 @@
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.6168
+      "share": 0.6166
      },
      {
       "venue": "uniswap-v4-fee",
       "kind": "amm",
-      "share": 0.3179
+      "share": 0.3176
      },
      {
       "venue": "aerodrome",
       "kind": "amm",
-      "share": 0.0432
+      "share": 0.0433
      },
      {
       "venue": "aerodrome-cl-3",
       "kind": "amm",
-      "share": 0.0222
+      "share": 0.0225
      }
     ],
     "1000000": [
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.8582
+      "share": 0.8573
      },
      {
       "venue": "aerodrome",
@@ -3317,13 +3502,13 @@
      {
       "venue": "uniswap-v4-fee",
       "kind": "amm",
-      "share": 0.0618
+      "share": 0.0627
      }
     ]
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 1.6418667839747192
+    "1.25": 1.667709419311911
    }
   },
   {
@@ -3332,128 +3517,123 @@
    "loan": "WETH",
    "lltv": 0.965,
    "bonus": 0.010611419909045017,
-   "borrow_usd": 230146.74967968243,
+   "borrow_usd": 232618.51573453762,
    "exit": {
-    "25000": 0.0012784571996472538,
-    "200000": 0.04515540834000398,
-    "1000000": 0.6185859991150995
+    "25000": 0.0012486935395992216,
+    "200000": 0.09387638900084716,
+    "1000000": 0.6574031940326583
    },
    "exit_no_rfq": {
-    "25000": 0.0012661209930138195,
-    "200000": 0.04457531465763542,
-    "1000000": 0.6102191653630752
+    "200000": 0.09387638900084716,
+    "1000000": 0.6574031940326583,
+    "25000": 0.001353729735108944
    },
    "venues": {
     "25000": [
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.2889
+      "share": 0.3087
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.2011
+      "share": 0.28
      },
      {
       "venue": "aerodrome-cl",
       "kind": "amm",
-      "share": 0.1817
+      "share": 0.1713
      },
      {
       "venue": "quickswap-v4",
       "kind": "amm",
-      "share": 0.1303
-     },
-     {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.1
+      "share": 0.1199
      },
      {
       "venue": "kyberswap-limit-order-v2/quickswap-v4",
       "kind": "rfq",
-      "share": 0.0979
-     }
-    ],
-    "200000": [
-     {
-      "venue": "quickswap-v4",
-      "kind": "amm",
-      "share": 0.2918
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.2273
-     },
-     {
-      "venue": "maverick-v2",
-      "kind": "amm",
-      "share": 0.1684
-     },
-     {
-      "venue": "aerodrome",
-      "kind": "amm",
-      "share": 0.1241
-     },
-     {
-      "venue": "aerodrome-cl",
-      "kind": "amm",
-      "share": 0.1015
-     },
-     {
-      "venue": "uniswap-v4",
-      "kind": "amm",
-      "share": 0.0437
+      "share": 0.08
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.0433
+      "share": 0.04
+     }
+    ],
+    "200000": [
+     {
+      "venue": "aerodrome",
+      "kind": "amm",
+      "share": 0.36
+     },
+     {
+      "venue": "quickswap-v4",
+      "kind": "amm",
+      "share": 0.2921
+     },
+     {
+      "venue": "maverick-v2",
+      "kind": "amm",
+      "share": 0.1697
+     },
+     {
+      "venue": "aerodrome-cl",
+      "kind": "amm",
+      "share": 0.1007
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.0401
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.0373
      }
     ],
     "1000000": [
      {
       "venue": "aerodrome",
       "kind": "amm",
-      "share": 0.7331
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.0745
+      "share": 0.8337
      },
      {
       "venue": "quickswap-v4",
       "kind": "amm",
-      "share": 0.0584
-     },
-     {
-      "venue": "aerodrome-cl",
-      "kind": "amm",
-      "share": 0.0409
-     },
-     {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.04
+      "share": 0.0585
      },
      {
       "venue": "maverick-v2",
       "kind": "amm",
-      "share": 0.0337
+      "share": 0.0339
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.0235
+     },
+     {
+      "venue": "aerodrome-cl",
+      "kind": "amm",
+      "share": 0.0231
      },
      {
       "venue": "aero-v2-volatile",
       "kind": "amm",
-      "share": 0.0193
+      "share": 0.0167
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.0106
      }
     ]
    },
    "near": {
-    "1.1": 244263.3611811308,
-    "1.25": 244265.7484796914
+    "1.1": 246257.71581600906,
+    "1.25": 246260.12260643538
    }
   },
   {
@@ -3462,123 +3642,118 @@
    "loan": "WETH",
    "lltv": 0.625,
    "bonus": 0.12676056338028174,
-   "borrow_usd": 228438.5286054618,
+   "borrow_usd": 230893.83707589228,
    "exit": {
-    "25000": 0.002136567293031133,
-    "200000": 0.005286763932850658,
-    "1000000": 0.022739263028065726
+    "25000": 0.0,
+    "200000": 0.0005832673122121435,
+    "1000000": 0.014514313382118615
    },
    "exit_no_rfq": {
-    "25000": 0.02084847834605985,
-    "200000": 0.0031323810853237655,
-    "1000000": 0.017829562740911964
+    "25000": 0.0007175408953279394,
+    "200000": 0.0021190542722616668,
+    "1000000": 0.01585146584269992
    },
    "venues": {
     "25000": [
      {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.6879
+     },
+     {
+      "venue": "metric-propamm/aero-cl",
+      "kind": "maker_pool",
+      "share": 0.1821
+     },
+     {
       "venue": "pmm-19/uniswapv3",
       "kind": "rfq",
-      "share": 1.0
+      "share": 0.0536
+     },
+     {
+      "venue": "pmm-8/aero-cl",
+      "kind": "rfq",
+      "share": 0.0505
+     },
+     {
+      "venue": "aero-v2-volatile",
+      "kind": "amm",
+      "share": 0.0259
      }
     ],
     "200000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.4047
+      "share": 0.8487
      },
      {
       "venue": "pmm-19/uniswapv3",
       "kind": "rfq",
-      "share": 0.1648
+      "share": 0.0701
      },
      {
-      "venue": "pmm-1/uniswapv3",
-      "kind": "rfq",
-      "share": 0.1291
-     },
-     {
-      "venue": "pmm-1/aero-cl",
-      "kind": "rfq",
-      "share": 0.1
-     },
-     {
-      "venue": "bebop/uniswapv3",
-      "kind": "rfq",
-      "share": 0.0505
+      "venue": "metric-propamm/aero-cl",
+      "kind": "maker_pool",
+      "share": 0.0582
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.0361
-     },
-     {
-      "venue": "aero-v2-volatile",
-      "kind": "amm",
-      "share": 0.0334
-     },
-     {
-      "venue": "pmm-21/aerodrome-cl",
-      "kind": "rfq",
-      "share": 0.0301
-     },
-     {
-      "venue": "aerodrome",
-      "kind": "amm",
-      "share": 0.0295
-     },
-     {
-      "venue": "pmm-21/uniswap-v4",
-      "kind": "rfq",
-      "share": 0.0219
+      "share": 0.0231
      }
     ],
     "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.5
+      "share": 0.4374
      },
      {
       "venue": "bebop/uniswapv3",
       "kind": "rfq",
-      "share": 0.12
+      "share": 0.1651
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.11
+      "share": 0.1341
      },
      {
-      "venue": "aero-v2-volatile",
-      "kind": "amm",
-      "share": 0.08
-     },
-     {
-      "venue": "aerodrome",
-      "kind": "amm",
-      "share": 0.08
+      "venue": "pmm-1/aero-cl",
+      "kind": "rfq",
+      "share": 0.0625
      },
      {
       "venue": "pmm-19/uniswapv3",
       "kind": "rfq",
-      "share": 0.04
+      "share": 0.0513
      },
      {
       "venue": "pmm-1/uniswapv3",
       "kind": "rfq",
-      "share": 0.04
+      "share": 0.0477
      },
      {
-      "venue": "aerodrome-cl",
+      "venue": "aero-v2-volatile",
       "kind": "amm",
-      "share": 0.03
+      "share": 0.0452
+     },
+     {
+      "venue": "aerodrome",
+      "kind": "amm",
+      "share": 0.0415
+     },
+     {
+      "venue": "metric-propamm/uniswap-v4",
+      "kind": "maker_pool",
+      "share": 0.0152
      }
     ]
    },
    "near": {
-    "1.1": 2798.5575638656373,
-    "1.25": 2798.5575638656373
+    "1.1": 0.0,
+    "1.25": 2882.9484620016765
    }
   },
   {
@@ -3587,16 +3762,16 @@
    "loan": "MXNB",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 215448.25362476092,
+   "borrow_usd": 215456.84630504253,
    "exit": {
-    "25000": 0.04220062129380586,
-    "200000": 0.553099362498817,
-    "1000000": 0.9106466419415584
+    "25000": 0.03449451568333606,
+    "200000": 0.5473389224436556,
+    "1000000": 0.9094532045073384
    },
    "exit_no_rfq": {
-    "25000": 0.04220062129380586,
-    "200000": 0.553099362498817,
-    "1000000": 0.9106466419415584
+    "25000": 0.03449451568333606,
+    "200000": 0.5473389224436556,
+    "1000000": 0.9094532045073384
    },
    "venues": {
     "25000": [
@@ -3610,7 +3785,7 @@
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.9387
+      "share": 0.9386
      },
      {
       "venue": "uniswap",
@@ -3632,20 +3807,20 @@
      {
       "venue": "uniswap-v4",
       "kind": "amm",
-      "share": 0.6833
+      "share": 0.3797
+     },
+     {
+      "venue": "uniswap",
+      "kind": "amm",
+      "share": 0.3235
      },
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.2367
+      "share": 0.2568
      },
      {
       "venue": "aerodrome-cl-3",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
-      "venue": "uniswap",
       "kind": "amm",
       "share": 0.04
      }
@@ -3653,7 +3828,7 @@
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 42.872638213135296
+    "1.25": 42.86984302637568
    }
   },
   {
@@ -3662,16 +3837,16 @@
    "loan": "WETH",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 160619.68015288154,
+   "borrow_usd": 162345.18351636775,
    "exit": {
-    "25000": 0.00011701170771405422,
-    "200000": 0.00022129309866325553,
-    "1000000": 0.001108119976027333
+    "25000": 0.00011742222520438883,
+    "200000": 0.00022133435885030028,
+    "1000000": 0.001085283630231415
    },
    "exit_no_rfq": {
-    "25000": 0.00011701170771405422,
-    "200000": 0.00022129309866325553,
-    "1000000": 0.001108119976027333
+    "25000": 0.00011742222520438883,
+    "200000": 0.00022133435885030028,
+    "1000000": 0.001085283630231415
    },
    "venues": {
     "25000": [
@@ -3697,8 +3872,8 @@
     ]
    },
    "near": {
-    "1.1": 180866.7611186187,
-    "1.25": 180867.66228238537
+    "1.1": 182934.94299857155,
+    "1.25": 182935.85446699872
    }
   },
   {
@@ -3707,65 +3882,53 @@
    "loan": "VCHF",
    "lltv": 0.77,
    "bonus": 0.07411385606874332,
-   "borrow_usd": 155165.57433123735,
+   "borrow_usd": 156839.26551708893,
    "exit": {
-    "25000": 0.03324020551334883,
-    "200000": 0.21802596936402785,
-    "1000000": 0.8441128415245686
+    "25000": 0.0,
+    "200000": 0.18114670300639146,
+    "1000000": 0.8363153743903813
    },
    "exit_no_rfq": {
-    "25000": 0.03324020551334883,
-    "200000": 0.21802596936402785,
-    "1000000": 0.9445083639532912
+    "25000": 0.0,
+    "200000": 0.18114670300639146,
+    "1000000": 0.8382312644702208
    },
    "venues": {
     "25000": [
      {
-      "venue": "aero-cl",
+      "venue": "solidly-v3",
       "kind": "amm",
-      "share": 0.96
+      "share": 0.44
      },
      {
-      "venue": "aerodrome-cl-2",
+      "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.04
+      "share": 0.36
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.12
+     },
+     {
+      "venue": "maverick-v2",
+      "kind": "amm",
+      "share": 0.08
      }
     ],
     "200000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.92
-     },
-     {
-      "venue": "hydrex-v4",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
-      "venue": "solidly-v3",
-      "kind": "amm",
-      "share": 0.04
-     }
-    ],
-    "1000000": [
-     {
-      "venue": "kyberswap-limit-order-v2/synthswap",
-      "kind": "rfq",
-      "share": 0.52
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.24
-     },
-     {
-      "venue": "curve",
-      "kind": "amm",
-      "share": 0.04
+      "share": 0.84
      },
      {
       "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.08
+     },
+     {
+      "venue": "solidly-v3",
       "kind": "amm",
       "share": 0.04
      },
@@ -3773,27 +3936,54 @@
       "venue": "aerodrome",
       "kind": "amm",
       "share": 0.04
+     }
+    ],
+    "1000000": [
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.28
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.2402
+     },
+     {
+      "venue": "aerodrome",
+      "kind": "amm",
+      "share": 0.16
+     },
+     {
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.08
      },
      {
       "venue": "sharkswap-v2",
       "kind": "amm",
-      "share": 0.04
+      "share": 0.08
      },
      {
       "venue": "aave-v3",
       "kind": "amm",
-      "share": 0.04
+      "share": 0.08
      },
      {
       "venue": "uniswap-v4",
       "kind": "amm",
       "share": 0.04
+     },
+     {
+      "venue": "alien-base-cl",
+      "kind": "amm",
+      "share": 0.0398
      }
     ]
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 226711.6719568284
+    "1.25": 0.0
    }
   },
   {
@@ -3802,26 +3992,51 @@
    "loan": "EURC",
    "lltv": 0.86,
    "bonus": 0.04384133611691032,
-   "borrow_usd": 141839.28188580705,
+   "borrow_usd": 142018.27968449122,
    "exit": {
-    "25000": 0.0007464699047442513,
-    "200000": 0.0023693284382790836,
-    "1000000": 0.18052223194784156
+    "25000": 0.0,
+    "200000": 0.0008743542204927568,
+    "1000000": 0.16284063084250977
    },
    "exit_no_rfq": {
-    "25000": 0.0007464699047442513,
-    "200000": 0.0017460382980886147,
-    "1000000": 0.1955384055150664
+    "25000": 0.0,
+    "1000000": 0.16284063084250977,
+    "200000": 0.0011501686004318223
    },
    "venues": {
     "25000": [
      {
-      "venue": "aero-cl",
+      "venue": "solidly-v3",
       "kind": "amm",
-      "share": 0.96
+      "share": 0.44
      },
      {
-      "venue": "aerodrome-cl-2",
+      "venue": "hydrex-v4",
+      "kind": "amm",
+      "share": 0.2
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.12
+     },
+     {
+      "venue": "maverick-v2",
+      "kind": "amm",
+      "share": 0.08
+     },
+     {
+      "venue": "quickswap-v4",
+      "kind": "amm",
+      "share": 0.08
+     },
+     {
+      "venue": "uniswapv3",
+      "kind": "amm",
+      "share": 0.04
+     },
+     {
+      "venue": "uniswap-v4",
       "kind": "amm",
       "share": 0.04
      }
@@ -3830,29 +4045,19 @@
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.92
-     },
-     {
-      "venue": "hydrex-v4",
-      "kind": "amm",
-      "share": 0.04
-     },
-     {
-      "venue": "solidly-v3",
-      "kind": "amm",
-      "share": 0.04
+      "share": 1.0
      }
     ],
     "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.48
+      "share": 0.4895
      },
      {
       "venue": "curve",
       "kind": "amm",
-      "share": 0.29
+      "share": 0.33
      },
      {
       "venue": "hydrex-v4",
@@ -3860,19 +4065,69 @@
       "share": 0.08
      },
      {
-      "venue": "alien-base-cl",
-      "kind": "amm",
-      "share": 0.08
-     },
-     {
-      "venue": "aerodrome-cl-2",
+      "venue": "quickswap-v4",
       "kind": "amm",
       "share": 0.04
      },
      {
       "venue": "solidly-v3",
       "kind": "amm",
-      "share": 0.02
+      "share": 0.0309
+     },
+     {
+      "venue": "aerodrome-cl-2",
+      "kind": "amm",
+      "share": 0.0296
+     }
+    ]
+   },
+   "near": {
+    "1.1": 1.5576911925817492e-06,
+    "1.25": 84675.95566778205
+   }
+  },
+  {
+   "market": "0x41640803a24fb0ac8a3c6a5602f78ff8291a6c6ecd87f23c8bc08e46f52033f5",
+   "collateral": "steakUSDC",
+   "loan": "XSGD",
+   "lltv": 0.915,
+   "bonus": 0.026167265264238182,
+   "borrow_usd": 131060.83004218481,
+   "exit": {
+    "25000": 0.0,
+    "200000": 0.00655875513303672,
+    "1000000": 0.6641950792932529
+   },
+   "exit_no_rfq": {
+    "25000": 0.0,
+    "200000": 0.00655875513303672,
+    "1000000": 0.6684722201815456
+   },
+   "venues": {
+    "25000": [
+     {
+      "venue": "erc4626",
+      "kind": "vault",
+      "share": 1.0
+     }
+    ],
+    "200000": [
+     {
+      "venue": "erc4626",
+      "kind": "vault",
+      "share": 1.0
+     }
+    ],
+    "1000000": [
+     {
+      "venue": "erc4626",
+      "kind": "vault",
+      "share": 0.55
+     },
+     {
+      "venue": "uniswap-v4",
+      "kind": "amm",
+      "share": 0.44
      },
      {
       "venue": "uniswapv3",
@@ -3882,58 +4137,8 @@
     ]
    },
    "near": {
-    "1.1": 38215.362187141865,
-    "1.25": 83578.42162557947
-   }
-  },
-  {
-   "market": "0x41640803a24fb0ac8a3c6a5602f78ff8291a6c6ecd87f23c8bc08e46f52033f5",
-   "collateral": "steakUSDC",
-   "loan": "XSGD",
-   "lltv": 0.915,
-   "bonus": 0.026167265264238182,
-   "borrow_usd": 131077.07443054838,
-   "exit": {
-    "25000": 0.0014326803967580348,
-    "200000": 0.009061364920178283,
-    "1000000": 0.6736204088574779
-   },
-   "exit_no_rfq": {
-    "25000": 0.0014326803967580348,
-    "200000": 0.009061364920178283,
-    "1000000": 0.6733671787319304
-   },
-   "venues": {
-    "25000": [
-     {
-      "venue": "erc4626",
-      "kind": "vault",
-      "share": 1.0
-     }
-    ],
-    "200000": [
-     {
-      "venue": "erc4626",
-      "kind": "vault",
-      "share": 1.0
-     }
-    ],
-    "1000000": [
-     {
-      "venue": "erc4626",
-      "kind": "vault",
-      "share": 0.56
-     },
-     {
-      "venue": "uniswap-v4",
-      "kind": "amm",
-      "share": 0.44
-     }
-    ]
-   },
-   "near": {
-    "1.1": 1270.782367492399,
-    "1.25": 161117.62226244283
+    "1.1": 1270.6526734237189,
+    "1.25": 161101.17876261607
    },
    "price_source": "oracle"
   },
@@ -3943,158 +4148,148 @@
    "loan": "WETH",
    "lltv": 0.915,
    "bonus": 0.026167265264238182,
-   "borrow_usd": 126484.749980423,
+   "borrow_usd": 127842.84962783166,
    "exit": {
     "25000": 0.0,
     "200000": 0.0,
-    "1000000": 0.0006615398929289418
+    "1000000": 0.0
    },
    "exit_no_rfq": {
-    "25000": 0.017383642860539394,
-    "200000": 0.01758031788529013,
-    "1000000": 0.01889227476210975
+    "25000": 0.0001590719387760675,
+    "200000": 0.0004642618224537376,
+    "1000000": 0.0011693164417020396
    },
    "venues": {
     "25000": [
      {
-      "venue": "pmm-13/hanji",
-      "kind": "rfq",
-      "share": 0.4
-     },
-     {
-      "venue": "metric-propamm/hanji",
+      "venue": "kipseli-prop",
       "kind": "maker_pool",
-      "share": 0.32
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.16
-     },
-     {
-      "venue": "hanji",
-      "kind": "amm",
-      "share": 0.08
-     },
-     {
-      "venue": "uniswapv3",
-      "kind": "amm",
-      "share": 0.04
-     }
-    ],
-    "200000": [
-     {
-      "venue": "hanji",
-      "kind": "amm",
-      "share": 0.5229
-     },
-     {
-      "venue": "aero-cl",
-      "kind": "amm",
-      "share": 0.2112
-     },
-     {
-      "venue": "metric-propamm/kipseli-prop",
-      "kind": "maker_pool",
-      "share": 0.1329
-     },
-     {
-      "venue": "pancake-v3",
-      "kind": "amm",
-      "share": 0.0648
+      "share": 0.6011
      },
      {
       "venue": "pmm-13/aero-cl",
       "kind": "rfq",
-      "share": 0.0504
+      "share": 0.3989
+     }
+    ],
+    "200000": [
+     {
+      "venue": "pmm-13/aero-cl",
+      "kind": "rfq",
+      "share": 0.2985
      },
      {
-      "venue": "pmm-21/aerodrome-cl-3",
+      "venue": "hanji",
+      "kind": "amm",
+      "share": 0.159
+     },
+     {
+      "venue": "kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.1512
+     },
+     {
+      "venue": "metric-propamm/hanji",
+      "kind": "maker_pool",
+      "share": 0.1246
+     },
+     {
+      "venue": "metric-propamm/aero-cl",
+      "kind": "maker_pool",
+      "share": 0.0917
+     },
+     {
+      "venue": "aero-cl",
+      "kind": "amm",
+      "share": 0.08
+     },
+     {
+      "venue": "bebop/aero-cl",
       "kind": "rfq",
-      "share": 0.0178
+      "share": 0.0719
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.0231
      }
     ],
     "1000000": [
      {
       "venue": "aero-cl",
       "kind": "amm",
-      "share": 0.2971
+      "share": 0.1873
      },
      {
       "venue": "uniswapv3",
       "kind": "amm",
-      "share": 0.12
+      "share": 0.1857
      },
      {
       "venue": "metric-propamm/aero-cl",
       "kind": "maker_pool",
-      "share": 0.0975
+      "share": 0.1434
      },
      {
       "venue": "hanji",
       "kind": "amm",
-      "share": 0.0886
-     },
-     {
-      "venue": "bebop/aero-cl",
-      "kind": "rfq",
-      "share": 0.08
-     },
-     {
-      "venue": "pancake-v3",
-      "kind": "amm",
-      "share": 0.0644
+      "share": 0.0921
      },
      {
       "venue": "pmm-13/aero-cl",
+      "kind": "rfq",
+      "share": 0.0622
+     },
+     {
+      "venue": "native-v2/aero-cl",
       "kind": "rfq",
       "share": 0.06
      },
      {
       "venue": "pmm-21/aero-cl",
       "kind": "rfq",
-      "share": 0.04
+      "share": 0.0516
      },
      {
-      "venue": "pmm-19/elfomofi",
+      "venue": "kipseli-prop",
+      "kind": "maker_pool",
+      "share": 0.0515
+     },
+     {
+      "venue": "pancake-v3",
+      "kind": "amm",
+      "share": 0.0432
+     },
+     {
+      "venue": "pmm-19/aero-cl",
       "kind": "rfq",
       "share": 0.04
      },
      {
       "venue": "pmm-1/aerodrome-cl-3",
       "kind": "rfq",
-      "share": 0.0237
-     },
-     {
-      "venue": "kipseli-prop",
-      "kind": "maker_pool",
-      "share": 0.0224
-     },
-     {
-      "venue": "native-v2/hanji",
-      "kind": "rfq",
-      "share": 0.0222
-     },
-     {
-      "venue": "metric-propamm/aerodrome-cl-3",
-      "kind": "maker_pool",
-      "share": 0.0172
+      "share": 0.023
      },
      {
       "venue": "elfomofi",
       "kind": "amm",
-      "share": 0.0164
+      "share": 0.02
      },
      {
-      "venue": "pmm-13/hanji",
+      "venue": "pmm-21/hanji",
       "kind": "rfq",
-      "share": 0.0105
+      "share": 0.02
+     },
+     {
+      "venue": "pmm-1",
+      "kind": "rfq",
+      "share": 0.02
      }
     ]
    },
    "near": {
     "1.1": 0.0,
-    "1.25": 25276.940495176877
+    "1.25": 25670.387563967095
    }
   }
  ]
