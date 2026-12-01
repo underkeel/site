@@ -3,11 +3,11 @@
  "days": 30,
  "since": "2026-11-01",
  "until": "2026-12-01",
- "count": 15824,
- "bonus_usd": 10861533.726638025,
- "auction_bonus_usd": 10184917.924464203,
- "auction_bids_usd": 8194518.652220599,
- "repaid_usd": 219579668.49818838,
+ "count": 15822,
+ "bonus_usd": 10861529.892932877,
+ "auction_bonus_usd": 10184914.090759052,
+ "auction_bids_usd": 8194513.753532038,
+ "repaid_usd": 219579581.0530906,
  "bad_debt_usd": 1.3998115379999998e-05,
  "pairs": [
   {
@@ -24,9 +24,9 @@
   },
   {
    "pair": "WETH/USDC",
-   "count": 1671,
-   "bonus_usd": 650085.8105584305,
-   "auction_bonus_usd": 612063.8481723039
+   "count": 1669,
+   "bonus_usd": 650081.9768532801,
+   "auction_bonus_usd": 612060.0144671532
   },
   {
    "pair": "cbETH/USDC",
@@ -218,8 +218,8 @@
  "by_day": [
   {
    "day": "2026-11-01",
-   "bonus_usd": 5.123726750571102,
-   "repaid_usd": 116.86993194379102,
+   "bonus_usd": 0.0,
+   "repaid_usd": 0.0,
    "bad_debt_usd": 0.0
   },
   {
@@ -398,8 +398,8 @@
   },
   {
    "day": "2026-12-01",
-   "bonus_usd": 0.06696091566999995,
-   "repaid_usd": 0.90351898399,
+   "bonus_usd": 1.356982515770001,
+   "repaid_usd": 30.328353133119997,
    "bad_debt_usd": 0.0
   }
  ]
