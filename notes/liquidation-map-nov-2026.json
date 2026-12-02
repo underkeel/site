@@ -1,0 +1,583 @@
+{
+ "schema": 1,
+ "slug": "liquidation-map-nov-2026",
+ "url": "https://underkeel.xyz/notes/liquidation-map-nov-2026.html",
+ "title": "Nearly all Morpho cbBTC debt on Base sits below BTC's 21 November low",
+ "kind": "market",
+ "snapshot": "2026-11-30T19:46Z",
+ "data_sha256": "7f24a4d3",
+ "method": "Clearance v3",
+ "published": "2026-12-02T12:22:40Z",
+ "numbers": [
+  {
+   "id": "snapshot",
+   "what": "The moment the current figures were read",
+   "text": [
+    "On the evening of 30 November",
+    "this note stays frozen at 19:46 UTC on 30 November",
+    "30 Nov 19:46"
+   ],
+   "value": "2026-11-30T19:46:59+00:00",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC"
+  },
+  {
+   "id": "count_start",
+   "what": "The first day of the morning count (first snapshot of the server's map)",
+   "text": [
+    "since 29 October"
+   ],
+   "value": "2026-10-29T15:34:26.658242+00:00",
+   "at": "2026-11-30T19:46Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build)"
+  },
+  {
+   "id": "levels",
+   "what": "The falls the count reads",
+   "text": [
+    "a 5-20% fall",
+    "the 10% count",
+    "a 10% fall",
+    "a 5% fall",
+    "a 20% fall"
+   ],
+   "value": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+   ],
+   "at": "2026-11-30T19:46Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build)"
+  },
+  {
+   "id": "btc10_now",
+   "what": "BTC-backed debt liquidatable after a 10% fall, listed markets",
+   "text": [
+    "$86.1M"
+   ],
+   "value": {
+    "debt": 86106845.11,
+    "positions": 2277
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC"
+  },
+  {
+   "id": "btc10_27nov",
+   "what": "BTC-backed debt liquidatable after a 10% fall, 27 Nov 04:30 UTC (every market)",
+   "text": [
+    "put the same figure at $1.0M"
+   ],
+   "value": 1006738.56,
+   "unit": "USD",
+   "at": "2026-11-27T04:30Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build)"
+  },
+  {
+   "id": "btc_27nov_higher",
+   "what": "BTC on Coinbase at 27 Nov 04:30 against the snapshot",
+   "text": [
+    "5.8% higher"
+   ],
+   "value": {
+    "27_nov": 61391.61,
+    "snapshot": 58050,
+    "ratio": 0.05756434108527131
+   },
+   "unit": "share",
+   "at": "2026-11-30T19:46Z",
+   "source": "Coinbase public API, BTC-USD one-minute candles, open of the snapshot's minute"
+  },
+  {
+   "id": "example",
+   "what": "An illustration of the definition, not a measurement",
+   "text": [
+    "at an 8% drop counts",
+    "needs 12% does not"
+   ],
+   "value": [
+    0.08,
+    0.12
+   ],
+   "at": "2026-11-30T19:46Z",
+   "source": "illustration of the definition"
+  },
+  {
+   "id": "hf_window",
+   "what": "Health factors read; below 0.8 left out (liquidations/liqmap.py BAD_DEBT_HF)",
+   "text": [
+    "under 0.8"
+   ],
+   "value": [
+    0.8,
+    1.5
+   ],
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC"
+  },
+  {
+   "id": "formula",
+   "what": "Threshold of a long position (liquidations/liqmap.py)",
+   "text": [
+    "1 - 1/HF"
+   ],
+   "value": "1 - 1/HF",
+   "at": "2026-11-30T19:46Z",
+   "source": "liquidations/liqmap.py Exposure.threshold"
+  },
+  {
+   "id": "cbbtc_borrowed",
+   "what": "cbBTC/USDC 86% borrowed: the Morpho API's daily point of 27 Nov and the market's state at the snapshot",
+   "text": [
+    "barely changed in size"
+   ],
+   "value": {
+    "27_nov": 1407419983.55,
+    "snapshot": 1414294063.14,
+    "change": 0.004884170802137877
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API, cbBTC/USDC 86% on Base: historicalState.borrowAssetsUsd (daily) and state.borrowAssetsUsd"
+  },
+  {
+   "id": "market_names",
+   "what": "Markets named in the text",
+   "text": [
+    "cbBTC/USDC 86%",
+    "mGLO/USDC 91.5%"
+   ],
+   "value": [
+    "cbBTC/USDC 0.86",
+    "mGLO/USDC 0.915"
+   ],
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC"
+  },
+  {
+   "id": "november_low",
+   "what": "BTC's lowest one-minute low on Coinbase, 20 Nov 14:00 - 22 Nov 12:00 UTC (06:17 UTC on 21 Nov)",
+   "text": [
+    "$55,106",
+    "its low on Coinbase on 21 November",
+    "BTC's 21 November low"
+   ],
+   "value": {
+    "price": 55106,
+    "minute": "2026-11-21T06:17:00+00:00"
+   },
+   "unit": "USD",
+   "at": "2026-11-21T06:17Z",
+   "source": "Coinbase public API, BTC-USD one-minute candles"
+  },
+  {
+   "id": "above_low",
+   "what": "cbBTC/USDC 86% debt whose liquidation price (oracle price / health factor) is at or above the low, against the market's borrowed total",
+   "text": [
+    "Only $2.8M of the market's $1.41B"
+   ],
+   "value": {
+    "debt": 2772581.11,
+    "positions": 194,
+    "borrowed": 1414294063.14,
+    "share": 0.001960399313169954
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC; market oracle price from state.price"
+  },
+  {
+   "id": "stop_27nov",
+   "what": "On 27 Nov 04:30 a 10% fall from Coinbase BTC would have ended at $55,252, 0.3% above the low",
+   "text": [
+    "On 27 November a 10% fall would have stopped just short of it"
+   ],
+   "value": {
+    "line": 55252.449,
+    "low": 55106
+   },
+   "unit": "USD",
+   "at": "2026-11-27T04:30Z",
+   "source": "Coinbase public API, BTC-USD one-minute candles, open of the snapshot's minute"
+  },
+  {
+   "id": "reach_now",
+   "what": "10% under the cbBTC/USDC oracle price at the snapshot, and the debt liquidating between there and the low",
+   "text": [
+    "Of the $86.1M",
+    "$83.3M lay just under that low"
+   ],
+   "value": {
+    "line": 52306.245,
+    "debt": 83333113.08
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC; market oracle price from state.price"
+  },
+  {
+   "id": "median",
+   "what": "Median debt of the BTC-backed positions liquidatable after a 10% fall (2,277 positions)",
+   "text": [
+    "the median one owes $593"
+   ],
+   "value": {
+    "median": 592.88,
+    "positions": 2277
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC"
+  },
+  {
+   "id": "btc20_now",
+   "what": "BTC-backed debt liquidatable after a 20% fall, and the cbBTC/USDC share of it",
+   "text": [
+    "a 20% fall would leave $446.0M liquidatable, almost all in cbBTC/USDC"
+   ],
+   "value": {
+    "debt": 446035242.33,
+    "cbbtc_usdc": 444276551.32,
+    "positions": 10148
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC"
+  },
+  {
+   "id": "table1_row1",
+   "what": "Table 1, 29 Oct 15:34: BTC price on Coinbase; BTC-backed debt liquidatable after a 10% and a 20% fall; ETH- and XRP-backed after a 10% fall (every market)",
+   "text": [
+    "29 Oct 15:34 | $81,619 | $41.4M | $182.7M | $5.8M | $4.0M |"
+   ],
+   "value": {
+    "taken_at": "2026-10-29T15:34:26.658242+00:00",
+    "btc_usd": 81618.92,
+    "btc_10": 41429185.02,
+    "btc_20": 182679696.14,
+    "eth_10": 5833893.23,
+    "xrp_10": 4034326.46
+   },
+   "unit": "USD",
+   "at": "2026-10-29T15:34Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build); Coinbase public API, BTC-USD one-minute candles, open of the snapshot's minute"
+  },
+  {
+   "id": "table1_row2",
+   "what": "Table 1, 13 Nov 04:31: BTC price on Coinbase; BTC-backed debt liquidatable after a 10% and a 20% fall; ETH- and XRP-backed after a 10% fall (every market)",
+   "text": [
+    "13 Nov 04:31 | $68,922 | $136.7M | $438.0M | $11.6M | $9.6M |"
+   ],
+   "value": {
+    "taken_at": "2026-11-13T04:31:06.247939+00:00",
+    "btc_usd": 68922.36,
+    "btc_10": 136677638.27,
+    "btc_20": 437963908.37,
+    "eth_10": 11592965.69,
+    "xrp_10": 9594658.55
+   },
+   "unit": "USD",
+   "at": "2026-11-13T04:31Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build); Coinbase public API, BTC-USD one-minute candles, open of the snapshot's minute"
+  },
+  {
+   "id": "table1_row3",
+   "what": "Table 1, 21 Nov 04:31: BTC price on Coinbase; BTC-backed debt liquidatable after a 10% and a 20% fall; ETH- and XRP-backed after a 10% fall (every market)",
+   "text": [
+    "21 Nov 04:31 | $55,654 | $259.2M | $677.0M | $11.8M | $9.3M |"
+   ],
+   "value": {
+    "taken_at": "2026-11-21T04:31:35.439935+00:00",
+    "btc_usd": 55653.72,
+    "btc_10": 259191163.43,
+    "btc_20": 676985272.46,
+    "eth_10": 11827295.27,
+    "xrp_10": 9314771.32
+   },
+   "unit": "USD",
+   "at": "2026-11-21T04:31Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build); Coinbase public API, BTC-USD one-minute candles, open of the snapshot's minute"
+  },
+  {
+   "id": "table1_row4",
+   "what": "Table 1, 23 Nov 04:30: BTC price on Coinbase; BTC-backed debt liquidatable after a 10% and a 20% fall; ETH- and XRP-backed after a 10% fall (every market)",
+   "text": [
+    "23 Nov 04:30 | $61,214 | $2.5M | $283.9M | $0.01M | $1.9M |"
+   ],
+   "value": {
+    "taken_at": "2026-11-23T04:30:48.460427+00:00",
+    "btc_usd": 61213.79,
+    "btc_10": 2500196.56,
+    "btc_20": 283874307.2,
+    "eth_10": 5236.38,
+    "xrp_10": 1924995.66
+   },
+   "unit": "USD",
+   "at": "2026-11-23T04:30Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build); Coinbase public API, BTC-USD one-minute candles, open of the snapshot's minute"
+  },
+  {
+   "id": "table1_row5",
+   "what": "Table 1, 27 Nov 04:30: BTC price on Coinbase; BTC-backed debt liquidatable after a 10% and a 20% fall; ETH- and XRP-backed after a 10% fall (every market)",
+   "text": [
+    "27 Nov 04:30 | $61,392 | $1.0M | $262.6M | $0.15M | $0.19M |"
+   ],
+   "value": {
+    "taken_at": "2026-11-27T04:30:46.760229+00:00",
+    "btc_usd": 61391.61,
+    "btc_10": 1006738.56,
+    "btc_20": 262643261.98,
+    "eth_10": 154422.85,
+    "xrp_10": 191636.06
+   },
+   "unit": "USD",
+   "at": "2026-11-27T04:30Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build); Coinbase public API, BTC-USD one-minute candles, open of the snapshot's minute"
+  },
+  {
+   "id": "table1_row6",
+   "what": "Table 1, 30 Nov 04:30: BTC price on Coinbase; BTC-backed debt liquidatable after a 10% and a 20% fall; ETH- and XRP-backed after a 10% fall (every market)",
+   "text": [
+    "30 Nov 04:30 | $60,179 | $14.9M | $333.9M | $1.4M | $1.6M |"
+   ],
+   "value": {
+    "taken_at": "2026-11-30T04:30:58.374247+00:00",
+    "btc_usd": 60178.92,
+    "btc_10": 14876844.43,
+    "btc_20": 333938883.22,
+    "eth_10": 1412500.5,
+    "xrp_10": 1557654.55
+   },
+   "unit": "USD",
+   "at": "2026-11-30T04:30Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build); Coinbase public API, BTC-USD one-minute candles, open of the snapshot's minute"
+  },
+  {
+   "id": "table1_row7",
+   "what": "Table 1, the snapshot: the same, listed markets only",
+   "text": [
+    "30 Nov 19:46 | $58,050 | $86.1M | $446.0M | $5.3M | $2.9M |"
+   ],
+   "value": {
+    "btc_usd": 58050,
+    "btc_10": 86106845.11,
+    "btc_20": 446035242.33,
+    "eth_10": 5315165.3,
+    "xrp_10": 2947667.77
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC; Coinbase public API, BTC-USD one-minute candles, open of the snapshot's minute"
+  },
+  {
+   "id": "table1_source",
+   "what": "Snapshots of the morning count",
+   "text": [
+    "six of its 33 snapshots"
+   ],
+   "value": {
+    "snapshots": 33
+   },
+   "at": "2026-11-30T19:46Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build)"
+  },
+  {
+   "id": "peak_morning",
+   "what": "21 Nov 04:31 (1 h 46 min before the low): BTC-backed debt after a 5% fall; 22 Nov 04:31: BTC on Coinbase against 21 Nov, the 5% row and the 10% row",
+   "text": [
+    "on the morning of the low, less than two hours before it",
+    "$95.1M liquidatable after a 5% fall",
+    "6.3% higher",
+    "the 5% row held $148 and the 10% row $51.9M"
+   ],
+   "value": {
+    "21_nov_5pct": 95124635.22,
+    "21_nov_btc": 55653.72,
+    "22_nov_btc": 59149.95,
+    "btc_change": 0.06282113756277208,
+    "22_nov_5pct": 147.91,
+    "22_nov_10pct": 51928542.51,
+    "low_at": "2026-11-21T06:17Z"
+   },
+   "unit": "USD",
+   "at": "2026-11-21T04:31Z/2026-11-22T04:31Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build); Coinbase public API, BTC-USD one-minute candles, open of the snapshot's minute"
+  },
+  {
+   "id": "over_the_line",
+   "what": "Most BTC-backed debt already over the line (health factor 0.8-1) in any of the 33 morning snapshots",
+   "text": [
+    "never came to more than cents"
+   ],
+   "value": {
+    "max": 0.06,
+    "at": "2026-11-21T04:31:35.439935+00:00",
+    "positions": 7
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build)"
+  },
+  {
+   "id": "mglo_name",
+   "what": "The name the Morpho API gives the mGLO token",
+   "text": [
+    "Midas Fasanara Global Open"
+   ],
+   "value": "Midas Fasanara Global Open",
+   "at": "2026-11-30T20:13Z",
+   "source": "Morpho API (api.morpho.org/graphql), collateralAsset {symbol name} of the two listed mGLO/USDC 91.5% markets, read 2026-11-30 20:13 UTC"
+  },
+  {
+   "id": "mglo",
+   "what": "mGLO-backed debt in the two listed mGLO/USDC 91.5% markets: after a 10% fall in the oracle price (all of it) and after a 5% fall",
+   "text": [
+    "$88.1M",
+    "$41.2M after a 5% fall"
+   ],
+   "value": {
+    "debt_10": 88101295.28,
+    "positions_10": 9,
+    "debt_5": 41161285.53,
+    "positions_5": 3,
+    "markets_borrowed": [
+     82889153.87,
+     5212142.32
+    ]
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC"
+  },
+  {
+   "id": "mglo_step",
+   "what": "The one change of mGLO's price since 29 Oct (Morpho API daily price; feeds updated 25 Nov 13:41:55 UTC) and the morning count's mGLO 5% row before and after",
+   "text": [
+    "up 0.58% on 25 November",
+    "the mGLO 5% row had halved"
+   ],
+   "value": {
+    "before": 1.01137228,
+    "after": 1.01720039,
+    "change": 0.005762576368021355,
+    "feed_updated_at": "2026-11-25T13:41:55+00:00",
+    "row_5pct_25_nov": 80509283.21,
+    "row_5pct_26_nov": 40419800.3,
+    "ratio": 0.5020514242384844
+   },
+   "at": "2026-11-25T13:41Z",
+   "source": "Morpho API historicalPriceUsd of mGLO (daily); latestRoundData of each oracle's feed on Base (mainnet.base.org); the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build)"
+  },
+  {
+   "id": "mglo_no_liq",
+   "what": "Liquidations in the two mGLO markets since 29 Oct",
+   "text": [
+    "no liquidation in either market in that time"
+   ],
+   "value": 0,
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho Blue Liquidate events on Base as recorded by the operator's own indexer, filtered by the two market ids"
+  },
+  {
+   "id": "crash_reach",
+   "what": "From the note crash-reach-nov-2026: debt in reach of the 12-15 Nov fall in nine markets, and the part owners made safe",
+   "text": [
+    "in the mid-November fall",
+    "60%"
+   ],
+   "value": {
+    "in_reach_usd_m": 241.87,
+    "acted_usd_m": 144.988,
+    "share": 0.59944
+   },
+   "unit": "USD",
+   "at": "2026-11-12T00:00Z/2026-11-16T00:00Z",
+   "source": "Underkeel note crash-reach-nov-2026 (numbers reach_total, acted_total)"
+  },
+  {
+   "id": "oracle_low_bound",
+   "what": "cbBTC/USDC 86% debt whose liquidation price is $54,000 or more (sum of the $1,000 bands from 54,000 up), against the market's borrowed total; $54,000 is $1,106 under the Coinbase low. The oracle and Coinbase at the snapshot, for reference",
+   "text": [
+    "$54,000",
+    "about $1,100 under Coinbase's low",
+    "$18.3M, 1.3% of the market"
+   ],
+   "value": {
+    "line": 54000,
+    "under_low": 1106,
+    "debt": 18289439.78,
+    "positions": 952,
+    "share": 0.012931850777478333,
+    "oracle_at_snapshot": 58118.05,
+    "coinbase_at_snapshot": 58050
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-11-30 19:46:59 UTC; market oracle price from state.price"
+  },
+  {
+   "id": "mglo_feed",
+   "what": "What both mGLO oracles read: description() of BASE_FEED_1",
+   "text": [
+    "feeds named mGLO/USD PriceLowered"
+   ],
+   "value": "mGLO/USD PriceLowered",
+   "at": "2026-11-30T19:50Z",
+   "source": "description() of each oracle's BASE_FEED_1 on Base (mainnet.base.org)"
+  },
+  {
+   "id": "unlisted_bound",
+   "what": "Unlisted markets the count files under BTC, ETH, XRP (long): the largest daily sum of their borrowed USD, 29 Oct - 30 Nov (BTC $0.17M, ETH $0.07M, XRP $4.38). Other rows of the history, not in the text: four unlisted tokens at $25-29M until 14 Nov, ETH short from 28 Nov from one unlisted sUSDX/WETH market",
+   "text": [
+    "never held more than $0.17M a day"
+   ],
+   "value": {
+    "btc": [
+     "2026-11-30",
+     172300.3493458818
+    ],
+    "eth": [
+     "2026-11-30",
+     72505.22739610705
+    ],
+    "xrp": [
+     "2026-11-30",
+     4.3780497808789365
+    ],
+    "four_tokens": {
+     "tokens": [
+      "COPS",
+      "GUARD",
+      "PROOF",
+      "REMIT"
+     ],
+     "range_usd": [
+      25284167.02,
+      29328568.71
+     ],
+     "last": "2026-11-14T04:31:18.037140+00:00"
+    },
+    "eth_short": {
+     "first": "2026-11-28T04:30:53.215313+00:00",
+     "market_borrowed_usd": 144725069.74
+    }
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Morpho API historicalState.borrowAssetsUsd (daily) of every unlisted Morpho market on Base the count files under these assets; the daily liquidation map of Morpho Blue on Base (Morpho API: health factor and dollar debt of every position with a health factor of 0.8-1.5, every market, listed or not; liqmap.build)"
+  },
+  {
+   "id": "page",
+   "what": "The Liquidation map page: a snapshot every 6 hours, listed markets only, its top figure summing the major coins (website/liq_map.py MAJOR)",
+   "text": [
+    "every 6 hours"
+   ],
+   "value": 6,
+   "unit": "hours",
+   "at": "2026-11-30T19:46Z",
+   "source": "website/liq_map.py (the page's own text: 'Every snapshot, every 6 hours')"
+  }
+ ]
+}
