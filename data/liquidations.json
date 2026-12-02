@@ -3,18 +3,18 @@
  "days": 30,
  "since": "2026-11-02",
  "until": "2026-12-02",
- "count": 15822,
- "bonus_usd": 10861380.710986363,
- "auction_bonus_usd": 10184749.39953847,
- "auction_bids_usd": 8194351.1237537395,
- "repaid_usd": 219578449.27597526,
+ "count": 15782,
+ "bonus_usd": 10857014.733406289,
+ "auction_bonus_usd": 10180392.81738154,
+ "auction_bids_usd": 8190232.885783836,
+ "repaid_usd": 219544006.34701777,
  "bad_debt_usd": 1.3998115379999998e-05,
  "pairs": [
   {
    "pair": "cbBTC/USDC",
-   "count": 8381,
-   "bonus_usd": 8193723.862268765,
-   "auction_bonus_usd": 7820974.8855246715
+   "count": 8380,
+   "bonus_usd": 8193723.847787508,
+   "auction_bonus_usd": 7820974.871043414
   },
   {
    "pair": "cbXRP/USDC",
@@ -36,21 +36,21 @@
   },
   {
    "pair": "JitoSOL/USDC",
-   "count": 581,
-   "bonus_usd": 117518.24735570622,
-   "auction_bonus_usd": 117095.20301939214
+   "count": 555,
+   "bonus_usd": 116632.21431447168,
+   "auction_bonus_usd": 116211.11213457379
   },
   {
    "pair": "SOL/USDC",
-   "count": 480,
-   "bonus_usd": 116107.76262296007,
-   "auction_bonus_usd": 114976.64695091528
+   "count": 469,
+   "bonus_usd": 112646.99854029385,
+   "auction_bonus_usd": 111515.88286824909
   },
   {
    "pair": "cbZEC/USDC",
-   "count": 216,
-   "bonus_usd": 59116.75248267563,
-   "auction_bonus_usd": 54179.855527244596
+   "count": 215,
+   "bonus_usd": 59105.039774490884,
+   "auction_bonus_usd": 54168.14281905985
   },
   {
    "pair": "cbBTC/EURC",
@@ -149,12 +149,6 @@
    "auction_bonus_usd": 0.0
   },
   {
-   "pair": "VVV/WETH",
-   "count": 3,
-   "bonus_usd": 20.244813787014987,
-   "auction_bonus_usd": 0.0
-  },
-  {
    "pair": "PAXG/USDC",
    "count": 2,
    "bonus_usd": 14.962819725864318,
@@ -171,6 +165,12 @@
    "count": 3,
    "bonus_usd": 13.220628560135356,
    "auction_bonus_usd": 13.219240750672327
+  },
+  {
+   "pair": "VVV/WETH",
+   "count": 2,
+   "bonus_usd": 12.791547061635544,
+   "auction_bonus_usd": 0.0
   },
   {
    "pair": "LBTC/USDC",
@@ -218,8 +218,8 @@
  "by_day": [
   {
    "day": "2026-11-02",
-   "bonus_usd": 6193.389100539677,
-   "repaid_usd": 48869.13199242216,
+   "bonus_usd": 1827.4115204696586,
+   "repaid_usd": 14426.203034928558,
    "bad_debt_usd": 0.0
   },
   {
