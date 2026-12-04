@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "days": 30,
- "since": "2026-11-03",
- "until": "2026-12-03",
- "count": 21150,
- "bonus_usd": 15194181.045387723,
- "auction_bonus_usd": 12724854.41828136,
- "auction_bids_usd": 9892274.744449351,
- "repaid_usd": 315117756.9575511,
+ "since": "2026-11-04",
+ "until": "2026-12-04",
+ "count": 21228,
+ "bonus_usd": 15227526.82432128,
+ "auction_bonus_usd": 12758002.218567308,
+ "auction_bids_usd": 9919097.446516488,
+ "repaid_usd": 315380823.5661116,
  "bad_debt_usd": 2.099653653e-05,
  "pairs": [
   {
@@ -18,9 +18,9 @@
   },
   {
    "pair": "cbXRP/USDC",
-   "count": 2889,
-   "bonus_usd": 1600581.6809172225,
-   "auction_bonus_usd": 1519261.7114325073
+   "count": 2965,
+   "bonus_usd": 1633927.3542368344,
+   "auction_bonus_usd": 1552409.51171845
   },
   {
    "pair": "WETH/USDC",
@@ -191,15 +191,15 @@
    "auction_bonus_usd": 0.0
   },
   {
-   "pair": "AERO/USDC",
-   "count": 1,
-   "bonus_usd": 0.16744817879941998,
+   "pair": "cbETH/WETH",
+   "count": 5,
+   "bonus_usd": 0.21471288897404506,
    "auction_bonus_usd": 0.0
   },
   {
-   "pair": "cbETH/WETH",
-   "count": 3,
-   "bonus_usd": 0.10909894801473063,
+   "pair": "AERO/USDC",
+   "count": 1,
+   "bonus_usd": 0.16744817879941998,
    "auction_bonus_usd": 0.0
   },
   {
@@ -222,12 +222,6 @@
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-03",
-   "bonus_usd": 0.0,
-   "repaid_usd": 0.0,
-   "bad_debt_usd": 0.0
-  },
   {
    "day": "2026-11-04",
    "bonus_usd": 123149.56315436814,
@@ -404,9 +398,15 @@
   },
   {
    "day": "2026-12-03",
-   "bonus_usd": 4340700.635657274,
-   "repaid_usd": 95601671.45743084,
+   "bonus_usd": 4374046.414590828,
+   "repaid_usd": 95864738.06599154,
    "bad_debt_usd": 6.9984211500000005e-06
+  },
+  {
+   "day": "2026-12-04",
+   "bonus_usd": 0.0,
+   "repaid_usd": 0.0,
+   "bad_debt_usd": 0.0
   }
  ]
 }
