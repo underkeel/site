@@ -3,11 +3,11 @@
  "days": 30,
  "since": "2026-11-06",
  "until": "2026-12-06",
- "count": 40150,
- "bonus_usd": 27340606.55042447,
- "auction_bonus_usd": 20458236.71923336,
- "auction_bids_usd": 14298517.055595152,
- "repaid_usd": 572577727.2831926,
+ "count": 40033,
+ "bonus_usd": 27276421.70521505,
+ "auction_bonus_usd": 20396731.918005873,
+ "auction_bids_usd": 14277305.246694032,
+ "repaid_usd": 572071380.1684241,
  "bad_debt_usd": 6113.808404543161,
  "pairs": [
   {
@@ -18,9 +18,9 @@
   },
   {
    "pair": "cbXRP/USDC",
-   "count": 6264,
-   "bonus_usd": 2617122.838120444,
-   "auction_bonus_usd": 2149572.6354614943
+   "count": 6147,
+   "bonus_usd": 2552937.9929110496,
+   "auction_bonus_usd": 2088067.8342340055
   },
   {
    "pair": "WETH/USDC",
@@ -242,8 +242,8 @@
  "by_day": [
   {
    "day": "2026-11-06",
-   "bonus_usd": 90964.52835074542,
-   "repaid_usd": 1111590.4087827748,
+   "bonus_usd": 26779.683141351798,
+   "repaid_usd": 605243.29401449,
    "bad_debt_usd": 0.0
   },
   {
