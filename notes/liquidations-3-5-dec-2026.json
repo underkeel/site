@@ -1,0 +1,926 @@
+{
+ "schema": 1,
+ "slug": "liquidations-3-5-dec-2026",
+ "url": "https://underkeel.xyz/notes/liquidations-3-5-dec-2026.html",
+ "title": "SVR share of liquidated Morpho debt on Base fell to 62.5% from 92.7%",
+ "kind": "event",
+ "event": "2026-12-03T00:00Z",
+ "snapshot": "2026-12-06T00:22Z",
+ "data_sha256": "c6ab2e6b",
+ "commit": "64d784c",
+ "method": "Clearance v3",
+ "published": "2026-12-08T00:22:40Z",
+ "numbers": [
+  {
+   "id": "window",
+   "what": "The three UTC days of the note and the fall it is compared with",
+   "text": [
+    "three UTC days from 3 to 5 December",
+    "3 to 5 December",
+    "3-5 December",
+    "20-21 November",
+    "3-5 Dec",
+    "20-21 Nov"
+   ],
+   "value": {
+    "dec": {
+     "from": "2026-12-03T00:00Z",
+     "to": "2026-12-06T00:00Z",
+     "blocks": [
+      65328122,
+      66624121
+     ],
+     "seconds_per_block": 0.2
+    },
+    "nov": {
+     "from": "2026-11-20T00:00Z",
+     "to": "2026-11-22T00:00Z"
+    }
+   },
+   "unit": null,
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Base block headers on a public archive node"
+  },
+  {
+   "id": "debt",
+   "what": "Debt repaid by Morpho liquidations on Base, 3-5 Dec",
+   "text": [
+    "$357.1M"
+   ],
+   "value": {
+    "usd": 357088820,
+    "liquidations": 25276,
+    "unpriced_left_out": 137
+   },
+   "unit": "USD",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "svr_share",
+   "what": "Share of the debt repaid in Chainlink SVR auction transactions: 3-5 Dec, 20-21 Nov, 5 Nov - 2 Dec",
+   "text": [
+    "62.5%",
+    "92.7%",
+    "94.3%",
+    "four weeks before 3 December"
+   ],
+   "value": {
+    "dec": 0.6251,
+    "nov": 0.927,
+    "prior": 0.9433,
+    "dec_auction_debt_usd": 223227901,
+    "nov_auction_debt_usd": 84974700,
+    "prior_window": [
+     "2026-11-05",
+     "2026-12-02"
+    ]
+   },
+   "unit": "share",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; a liquidation in a transaction sent to the Chainlink SVR auction contract is an auction's; every other is the open market's"
+  },
+  {
+   "id": "open_debt",
+   "what": "Debt repaid by the open market, 3-5 Dec, and against 20-21 Nov",
+   "text": [
+    "$133.9M",
+    "twenty times",
+    "$6.69M"
+   ],
+   "value": {
+    "dec_usd": 133860919,
+    "nov_usd": 6693666,
+    "ratio": 20.0
+   },
+   "unit": "USD",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; a liquidation in a transaction sent to the Chainlink SVR auction contract is an auction's; every other is the open market's"
+  },
+  {
+   "id": "btc_fall",
+   "what": "BTC on Coinbase: open of 3 Dec to the low; 14:00 UTC 20 Nov to the low before 12:00 UTC 21 Nov",
+   "text": [
+    "30.7%",
+    "10.8%"
+   ],
+   "value": {
+    "dec": {
+     "minutes": 4320,
+     "from": "2026-12-03T00:00Z",
+     "open": 58857.37,
+     "low": 40810.66,
+     "low_at": "2026-12-05T13:09Z",
+     "fall": 0.30661767591722155
+    },
+    "nov": {
+     "minutes": 1320,
+     "from": "2026-11-20T14:00Z",
+     "open": 61812.18,
+     "low": 55111,
+     "low_at": "2026-11-21T06:17Z",
+     "fall": 0.10841196670300257
+    }
+   },
+   "unit": "share",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Coinbase BTC-USD one-minute candles, public API"
+  },
+  {
+   "id": "cbbtc",
+   "what": "Share of the debt with cbBTC collateral; debt repaid in cbBTC/USDC 86%",
+   "text": [
+    "91.7%",
+    "$325.5M"
+   ],
+   "value": {
+    "cbbtc_collateral_share": 0.9175,
+    "cbbtc_usdc_86_usd": 325517574,
+    "cbbtc_usdc_86_auction_share": 0.625
+   },
+   "unit": "share",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "markets",
+   "what": "Market names (pair and LLTV) as on the site",
+   "text": [
+    "cbBTC/USDC 86%",
+    "WETH/USDC 86%",
+    "cbXRP/USDC 62.5%"
+   ],
+   "value": {
+    "0x9103c3b4": "cbBTC/USDC 86%",
+    "0x8793cf30": "WETH/USDC 86%",
+    "0xd4a903dc": "cbXRP/USDC 62.5%"
+   },
+   "unit": null,
+   "at": "2026-12-06T00:22:32Z",
+   "source": "underkeel.xyz snapshot data/exit-depth.json"
+  },
+  {
+   "id": "waves",
+   "what": "Waves: runs of UTC hours with $1M or more of debt repaid in each; their count and share of the debt",
+   "text": [
+    "$1M or more",
+    "99.2%"
+   ],
+   "value": {
+    "waves": 7,
+    "share_of_debt": 0.9919,
+    "hour_floor_usd": 1000000
+   },
+   "unit": "share",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "wave1",
+   "what": "Table 1, wave 1: debt repaid, share through auctions, median cbBTC/USDC liquidations per auction carrying any, share of the debt left by auctions repaid within 2 blocks, contracts with an open-market liquidation",
+   "text": [
+    "3 Dec 09:00-09:59",
+    "$49.2M",
+    "51.5%",
+    "4",
+    "45.5%",
+    "119"
+   ],
+   "value": {
+    "hours_utc": [
+     "2026-12-03T09",
+     "2026-12-03T09"
+    ],
+    "debt_usd": 49230910,
+    "auction_share": 0.5147,
+    "auctions": 44,
+    "cbbtc_usdc_auctions": 23,
+    "cbbtc_usdc_liquidations_per_auction_median": 4,
+    "all_feeds_liquidations_per_auction_median": 5.0,
+    "open_at_price_within_2": 0.4555,
+    "open_contracts": 119,
+    "open_debt_usd": 23891584
+   },
+   "unit": null,
+   "at": "2026-12-03T09:00Z/2026-12-03T09:59Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; a liquidation in a transaction sent to the Chainlink SVR auction contract is an auction's; every other is the open market's"
+  },
+  {
+   "id": "wave2",
+   "what": "Table 1, wave 2: debt repaid, share through auctions, median cbBTC/USDC liquidations per auction carrying any, share of the debt left by auctions repaid within 2 blocks, contracts with an open-market liquidation",
+   "text": [
+    "3 Dec 11:00-12:59",
+    "$45.9M",
+    "63.7%",
+    "3.5",
+    "65.8%",
+    "113"
+   ],
+   "value": {
+    "hours_utc": [
+     "2026-12-03T11",
+     "2026-12-03T12"
+    ],
+    "debt_usd": 45877516,
+    "auction_share": 0.6366,
+    "auctions": 38,
+    "cbbtc_usdc_auctions": 16,
+    "cbbtc_usdc_liquidations_per_auction_median": 3.5,
+    "all_feeds_liquidations_per_auction_median": 5.5,
+    "open_at_price_within_2": 0.6579,
+    "open_contracts": 113,
+    "open_debt_usd": 16669897
+   },
+   "unit": null,
+   "at": "2026-12-03T11:00Z/2026-12-03T12:59Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; a liquidation in a transaction sent to the Chainlink SVR auction contract is an auction's; every other is the open market's"
+  },
+  {
+   "id": "wave3",
+   "what": "Table 1, wave 3: debt repaid, share through auctions, median cbBTC/USDC liquidations per auction carrying any, share of the debt left by auctions repaid within 2 blocks, contracts with an open-market liquidation",
+   "text": [
+    "4 Dec 07:00-08:59",
+    "$17.3M",
+    "99.3%",
+    "23.5",
+    "99.1%",
+    "28"
+   ],
+   "value": {
+    "hours_utc": [
+     "2026-12-04T07",
+     "2026-12-04T08"
+    ],
+    "debt_usd": 17261976,
+    "auction_share": 0.9927,
+    "auctions": 13,
+    "cbbtc_usdc_auctions": 10,
+    "cbbtc_usdc_liquidations_per_auction_median": 23.5,
+    "all_feeds_liquidations_per_auction_median": 24,
+    "open_at_price_within_2": 0.9906,
+    "open_contracts": 28,
+    "open_debt_usd": 125200
+   },
+   "unit": null,
+   "at": "2026-12-04T07:00Z/2026-12-04T08:59Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; a liquidation in a transaction sent to the Chainlink SVR auction contract is an auction's; every other is the open market's"
+  },
+  {
+   "id": "wave4",
+   "what": "Table 1, wave 4: debt repaid, share through auctions, median cbBTC/USDC liquidations per auction carrying any, share of the debt left by auctions repaid within 2 blocks, contracts with an open-market liquidation",
+   "text": [
+    "4 Dec 18:00-20:59",
+    "$51.1M",
+    "98.3%",
+    "29",
+    "99.0%",
+    "43"
+   ],
+   "value": {
+    "hours_utc": [
+     "2026-12-04T18",
+     "2026-12-04T20"
+    ],
+    "debt_usd": 51096014,
+    "auction_share": 0.9828,
+    "auctions": 49,
+    "cbbtc_usdc_auctions": 27,
+    "cbbtc_usdc_liquidations_per_auction_median": 29,
+    "all_feeds_liquidations_per_auction_median": 19,
+    "open_at_price_within_2": 0.9898,
+    "open_contracts": 43,
+    "open_debt_usd": 881333
+   },
+   "unit": null,
+   "at": "2026-12-04T18:00Z/2026-12-04T20:59Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; a liquidation in a transaction sent to the Chainlink SVR auction contract is an auction's; every other is the open market's"
+  },
+  {
+   "id": "wave5",
+   "what": "Table 1, wave 5: debt repaid, share through auctions, median cbBTC/USDC liquidations per auction carrying any, share of the debt left by auctions repaid within 2 blocks, contracts with an open-market liquidation",
+   "text": [
+    "4 Dec 22:00-5 Dec 01:59",
+    "$121.0M",
+    "44.9%",
+    "1",
+    "38.7%",
+    "198"
+   ],
+   "value": {
+    "hours_utc": [
+     "2026-12-04T22",
+     "2026-12-05T01"
+    ],
+    "debt_usd": 120957889,
+    "auction_share": 0.4489,
+    "auctions": 117,
+    "cbbtc_usdc_auctions": 31,
+    "cbbtc_usdc_liquidations_per_auction_median": 1,
+    "all_feeds_liquidations_per_auction_median": 2,
+    "open_at_price_within_2": 0.3875,
+    "open_contracts": 198,
+    "open_debt_usd": 66662081
+   },
+   "unit": null,
+   "at": "2026-12-04T22:00Z/2026-12-05T01:59Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; a liquidation in a transaction sent to the Chainlink SVR auction contract is an auction's; every other is the open market's"
+  },
+  {
+   "id": "wave6",
+   "what": "Table 1, wave 6: debt repaid, share through auctions, median cbBTC/USDC liquidations per auction carrying any, share of the debt left by auctions repaid within 2 blocks, contracts with an open-market liquidation",
+   "text": [
+    "5 Dec 10:00-10:59",
+    "$27.2M",
+    "43.1%",
+    "1",
+    "52.7%",
+    "66"
+   ],
+   "value": {
+    "hours_utc": [
+     "2026-12-05T10",
+     "2026-12-05T10"
+    ],
+    "debt_usd": 27188079,
+    "auction_share": 0.4305,
+    "auctions": 7,
+    "cbbtc_usdc_auctions": 5,
+    "cbbtc_usdc_liquidations_per_auction_median": 1,
+    "all_feeds_liquidations_per_auction_median": 1,
+    "open_at_price_within_2": 0.5273,
+    "open_contracts": 66,
+    "open_debt_usd": 15482268
+   },
+   "unit": null,
+   "at": "2026-12-05T10:00Z/2026-12-05T10:59Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; a liquidation in a transaction sent to the Chainlink SVR auction contract is an auction's; every other is the open market's"
+  },
+  {
+   "id": "wave7",
+   "what": "Table 1, wave 7: debt repaid, share through auctions, median cbBTC/USDC liquidations per auction carrying any, share of the debt left by auctions repaid within 2 blocks, contracts with an open-market liquidation",
+   "text": [
+    "5 Dec 12:00-13:59",
+    "$42.6M",
+    "76.2%",
+    "5",
+    "55.7%",
+    "105"
+   ],
+   "value": {
+    "hours_utc": [
+     "2026-12-05T12",
+     "2026-12-05T13"
+    ],
+    "debt_usd": 42586046,
+    "auction_share": 0.7623,
+    "auctions": 49,
+    "cbbtc_usdc_auctions": 12,
+    "cbbtc_usdc_liquidations_per_auction_median": 5.0,
+    "all_feeds_liquidations_per_auction_median": 6,
+    "open_at_price_within_2": 0.5567,
+    "open_contracts": 105,
+    "open_debt_usd": 10124327
+   },
+   "unit": null,
+   "at": "2026-12-05T12:00Z/2026-12-05T13:59Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; a liquidation in a transaction sent to the Chainlink SVR auction contract is an auction's; every other is the open market's"
+  },
+  {
+   "id": "nov_waves",
+   "what": "20-21 Nov, the same rule for waves: median cbBTC/USDC liquidations per auction carrying any, lowest of the four waves; the wave of 03:00-04:59 UTC 21 Nov",
+   "text": [
+    "never fell below 14",
+    "carried 30"
+   ],
+   "value": {
+    "waves": [
+     {
+      "hours": [
+       "2026-11-20T15",
+       "2026-11-20T16"
+      ],
+      "auction_share": 0.9827,
+      "cbbtc_usdc_auctions": 25,
+      "cbbtc_usdc_liquidations_per_auction_median": 14,
+      "all_feeds_liquidations_per_auction_median": 7
+     },
+     {
+      "hours": [
+       "2026-11-20T18",
+       "2026-11-20T19"
+      ],
+      "auction_share": 0.9693,
+      "cbbtc_usdc_auctions": 8,
+      "cbbtc_usdc_liquidations_per_auction_median": 30.0,
+      "all_feeds_liquidations_per_auction_median": 13
+     },
+     {
+      "hours": [
+       "2026-11-21T03",
+       "2026-11-21T04"
+      ],
+      "auction_share": 0.876,
+      "cbbtc_usdc_auctions": 13,
+      "cbbtc_usdc_liquidations_per_auction_median": 30,
+      "all_feeds_liquidations_per_auction_median": 7.5
+     },
+     {
+      "hours": [
+       "2026-11-21T06",
+       "2026-11-21T06"
+      ],
+      "auction_share": 0.9323,
+      "cbbtc_usdc_auctions": 2,
+      "cbbtc_usdc_liquidations_per_auction_median": 17.5,
+      "all_feeds_liquidations_per_auction_median": 18.5
+     }
+    ]
+   },
+   "unit": "count",
+   "at": "2026-11-20T00:00Z/2026-11-22T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "night",
+   "what": "The night wave 22:00 4 Dec - 01:59 5 Dec: share of the three days' debt, cbBTC/USDC auctions and their median of cbBTC/USDC liquidations",
+   "text": [
+    "A third of the three days' debt",
+    "31 cbBTC/USDC auctions",
+    "one liquidation"
+   ],
+   "value": {
+    "debt_usd": 120957889,
+    "share_of_all": 0.3387,
+    "auctions_all_feeds": 117,
+    "cbbtc_usdc_auctions": 31,
+    "cbbtc_usdc_median": 1
+   },
+   "unit": "share",
+   "at": "2026-12-04T22:00Z/2026-12-05T01:59Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "at_price",
+   "what": "Share of the open market's debt at the oracle price of the market's last auction (debt / collateral within 0.01% of the auction's)",
+   "text": [
+    "85.3%"
+   ],
+   "value": {
+    "share": 0.8527,
+    "at_price_usd": 114142902,
+    "other_price_usd": 14838070,
+    "no_auction_market_usd": 4402242,
+    "before_first_auction_usd": 477704
+   },
+   "unit": "share",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "example",
+   "what": "Illustrative price in the example of debt left by an auction; a round number, not a measured value and not tied to any auction or position",
+   "text": [
+    "$50,000"
+   ],
+   "value": 50000,
+   "unit": "USD",
+   "at": null,
+   "source": "illustration"
+  },
+  {
+   "id": "block_time",
+   "what": "Base block time in the window (headers)",
+   "text": [
+    "0.2 seconds"
+   ],
+   "value": 0.2,
+   "unit": "s",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Base block headers on a public archive node"
+  },
+  {
+   "id": "within2",
+   "what": "Share of the open market's debt at an auction's price repaid within 2 blocks of that auction (its own block counted as 0): 20-21 Nov and 3-5 Dec",
+   "text": [
+    "within 2 blocks",
+    "94.0%",
+    "47.5%",
+    "2 blocks"
+   ],
+   "value": {
+    "nov": 0.9399,
+    "dec": 0.4748,
+    "dec_in_block": 0.3241,
+    "dec_within_10": 0.7964,
+    "dec_within_50": 0.9216
+   },
+   "unit": "share",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "waiting",
+   "what": "Open-market debt at an auction's price repaid more than 10 blocks and more than 300 blocks (a minute) after that auction; 20-21 Nov more than 10; positions in the 3-5 Dec over-300 liquidations, and how many of them in the night wave (22:00 4 Dec - 01:59 5 Dec UTC)",
+   "text": [
+    "$23.2M",
+    "$1.39M",
+    "more than a minute",
+    "$366",
+    "169 different positions",
+    "All but one"
+   ],
+   "value": {
+    "dec_over_10_usd": 23234145,
+    "dec_over_300_usd": 1393976,
+    "nov_over_10_usd": 365.71,
+    "dec_over_300_liquidations": 238,
+    "dec_over_300_positions": 169,
+    "dec_over_300_positions_in_night": 168
+   },
+   "unit": "USD",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "sharing",
+   "what": "Position-waves (a position counted once per wave) where the open market repaid $10k or more of it, and those shared by two or more liquidator contracts: 3-5 Dec and 20-21 Nov",
+   "text": [
+    "$10k or more",
+    "536 of 1,886",
+    "2 of 120"
+   ],
+   "value": {
+    "dec": {
+     "cases": 1886,
+     "shared": 536,
+     "by_contracts": {
+      "1": 1350,
+      "2": 245,
+      "3": 291
+     },
+     "shared_debt_share": 0.3952,
+     "pieces_p90": 5.0,
+     "positions_100k": {
+      "n": 685,
+      "single": 387,
+      "only_auctions": 279
+     }
+    },
+    "nov": {
+     "cases": 120,
+     "shared": 2,
+     "by_contracts": {
+      "1": 118,
+      "2": 1,
+      "3": 1
+     },
+     "pieces_p90": 1.0,
+     "positions_100k": {
+      "n": 198,
+      "single": 197,
+      "only_auctions": 192
+     }
+    }
+   },
+   "unit": "count",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; a position is a market and a borrower; a contract is the caller of Morpho's liquidate"
+  },
+  {
+   "id": "contracts",
+   "what": "Liquidator contracts with an open-market liquidation: 3-5 Dec and 20-21 Nov",
+   "text": [
+    "289",
+    "108"
+   ],
+   "value": {
+    "dec": 289,
+    "nov": 108,
+    "dec_senders": 1790,
+    "nov_senders": 414
+   },
+   "unit": "count",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "fees",
+   "what": "Priority fee over the base fee of open-market transactions, one per transaction: median and 90th percentile, 3-5 Dec and 20-21 Nov",
+   "text": [
+    "0.41 gwei",
+    "1.81 gwei"
+   ],
+   "value": {
+    "dec": {
+     "txs": 12613,
+     "p50": 0.4095,
+     "p90": 35.9
+    },
+    "nov": {
+     "txs": 1141,
+     "p50": 1.813,
+     "p90": 118.04
+    }
+   },
+   "unit": "gwei",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "fees_by_gap",
+   "what": "Median priority fee of open-market transactions by blocks after the auction at whose price they liquidated (the auction's own block, 1-2, 3-10, more than 10), 3-5 Dec and 20-21 Nov; share of 3-5 Dec open-market transactions more than 10 blocks after",
+   "text": [
+    "27.0 gwei",
+    "6.0 gwei",
+    "1.73",
+    "3.27",
+    "0.28 gwei",
+    "0.045",
+    "0.50",
+    "0.11 gwei",
+    "more than half",
+    "ten blocks"
+   ],
+   "value": {
+    "dec": {
+     "0": {
+      "txs": 1071,
+      "p50": 27.029,
+      "p90": 488.99
+     },
+     "1-2": {
+      "txs": 897,
+      "p50": 1.7292,
+      "p90": 68.52
+     },
+     "3-10": {
+      "txs": 1670,
+      "p50": 3.2747,
+      "p90": 76.74
+     },
+     ">10": {
+      "txs": 6628,
+      "p50": 0.2758,
+      "p90": 8.56
+     },
+     "none": {
+      "txs": 2347,
+      "p50": 0.1381,
+      "p90": 8.47
+     }
+    },
+    "nov": {
+     "0": {
+      "txs": 364,
+      "p50": 6.0,
+      "p90": 280.42
+     },
+     "1-2": {
+      "txs": 203,
+      "p50": 0.0448,
+      "p90": 1.66
+     },
+     "3-10": {
+      "txs": 134,
+      "p50": 0.4959,
+      "p90": 18.17
+     },
+     ">10": {
+      "txs": 117,
+      "p50": 0.1123,
+      "p90": 10.8
+     },
+     "none": {
+      "txs": 323,
+      "p50": 3.6619,
+      "p90": 547.36
+     }
+    },
+    "dec_txs": 12613,
+    "dec_over_10_tx_share": 0.5255
+   },
+   "unit": "gwei",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "fees_no_auction",
+   "what": "Open-market transactions with no earlier auction in their market (3-5 Dec): count, share of the open market's transactions, median fee against 20-21 Nov; median over transactions after an auction only, 20-21 Nov and 3-5 Dec",
+   "text": [
+    "2,347",
+    "nearly a fifth",
+    "0.14 gwei",
+    "3.66",
+    "1.15",
+    "0.52 gwei"
+   ],
+   "value": {
+    "dec_txs": 2347,
+    "dec_share": 0.1861,
+    "dec_p50": 0.1381,
+    "nov_txs": 323,
+    "nov_p50": 3.6619,
+    "after_auction_p50": {
+     "dec": 0.5207,
+     "nov": 1.1504
+    },
+    "after_auction_txs": {
+     "dec": 10266,
+     "nov": 818
+    },
+    "debt_weighted_median_all": {
+     "dec": 97.761,
+     "nov": 500.0
+    }
+   },
+   "unit": "gwei",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "bad_debt",
+   "what": "Bad debt written off in Morpho liquidations on Base, 3-5 Dec",
+   "text": [
+    "$6.1k"
+   ],
+   "value": 6114.91,
+   "unit": "USD",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "paid_back",
+   "what": "Winning bids as a share of all bonus (auctions and open market): 3-5 Dec and 20-21 Nov",
+   "text": [
+    "$16.7M",
+    "37.5%",
+    "74.4%"
+   ],
+   "value": {
+    "dec_bonus_usd": 16705478,
+    "dec_bids_usd": 6268679,
+    "dec": 0.3752,
+    "nov_bonus_usd": 4146202,
+    "nov_bids_usd": 3086512,
+    "nov": 0.7444
+   },
+   "unit": "share",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block; bonus at the oracle price, index anomalies left out; bid as the index splits it"
+  },
+  {
+   "id": "bonus_split",
+   "what": "Winning bids as a share of the auctioned bonus; open-market gas as a share of its bonus: 3-5 Dec and 20-21 Nov",
+   "text": [
+    "60.0%",
+    "80.3%",
+    "5.5%",
+    "20.4%"
+   ],
+   "value": {
+    "dec_bid_of_auction_bonus": 0.5997,
+    "nov_bid_of_auction_bonus": 0.8034,
+    "dec_open_gas_of_bonus": 0.0553,
+    "nov_open_gas_of_bonus": 0.2043,
+    "dec_open_gas_usd": 345975,
+    "nov_open_gas_usd": 62182
+   },
+   "unit": "share",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "pools_reads",
+   "what": "Ten-minute reads of a cbBTC sale for USDC on Base against the cbBTC/USDC oracle through the ten hours of 3-5 Dec with the most debt repaid: reads where a $1k and a $1M sale lost more than the break-even (1 - 1/1.0438)",
+   "text": [
+    "ten busiest hours",
+    "4.20%",
+    "$1k",
+    "22:50 and 23:10 UTC on 4 December",
+    "$1M",
+    "six readings"
+   ],
+   "value": {
+    "reads": 60,
+    "hours": [
+     "2026-12-03T09",
+     "2026-12-03T12",
+     "2026-12-04T18",
+     "2026-12-04T20",
+     "2026-12-04T22",
+     "2026-12-04T23",
+     "2026-12-05T00",
+     "2026-12-05T01",
+     "2026-12-05T10",
+     "2026-12-05T12"
+    ],
+    "break_even": 0.04196,
+    "over_1k": [
+     "2026-12-04T22:50",
+     "2026-12-04T23:10"
+    ],
+    "over_1m": [
+     "2026-12-04T22:50",
+     "2026-12-04T23:10",
+     "2026-12-04T23:20",
+     "2026-12-04T23:30",
+     "2026-12-05T00:10",
+     "2026-12-05T01:00"
+    ],
+    "loss_1k_at_over": {
+     "2026-12-04T22:50": 0.1332,
+     "2026-12-04T23:10": 0.07439
+    }
+   },
+   "unit": "share",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Base pools read on a public archive node at the first block of each ten minutes (Uniswap, Aerodrome and others, best single path), against the market's oracle on the same block"
+  },
+  {
+   "id": "night_auctions",
+   "what": "The night wave's cbBTC/USDC auctions: all, after 00:00 UTC 5 Dec, and those of them carrying one cbBTC/USDC liquidation",
+   "text": [
+    "11 of those"
+   ],
+   "value": {
+    "auctions": 31,
+    "after_midnight": 18,
+    "after_midnight_single": 11,
+    "in_22_45_23_30": 12
+   },
+   "unit": "count",
+   "at": "2026-12-04T22:00Z/2026-12-05T01:59Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "other_price",
+   "what": "Open-market debt in markets with auctions at a price other than the last auction's",
+   "text": [
+    "$14.8M"
+   ],
+   "value": 14838070,
+   "unit": "USD",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "by_day",
+   "what": "Debt repaid by UTC day, 3, 4, 5 Dec",
+   "text": [
+    "$95.9M",
+    "$131.4M",
+    "$129.8M"
+   ],
+   "value": {
+    "2026-12-03": 95865867,
+    "2026-12-04": 131395802,
+    "2026-12-05": 129827151
+   },
+   "unit": "USD",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "other_markets",
+   "what": "Debt repaid in WETH/USDC 86% and cbXRP/USDC 62.5%",
+   "text": [
+    "$14.3M",
+    "$9.6M"
+   ],
+   "value": {
+    "weth_usdc_86": 14267784,
+    "cbxrp_usdc_62_5": 9581016
+   },
+   "unit": "USD",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "unpriced",
+   "what": "Liquidations whose loan token the index has no USD price for, left out of the dollar figures",
+   "text": [
+    "137"
+   ],
+   "value": 137,
+   "unit": "count",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events on Base, my index of liquidations (each event with its transaction's recipient, place in the block and priority fee); debt and collateral in USD at the oracle price of the block"
+  },
+  {
+   "id": "chain_check",
+   "what": "Morpho Blue Liquidate events in the window on a public archive node, the same as in the index",
+   "text": [
+    "25,276"
+   ],
+   "value": {
+    "chain": 25276,
+    "index": 25276,
+    "auction_events_chain": 4197,
+    "auction_events_index": 4197
+   },
+   "unit": "count",
+   "at": "2026-12-03T00:00Z/2026-12-06T00:00Z",
+   "source": "Morpho Blue Liquidate events and the auction contract's logs, public archive node"
+  }
+ ]
+}
