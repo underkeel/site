@@ -3,11 +3,11 @@
  "days": 30,
  "since": "2026-11-08",
  "until": "2026-12-08",
- "count": 39720,
- "bonus_usd": 27155348.192361865,
+ "count": 39721,
+ "bonus_usd": 27155377.86860177,
  "auction_bonus_usd": 20285241.17996808,
  "auction_bids_usd": 14193263.652228443,
- "repaid_usd": 570722263.3249199,
+ "repaid_usd": 570722663.7391417,
  "bad_debt_usd": 6113.808404543161,
  "pairs": [
   {
@@ -132,8 +132,8 @@
   },
   {
    "pair": "VVV/USDC",
-   "count": 2,
-   "bonus_usd": 523.1266070293134,
+   "count": 3,
+   "bonus_usd": 552.8028469322334,
    "auction_bonus_usd": 0.0
   },
   {
@@ -422,8 +422,8 @@
   },
   {
    "day": "2026-12-08",
-   "bonus_usd": 0.0,
-   "repaid_usd": 0.0,
+   "bonus_usd": 29.676239902919974,
+   "repaid_usd": 400.41422179043997,
    "bad_debt_usd": 0.0
   }
  ]
