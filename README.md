@@ -20,9 +20,10 @@ Before 16 Nov 2026 (v1, v2) the exit cost was set against the bonus itself; see 
   KyberSwap source takes on the hops out of the collateral token (`kind`: `rfq` - off-chain RFQ quote or limit order,
   `maker_pool` - on-chain pool priced by a market maker, `vault` - vault redemption, `amm` - AMM pool), and
   `exit_no_rfq` is the exit cost with RFQ quotes excluded (`null` - no route without them). In `exit`, `exit_no_rfq`
-  and `venues` a size is missing when it was not measured (the quote failed or there is no price for the token);
-  `null` in `exit` - no route (a size above one with no route is not asked again and is `null` too). `gap`, when
-  present, says why a market is not fully measured (`no_route`, `vault`, `no_price`, `api_failed`, `budget`);
+  and `venues` a size is missing when it was not measured (the quote failed, there is no price for the token, or two
+  quotes did not agree); `null` in `exit` - no route (a size above one with no route is not asked again and is `null`
+  too). `gap`, when present, says why a market is not fully measured (`no_route`, `vault`, `no_price`, `api_failed`,
+  `budget`, `unsteady`);
   `exit_dex` - for a vault share of the loan token, KyberSwap's cost at the sizes left out of `exit` because its route
   skips the vault's redemption; `exit_large`, `exit_large_no_rfq` - $5M and $20M for the largest markets (a pair
   whose largest market has at least $10M borrowed and clears $1M), up to the market's debt; `price_source: "oracle"` -

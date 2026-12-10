@@ -51,7 +51,7 @@
 <button class="theme" id="theme-btn" type="button" title="Colour theme" hidden><svg class="ic" aria-hidden="true"><use href="#i-theme"/></svg><span class="tl">auto</span></button></div>
 </div></header>
 <main id="main"><div class="wrap">
-<div class="marg"><span>Underkeel - <b>Method</b></span><span>Snapshot <b><time datetime="2026-12-10T18:22:00Z" data-ago>2026-12-10 18:22 UTC</time></b></span></div>
+<div class="marg"><span>Underkeel - <b>Method</b></span><span>Snapshot <b><time datetime="2026-12-10T21:21:00Z" data-ago>2026-12-10 21:21 UTC</time></b></span></div>
 <div class="frame prose">
 <div class="hero">
 <p class="kicker">Method</p>
@@ -87,7 +87,7 @@ its debt"): no single liquidation there can be that large.</dd>
 sale costs less than the break-even, through on-chain pools alone it costs as much or more, or has no route. Such a market
 stays liquidatable at that size only while the market makers keep quoting.</dd>
 </dl>
-<p class="note">Example, snapshot 2026-12-10 18:22 UTC: <a href="markets/mglo-usdc-91-5-e0cda5.html">mGLO/USDC 91.5%</a>, bonus 2.62%, break-even exit cost 2.55%. $25k: exit >50%, clearance < -50 pp; $200k: exit >50%, clearance < -50 pp; $1M: exit >50%, clearance < -50 pp. Clearing size: below $25k.</p>
+<p class="note">Example, snapshot 2026-12-10 21:21 UTC: <a href="markets/usde-usdc-91-5.html">USDe/USDC 91.5%</a>, bonus 2.62%, break-even exit cost 2.55%. $25k: exit 0.0%, clearance +2.6 pp; $200k: exit 0.0%, clearance +2.5 pp; $1M: exit 39.2%, clearance -36.7 pp. Clearing size: $200k.</p>
 </section>
 
 <section>
@@ -102,16 +102,19 @@ Base they include spam markets with fake prices.</dd>
 <dd>For $25k, $200k and $1M: that much collateral (sized at the Morpho API USD price), quoted into the loan token through
 KyberSwap's public aggregator on Base (best route, every source including RFQ market makers and limit orders). Cost = 1 -
 (USD value out / USD value in), both sides valued by KyberSwap at the moment of the quote, floored at zero: the slippage and
-fees of the route. Where KyberSwap gives no USD values, the amount out at the Morpho API price against the size. Gas is not included (cents on Base). One quote per collateral/loan pair and size, shared by all markets of
-the pair. Costs above 50% are shown as &gt;50%: there no liquidity and a wrong price quote look the same.</dd>
+fees of the route. Where KyberSwap gives no USD values, the amount out at the Morpho API price against the size. Gas is not included (cents on Base). One quote per collateral/loan pair and size (a second one when the
+first does not fit, see below), shared by all markets of the pair. Costs above 50% are shown as &gt;50%: there no liquidity and a wrong price quote look the same.</dd>
 <dt>No RFQ</dt>
 <dd>The same quote with KyberSwap's <code>excludeRFQSources</code>: off-chain signed quotes from RFQ market makers and limit
 orders are removed, on-chain pools stay - including pools whose price a market maker sets (prop AMMs, WOOFi, DODO private
-pools). Asked only when the best route uses RFQ; otherwise it is the same route. RFQ quotes are firm only for the moment they
+pools). Asked only when the best route uses RFQ; otherwise it is the same route. The two are asked minutes apart: where
+this one comes out cheaper, its cost is shown under all sources too. RFQ quotes are firm only for the moment they
 are given, and in a fast move a maker can widen or stop quoting; the no-RFQ cost is what the on-chain liquidity alone gives.</dd>
 <dt>No route and not measured</dt>
 <dd>No route: the aggregator answered that no source sells the token into the loan token at that size. Not measured: the
-quote failed or the token has no USD price to size the sale with - shown as a dash, never as no route. A size above one
+quote failed, the token has no USD price to size the sale with, or the quote did not fit (a larger sale quoted cheaper in
+percent, or a jump of 3 points or more against the last snapshot) and a second quote did not settle it - shown as a dash,
+never as no route. A size above one
 with no route is not asked again.</dd>
 <dt>Venues</dt>
 <dd>From the same route: the share of the collateral amount each source takes on the hops out of the collateral token. This
@@ -125,7 +128,7 @@ not the market, so positions near liquidation there are normal.</dd>
 
 <section id="glossary">
 <h2>Terms</h2>
-<dl class="terms"><div><dt id="g-lltv">LLTV - liquidation loan-to-value</dt><dd>The debt-to-collateral ratio at which a Morpho position can be liquidated. It fixes the bonus.</dd></div><div><dt id="g-break-even">Break-even exit cost</dt><dd>1 - 1/(1 + bonus): the exit cost at which a liquidation neither earns nor loses. A liquidator repays 1, seizes 1 + bonus and keeps (1 + bonus) x (1 - exit cost): 11.25% at a 12.68% bonus. On the charts it is the keel.</dd></div><div><dt id="g-hf">HF - health factor</dt><dd>Collateral value x LLTV / debt. Below 1 a position can be liquidated; HF &lt; 1.1 is within 10% of that.</dd></div><div><dt id="g-rfq">RFQ - request for quote</dt><dd>A firm price signed off chain by a market maker for one trade. It can be withdrawn in a fast market.</dd></div><div><dt id="g-pp">pp - percentage points</dt><dd>The unit of clearance: an 11.3% break-even minus a 13.2% exit cost is -1.9 pp.</dd></div><div><dt id="g-clearance">Clearance</dt><dd>The break-even exit cost minus the exit cost at a size, in percentage points.</dd></div><div><dt id="g-clearing-size">Clearing size</dt><dd>The largest measured size with positive clearance. &quot;$1M+&quot;: positive at the largest measured size; larger sizes are not measured.</dd></div><div><dt id="g-peg">peg - pegged pair</dt><dd>Two tokens that track each other (two dollar tokens, a staking token and its asset): the health factor follows the peg, not the market price, so positions near liquidation are normal.</dd></div><div><dt id="g-nav">NAV - net asset value</dt><dd>A fund token&#x27;s value as its issuer reports it. Where the oracle prices the collateral at NAV, the health factor follows the NAV, not a market price: as in a pegged pair, positions near liquidation are normal.</dd></div><div><dt id="g-svr">SVR - Smart Value Recapture</dt><dd>Chainlink&#x27;s auction for the right to liquidate right after an oracle update; the winner pays back part of the bonus as a bid.</dd></div><div><dt id="g-mm-pool">MM pool - market-maker pool</dt><dd>An on-chain pool whose price a market maker sets (prop AMMs, WOOFi, DODO private pools).</dd></div><div><dt id="g-pmm">pmm-N - RFQ market maker N</dt><dd>An RFQ market maker that KyberSwap identifies only by number.</dd></div></dl>
+<dl class="terms"><div><dt id="g-lltv">LLTV - liquidation loan-to-value</dt><dd>The debt-to-collateral ratio at which a Morpho position can be liquidated. It fixes the bonus.</dd></div><div><dt id="g-break-even">Break-even exit cost</dt><dd>1 - 1/(1 + bonus): the exit cost at which a liquidation neither earns nor loses. A liquidator repays 1, seizes 1 + bonus and keeps (1 + bonus) x (1 - exit cost): 11.25% at a 12.68% bonus. On the charts it is the keel.</dd></div><div><dt id="g-hf">HF - health factor</dt><dd>Collateral value x LLTV / debt. Below 1 a position can be liquidated; HF &lt; 1.1 is within 10% of that.</dd></div><div><dt id="g-rfq">RFQ - request for quote</dt><dd>A firm price signed off chain by a market maker for one trade. It can be withdrawn in a fast market.</dd></div><div><dt id="g-pp">pp - percentage points</dt><dd>The unit of clearance: a 10.0% break-even minus a 12.5% exit cost is -2.5 pp.</dd></div><div><dt id="g-clearance">Clearance</dt><dd>The break-even exit cost minus the exit cost at a size, in percentage points.</dd></div><div><dt id="g-clearing-size">Clearing size</dt><dd>The largest measured size with positive clearance. &quot;$1M+&quot;: positive at the largest measured size; larger sizes are not measured.</dd></div><div><dt id="g-peg">peg - pegged pair</dt><dd>Two tokens that track each other (two dollar tokens, a staking token and its asset): the health factor follows the peg, not the market price, so positions near liquidation are normal.</dd></div><div><dt id="g-nav">NAV - net asset value</dt><dd>A fund token&#x27;s value as its issuer reports it. Where the oracle prices the collateral at NAV, the health factor follows the NAV, not a market price: as in a pegged pair, positions near liquidation are normal.</dd></div><div><dt id="g-svr">SVR - Smart Value Recapture</dt><dd>Chainlink&#x27;s auction for the right to liquidate right after an oracle update; the winner pays back part of the bonus as a bid.</dd></div><div><dt id="g-mm-pool">MM pool - market-maker pool</dt><dd>An on-chain pool whose price a market maker sets (prop AMMs, WOOFi, DODO private pools).</dd></div><div><dt id="g-pmm">pmm-N - RFQ market maker N</dt><dd>An RFQ market maker that KyberSwap identifies only by number.</dd></div></dl>
 </section>
 
 <section>
@@ -153,11 +156,11 @@ exactly when liquidations are needed.</li>
 
 <section id="cite">
 <h2>How to cite</h2>
-<p class="read">In text: "Per Underkeel (Clearance v3, snapshot 2026-12-10 18:22 UTC), selling $1M of a token into USDC costs
+<p class="read">In text: "Per Underkeel (Clearance v3, snapshot 2026-12-10 21:21 UTC), selling $1M of a token into USDC costs
 X% against a Y% liquidation bonus on Morpho, Base." Short: "(Underkeel, Clearance v3, 2026-12-10)". Always give
 the size and the bonus with a clearance figure: "clearance at $1M" alone does not say what it is measured against. Link to
 the market page, not to the home page: each market page has its own "Cite as" line.</p>
-<p class="cap">Cite as: Underkeel, Clearance v3, Morpho Blue markets on Base, snapshot 2026-12-10T18:22Z, data sha256 bd9a0377. https://underkeel.xyz/method.html (this snapshot: https://github.com/underkeel/site/tree/snapshot-2026-12-10T1822Z)</p>
+<p class="cap">Cite as: Underkeel, Clearance v3, Morpho Blue markets on Base, snapshot 2026-12-10T21:21Z, data sha256 3d91e2ec. https://underkeel.xyz/method.html (this snapshot: https://github.com/underkeel/site/tree/snapshot-2026-12-10T2121Z)</p>
 <p class="read"><b>What the number is not.</b> Clearance describes one liquidation of one size in one transaction. It is not a
 rating of a market, a vault or a curator, and it does not say whether any position will be liquidated.</p>
 </section>
@@ -180,7 +183,7 @@ Raw data: <a href="data/exit-depth.json">data/exit-depth.json</a>, <a href="data
 </div></main>
 <footer class="foot"><div class="wrap">
 <p class="attr">Quotes: KyberSwap Aggregator public API. Markets and positions: Morpho API. Liquidations: Morpho Blue events on Base.</p>
-<p><b>Underkeel</b> - exit depth and liquidations of Morpho Blue markets on Base. Snapshot <time datetime="2026-12-10T18:22:00Z">2026-12-10 18:22 UTC</time>, rebuilt every 6 hours. Every snapshot is kept: <a href="https://github.com/underkeel/site/commits/main/data/exit-depth.json" rel="noopener noreferrer">history of the data</a>.</p>
+<p><b>Underkeel</b> - exit depth and liquidations of Morpho Blue markets on Base. Snapshot <time datetime="2026-12-10T21:21:00Z">2026-12-10 21:21 UTC</time>, rebuilt every 6 hours. Every snapshot is kept: <a href="https://github.com/underkeel/site/commits/main/data/exit-depth.json" rel="noopener noreferrer">history of the data</a>.</p>
 <p>Independent: not affiliated with Morpho, Base, KyberSwap or Chainlink. Informational only, not investment advice.
 <a href="about.html">About &amp; disclosure</a> - <a href="method.html">Method</a> - <a href="data.html">Data</a> - <a href="services.html">Services</a> - <a href="notes/feed.xml">Atom feed</a></p>
 <p>Contact: Telegram <a href="https://t.me/dimanoshe" rel="noopener noreferrer">@dimanoshe</a> · email <a href="mailto:hello@underkeel.xyz?subject=Underkeel">hello@underkeel.xyz</a></p>
