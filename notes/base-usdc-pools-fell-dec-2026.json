@@ -1,0 +1,689 @@
+{
+ "schema": 1,
+ "slug": "base-usdc-pools-fell-dec-2026",
+ "url": "https://underkeel.xyz/notes/base-usdc-pools-fell-dec-2026.html",
+ "title": "Liquidations paused as Base's USDC pools fell 13% under the oracle",
+ "kind": "event",
+ "event": "2026-12-04T22:47Z",
+ "snapshot": "2026-12-05T00:22Z",
+ "data_sha256": "8efb4342",
+ "commit": "2309105",
+ "method": "Clearance v3",
+ "published": "2026-12-10T00:22:57Z",
+ "numbers": [
+  {
+   "id": "event_minute",
+   "what": "The minute of the largest cbBTC/USDC liquidations of the night",
+   "text": [
+    "22:47 UTC",
+    "4 December"
+   ],
+   "value": "2026-12-04T22:47Z",
+   "unit": "",
+   "at": "2026-12-04T22:47Z",
+   "source": "Base block timestamps, UTC"
+  },
+  {
+   "id": "debt_2247",
+   "what": "cbBTC/USDC 86% debt repaid by liquidations in the minute 22:47 UTC",
+   "text": [
+    "$12.4M"
+   ],
+   "value": 12376954,
+   "unit": "USD",
+   "at": "2026-12-04T22:47Z",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "debt_quiet_1",
+   "what": "The same, minutes 22:48-22:50 UTC",
+   "text": [
+    "next three minutes",
+    "$124k"
+   ],
+   "value": 124164,
+   "unit": "USD",
+   "at": "2026-12-04T22:48Z/22:51Z",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "debt_back_1",
+   "what": "The same, minutes 22:51-22:53 UTC",
+   "text": [
+    "22:51",
+    "22:53",
+    "$7.16M"
+   ],
+   "value": 7161198,
+   "unit": "USD",
+   "at": "2026-12-04T22:51Z/22:54Z",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "debt_back_unpriced",
+   "what": "Of it, liquidations under $100 (no oracle price taken from them)",
+   "text": [
+    "$2.8k",
+    "$100"
+   ],
+   "value": 2778.74,
+   "unit": "USD",
+   "at": "2026-12-04T22:51Z/22:54Z",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "px_back_low",
+   "what": "Lowest oracle price implied by a cbBTC/USDC liquidation of $100+ in 22:51-22:53 UTC",
+   "text": [
+    "$45,635"
+   ],
+   "value": 45634.88,
+   "unit": "USD per cbBTC",
+   "at": "2026-12-04T22:51Z/22:54Z",
+   "source": "Debt repaid x liquidation incentive factor / collateral seized, Morpho Liquidate events"
+  },
+  {
+   "id": "px_2250",
+   "what": "Oracle price implied by the cbBTC/USDC liquidations of $100+ in the minute 22:50 UTC",
+   "text": [
+    "22:50",
+    "$44,952"
+   ],
+   "value": 44952.46,
+   "unit": "USD per cbBTC",
+   "at": "2026-12-04T22:50Z",
+   "source": "As for px_back_low"
+  },
+  {
+   "id": "oracle_step_2250",
+   "what": "The oracle at the first block of 22:50 UTC (as in Table 1)",
+   "text": [
+    "Within 22:50",
+    "$45,115"
+   ],
+   "value": {
+    "first_block": 45114.67,
+    "liquidations": 44952.46
+   },
+   "unit": "USD per cbBTC",
+   "at": "2026-12-04T22:50Z",
+   "source": "As for Table 1"
+  },
+  {
+   "id": "pauses",
+   "what": "The two near-stops of the dek: minutes 22:48-22:50 and 23:07-23:12 UTC",
+   "text": [
+    "three minutes and then six"
+   ],
+   "value": [
+    3,
+    6
+   ],
+   "unit": "min",
+   "at": "2026-12-04T22:48Z/23:13Z",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "window_3d",
+   "what": "The three days",
+   "text": [
+    "three days from 3 to 5 December",
+    "four weeks before"
+   ],
+   "value": "2026-12-03/2026-12-05",
+   "unit": "",
+   "at": null,
+   "source": "UTC days"
+  },
+  {
+   "id": "cushion",
+   "what": "Collateral over debt at the liquidation limit of an 86% LLTV market (1 / 0.86)",
+   "text": [
+    "1.16 times"
+   ],
+   "value": 1.1628,
+   "unit": "",
+   "at": null,
+   "source": "Morpho Blue: a position is liquidatable once debt exceeds LLTV x collateral value at the oracle price"
+  },
+  {
+   "id": "no_changes",
+   "what": "Borrowers liquidated in 22:51-22:53 and 23:13-23:23 UTC who borrowed or withdrew collateral after the oracle's low",
+   "text": [
+    "none of these borrowers borrowed more or withdrew"
+   ],
+   "value": {
+    "after_2250": 0,
+    "after_2311": 0
+   },
+   "unit": "",
+   "at": "2026-12-04T22:50Z/23:24Z",
+   "source": "Borrow, WithdrawCollateral and Liquidate events of the market, public archive node"
+  },
+  {
+   "id": "cbxrp_note",
+   "what": "cbXRP/USDC 62.5%, 8 Nov 2026: 89% of the cbXRP sold into the pools in the ten seconds they fell fastest came from liquidation transactions",
+   "text": [
+    "8 November"
+   ],
+   "value": 0.89,
+   "unit": "",
+   "at": "2026-11-08T21:56Z",
+   "source": "Underkeel, Two minutes when a 12.7% bonus was not enough in cbXRP/USDC on Base (numbers.json there)"
+  },
+  {
+   "id": "lif",
+   "what": "Liquidation incentive factor at an 86% LLTV",
+   "text": [
+    "1 / (0.3 x 0.86 + 0.7) = 1.0438",
+    "86% LLTV"
+   ],
+   "value": 1.043841,
+   "unit": "",
+   "at": null,
+   "source": "Morpho Blue: min(1.15, 1 / (0.3 x LLTV + 0.7))"
+  },
+  {
+   "id": "seized_per_100",
+   "what": "cbBTC seized at the oracle price for $100 repaid",
+   "text": [
+    "$100",
+    "$104.38",
+    "100 / 104.38"
+   ],
+   "value": 104.38,
+   "unit": "USD",
+   "at": null,
+   "source": "As for lif"
+  },
+  {
+   "id": "break_even",
+   "what": "Loss on the sale at which the liquidation stops paying, before gas",
+   "text": [
+    "4.20%"
+   ],
+   "value": 4.2,
+   "unit": "%",
+   "at": null,
+   "source": "1 - 1 / liquidation incentive factor"
+  },
+  {
+   "id": "market_lltv",
+   "what": "The market's LLTV",
+   "text": [
+    "86%"
+   ],
+   "value": 86,
+   "unit": "%",
+   "at": null,
+   "source": "Morpho Blue market parameters"
+  },
+  {
+   "id": "btc_fall",
+   "what": "BTC on Coinbase from the open of 3 Dec 00:00 UTC to the lowest minute low of 3-5 Dec",
+   "text": [
+    "30.7%",
+    "3 December",
+    "13:09",
+    "5 December"
+   ],
+   "value": 30.662,
+   "unit": "%",
+   "at": "2026-12-03T00:00:00Z/2026-12-05T13:09:00Z",
+   "source": "Coinbase BTC-USD minute candles: open 58857.37, low 40810.66 at 2026-12-05T13:09:00Z"
+  },
+  {
+   "id": "debt_3d",
+   "what": "Debt repaid by all Morpho liquidations on Base, UTC days 3-5 Dec",
+   "text": [
+    "$357.1M"
+   ],
+   "value": {
+    "debt": 357088820,
+    "liquidations": 25276
+   },
+   "unit": "USD",
+   "at": "2026-12-03/2026-12-05",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "debt_4w",
+   "what": "Debt repaid by Morpho liquidations on Base, 5 Nov-2 Dec",
+   "text": [
+    "5 November",
+    "2 December",
+    "$216.9M"
+   ],
+   "value": 216881432,
+   "unit": "USD",
+   "at": "2026-11-05/2026-12-02",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "debt_3d_cbbtc",
+   "what": "The part of debt_3d in cbBTC/USDC 86%",
+   "text": [
+    "$325.5M"
+   ],
+   "value": 325517574,
+   "unit": "USD",
+   "at": "2026-12-03/2026-12-05",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "table_1",
+   "what": "Table 1, by minute: oracle; $1k of cbBTC for USDC against it and against Coinbase; $1k of ETH against Coinbase; debt liquidated",
+   "text": [
+    "| 22:46 | $47,291 | -1.5% | +0.1% | +0.1% | $6.01M |",
+    "| 22:47 | $46,851 | -1.1% | +0.3% | +0.4% | $12.4M |",
+    "| 22:48 | $45,823 | -4.6% | -5.0% | -5.0% | $102k |",
+    "| 22:49 | $45,823 | -6.4% | -4.9% | -3.5% | $3.2k |",
+    "| 22:50 | $45,115 | -13.3% | -14.7% | -14.5% | $18.6k |",
+    "| 22:51 | $45,447 | -10.5% | -11.0% | -10.8% | $1.55M |",
+    "| 22:52 | $45,835 | -0.6% | -1.0% | -0.8% | $2.10M |"
+   ],
+   "value": {
+    "22:46": {
+     "oracle_usd": 47290.5,
+     "cbbtc_1k_vs_oracle": -0.01544,
+     "cbbtc_1k_vs_coinbase": 0.00087,
+     "weth_1k_vs_coinbase": 0.00135,
+     "debt_usd": 6014375,
+     "block": 66169922
+    },
+    "22:47": {
+     "oracle_usd": 46851.07,
+     "cbbtc_1k_vs_oracle": -0.01077,
+     "cbbtc_1k_vs_coinbase": 0.00278,
+     "weth_1k_vs_coinbase": 0.00366,
+     "debt_usd": 12376954,
+     "block": 66170222
+    },
+    "22:48": {
+     "oracle_usd": 45822.68,
+     "cbbtc_1k_vs_oracle": -0.04613,
+     "cbbtc_1k_vs_coinbase": -0.04966,
+     "weth_1k_vs_coinbase": -0.05028,
+     "debt_usd": 102314,
+     "block": 66170522
+    },
+    "22:49": {
+     "oracle_usd": 45822.68,
+     "cbbtc_1k_vs_oracle": -0.06424,
+     "cbbtc_1k_vs_coinbase": -0.04878,
+     "weth_1k_vs_coinbase": -0.03463,
+     "debt_usd": 3224,
+     "block": 66170822
+    },
+    "22:50": {
+     "oracle_usd": 45114.67,
+     "cbbtc_1k_vs_oracle": -0.1332,
+     "cbbtc_1k_vs_coinbase": -0.1473,
+     "weth_1k_vs_coinbase": -0.14461,
+     "debt_usd": 18626,
+     "block": 66171122
+    },
+    "22:51": {
+     "oracle_usd": 45446.64,
+     "cbbtc_1k_vs_oracle": -0.10508,
+     "cbbtc_1k_vs_coinbase": -0.11033,
+     "weth_1k_vs_coinbase": -0.10848,
+     "debt_usd": 1548897,
+     "block": 66171422
+    },
+    "22:52": {
+     "oracle_usd": 45834.95,
+     "cbbtc_1k_vs_oracle": -0.00569,
+     "cbbtc_1k_vs_coinbase": -0.01021,
+     "weth_1k_vs_coinbase": -0.00784,
+     "debt_usd": 2101799,
+     "block": 66171722
+    }
+   },
+   "unit": "",
+   "at": "2026-12-04T22:46Z/22:53Z",
+   "source": "The market's oracle and quotes from the pools on Base at a minute's first block (archive node; no Uniswap v4, no RFQ); Coinbase at the minute's open; debt: Liquidate events"
+  },
+  {
+   "id": "oracle_vs_coinbase",
+   "what": "Table 1 minutes: the oracle against Coinbase BTC-USD at the minute's open, largest gap",
+   "text": [
+    "within 1.7% of Coinbase"
+   ],
+   "value": 0.01657,
+   "unit": "",
+   "at": "2026-12-04T22:46Z/22:53Z",
+   "source": "As for Table 1"
+  },
+  {
+   "id": "sale_2250",
+   "what": "$1k sale against the oracle at 22:50:00 UTC (= Table 1)",
+   "text": [
+    "13.3%"
+   ],
+   "value": 0.1332,
+   "unit": "",
+   "at": "2026-12-04T22:50:00Z",
+   "source": "As for Table 1"
+  },
+  {
+   "id": "sizes",
+   "what": "Sale sizes: Table 1 and the text ($1k), the site's snapshot ($1M)",
+   "text": [
+    "$1k",
+    "$1M"
+   ],
+   "value": [
+    1000,
+    1000000
+   ],
+   "unit": "USD",
+   "at": null,
+   "source": "Sizes of the quoted sales, in USD at the oracle price (cbBTC) or at Coinbase (ETH)"
+  },
+  {
+   "id": "title_gap",
+   "what": "The title's figure: the $1k sale against the oracle at 22:50:00 UTC (sale_2250), rounded",
+   "text": [
+    "13% under the oracle"
+   ],
+   "value": 0.1332,
+   "unit": "",
+   "at": "2026-12-04T22:50:00Z",
+   "source": "As for Table 1"
+  },
+  {
+   "id": "sale_2251",
+   "what": "Table 1, 22:51: debt liquidated, and the $1k cbBTC sale against Coinbase",
+   "text": [
+    "the row with $1.55M liquidated",
+    "against 11.0% at its start"
+   ],
+   "value": {
+    "cbbtc_1k_vs_coinbase": -0.11033,
+    "debt_usd": 1548897
+   },
+   "unit": "",
+   "at": "2026-12-04T22:51:00Z",
+   "source": "As for Table 1"
+  },
+  {
+   "id": "usdc_side_2250",
+   "what": "At 22:50:00 UTC: $1k of cbBTC and of ETH sold for USDC against Coinbase; $1k of cbBTC sold for WETH in one pool against Coinbase's BTC/ETH",
+   "text": [
+    "over 14% cheaper",
+    "0.3% off Coinbase's ratio"
+   ],
+   "value": {
+    "cbbtc_1k_vs_coinbase": -0.1473,
+    "weth_1k_vs_coinbase": -0.14461,
+    "cbbtc_weth_vs_coinbase": -0.00311,
+    "cbbtc_weth_pool": "pancake_v3:100"
+   },
+   "unit": "",
+   "at": "2026-12-04T22:50:00Z",
+   "source": "As for Table 1"
+  },
+  {
+   "id": "big_2251",
+   "what": "Largest cbBTC/USDC pool on Base (Uniswap v3, 0.05%): its last trade of 22:51 UTC against Coinbase's close",
+   "text": [
+    "3.8% under Coinbase"
+   ],
+   "value": -0.03754,
+   "unit": "",
+   "at": "2026-12-04T22:51Z",
+   "source": "Swap events of the pool, public archive node; Coinbase BTC-USD minute close"
+  },
+  {
+   "id": "seized_2247",
+   "what": "cbBTC seized by cbBTC/USDC liquidations in the minute 22:47 UTC",
+   "text": [
+    "279 cbBTC"
+   ],
+   "value": 279.4047,
+   "unit": "cbBTC",
+   "at": "2026-12-04T22:47Z",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "net_2247",
+   "what": "cbBTC sold into the cbBTC pools on Base in 22:47 UTC, net of buys: cbBTC/USDC (v3-style and v4) and cbBTC/WETH",
+   "text": [
+    "14 went into",
+    "against USDC and ETH"
+   ],
+   "value": {
+    "all": 13.86,
+    "cbBTC/USDC v3-style": 11.01,
+    "cbBTC/USDC v4": 0.84,
+    "cbBTC/WETH": 2.02
+   },
+   "unit": "cbBTC",
+   "at": "2026-12-04T22:47Z",
+   "source": "Swap events of the pools (v3-style and v4), public archive node"
+  },
+  {
+   "id": "usdc_flows",
+   "what": "Net ETH and cbBTC sold into Base's USDC pools (v3-style and v4), 22:45-22:47 UTC, USD at Coinbase's open",
+   "text": [
+    "the busiest minute and the two before it",
+    "$1.8-2.5M",
+    "$0.55M"
+   ],
+   "value": {
+    "22:45": {
+     "weth": 1231.6,
+     "weth_usd": 1811177,
+     "cbbtc": 5.89,
+     "cbbtc_usd": 278755
+    },
+    "22:46": {
+     "weth": 1217.5,
+     "weth_usd": 1759116,
+     "cbbtc": 1.4,
+     "cbbtc_usd": 65107
+    },
+    "22:47": {
+     "weth": 1742.4,
+     "weth_usd": 2468234,
+     "cbbtc": 11.84,
+     "cbbtc_usd": 547392
+    }
+   },
+   "unit": "USD",
+   "at": "2026-12-04T22:45Z/22:48Z",
+   "source": "As for cbBTC sold in 22:47; Coinbase minute open"
+  },
+  {
+   "id": "weth_seized_2247",
+   "what": "WETH seized by liquidations in Morpho's WETH/USDC markets on Base, 22:47 UTC, USD at Coinbase's open",
+   "text": [
+    "$2.2M of ETH",
+    "close to what went in net"
+   ],
+   "value": {
+    "weth": 1572.837,
+    "usd": 2228049,
+    "net_weth_into_usdc_pools_usd": 2468234
+   },
+   "unit": "USD",
+   "at": "2026-12-04T22:47Z",
+   "source": "Morpho Blue Liquidate events on Base, seized WETH; Coinbase minute open"
+  },
+  {
+   "id": "others_quiet_1",
+   "what": "Debt repaid by liquidations in all other Morpho markets on Base, 22:48-22:50 UTC",
+   "text": [
+    "other Morpho markets on Base kept liquidating"
+   ],
+   "value": 1513391,
+   "unit": "USD",
+   "at": "2026-12-04T22:48Z/22:51Z",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD; SOL and cbXRP collateral 73% of it"
+  },
+  {
+   "id": "dip_oracle",
+   "what": "Oracle fall from 23:07:00 to 23:11:00 UTC, and its price at 23:11:00",
+   "text": [
+    "Twenty minutes later",
+    "23:11",
+    "$42,223"
+   ],
+   "value": {
+    "from": 45242.23,
+    "to": 42222.78
+   },
+   "unit": "",
+   "at": "2026-12-04T23:07Z/23:11Z",
+   "source": "As for Table 1"
+  },
+  {
+   "id": "dip_sale",
+   "what": "$1k sale against the oracle, reads 23:07-23:13 UTC: lowest and highest",
+   "text": [
+    "past the break-even"
+   ],
+   "value": [
+    0.04488,
+    0.07871
+   ],
+   "unit": "",
+   "at": "2026-12-04T23:07Z/23:13Z",
+   "source": "As for Table 1"
+  },
+  {
+   "id": "dip_debt",
+   "what": "cbBTC/USDC debt repaid by liquidations, 23:07-23:12 UTC",
+   "text": [
+    "six minutes",
+    "$0.42M"
+   ],
+   "value": 423497,
+   "unit": "USD",
+   "at": "2026-12-04T23:07Z/23:13Z",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "up_debt",
+   "what": "cbBTC/USDC debt repaid by liquidations 23:13-23:23 UTC, and the range of their implied oracle prices ($100+)",
+   "text": [
+    "23:13",
+    "23:23",
+    "$9.27M",
+    "eleven minutes",
+    "$43,997",
+    "$45,094"
+   ],
+   "value": {
+    "debt": 9265977,
+    "px_low": 43997.03,
+    "px_high": 45094.28
+   },
+   "unit": "",
+   "at": "2026-12-04T23:13Z/23:24Z",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "plateau",
+   "what": "$1k sold for USDC, reads 23:15-23:23 UTC: cbBTC against the oracle; cbBTC and ETH against Coinbase",
+   "text": [
+    "nine of my reads in a row",
+    "about 4%",
+    "3-5.5% for both"
+   ],
+   "value": {
+    "cbbtc_vs_oracle": [
+     -0.04162,
+     -0.03909
+    ],
+    "cbbtc_vs_coinbase": [
+     -0.05486,
+     -0.02965
+    ],
+    "weth_1k_vs_coinbase": [
+     -0.0554,
+     -0.02915
+    ]
+   },
+   "unit": "",
+   "at": "2026-12-04T23:15Z/23:23Z",
+   "source": "As for Table 1"
+  },
+  {
+   "id": "bad_cbbtc",
+   "what": "Bad debt written off in cbBTC/USDC 86%, 3-5 Dec",
+   "text": [
+    "less than a cent"
+   ],
+   "value": 2.7993758379999998e-05,
+   "unit": "USD",
+   "at": "2026-12-03/2026-12-05",
+   "source": "Morpho Blue Liquidate events on Base; debt in USD"
+  },
+  {
+   "id": "site_exit",
+   "what": "The site's exit cost of a $1M cbBTC sale in the snapshots of 4 Dec 18:22 and 5 Dec 00:22 UTC",
+   "text": [
+    "The two around that night",
+    "1.36%",
+    "1.13%"
+   ],
+   "value": {
+    "18:22": 0.013632642918165683,
+    "00:22": 0.011298318942030594
+   },
+   "unit": "",
+   "at": "2026-12-04T18:22Z/2026-12-05T00:22Z",
+   "source": "data/exit-depth.json of the site snapshots 8027caf and 2309105 (KyberSwap route, its own USD in and out)"
+  },
+  {
+   "id": "v4_2250",
+   "what": "The four Uniswap v4 pools of cbBTC/USDC and ETH/USDC with the most swaps: their lowest trade in 22:50 against Coinbase's minute low",
+   "text": [
+    "four busiest v4 pools",
+    "13-14%"
+   ],
+   "value": {
+    "cbBTC/USDC v4:500/10": -0.1397,
+    "ETH/USDC v4:500/10": -0.13133,
+    "ETH/USDC v4:3000/60": -0.13392,
+    "cbBTC/USDC v4:3000/60": -0.1443
+   },
+   "unit": "",
+   "at": "2026-12-04T22:50Z",
+   "source": "Swap events of the PoolManager of Uniswap v4, public archive node; Coinbase BTC-USD and ETH-USD minute lows"
+  },
+  {
+   "id": "reads_over",
+   "what": "Ten-minute reads in the ten hours of 3-5 Dec with the most debt liquidated; those past the break-even",
+   "text": [
+    "60 reads",
+    "ten hours",
+    "22:50",
+    "23:10"
+   ],
+   "value": {
+    "reads": 60,
+    "over": [
+     "22:50",
+     "23:10"
+    ]
+   },
+   "unit": "",
+   "at": "2026-12-03/2026-12-05",
+   "source": "As for Table 1, at the first block of each ten minutes; the hours: the ten with the most USDC repaid by Liquidate events on chain"
+  },
+  {
+   "id": "snapshot_every",
+   "what": "The site's snapshot interval",
+   "text": [
+    "six hours"
+   ],
+   "value": 6,
+   "unit": "h",
+   "at": null,
+   "source": "github.com/underkeel/site history"
+  }
+ ]
+}
