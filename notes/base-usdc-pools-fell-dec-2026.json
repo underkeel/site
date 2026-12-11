@@ -2,7 +2,7 @@
  "schema": 1,
  "slug": "base-usdc-pools-fell-dec-2026",
  "url": "https://underkeel.xyz/notes/base-usdc-pools-fell-dec-2026.html",
- "title": "Liquidations paused as Base's USDC pools fell 13% under the oracle",
+ "title": "Liquidations stalled as Base's USDC pools fell 13% under the oracle",
  "kind": "event",
  "event": "2026-12-04T22:47Z",
  "snapshot": "2026-12-05T00:22Z",
@@ -10,6 +10,7 @@
  "commit": "2309105",
  "method": "Clearance v3",
  "published": "2026-12-10T00:22:57Z",
+ "updated": "2026-12-11T15:39:04Z",
  "numbers": [
   {
    "id": "event_minute",
