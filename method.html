@@ -51,7 +51,7 @@
 <button class="theme" id="theme-btn" type="button" title="Colour theme" hidden><svg class="ic" aria-hidden="true"><use href="#i-theme"/></svg><span class="tl">auto</span></button></div>
 </div></header>
 <main id="main"><div class="wrap">
-<div class="marg"><span>Underkeel - <b>Method</b></span><span>Snapshot <b><time datetime="2026-12-11T18:22:00Z" data-ago>2026-12-11 18:22 UTC</time></b></span></div>
+<div class="marg"><span>Underkeel - <b>Method</b></span><span>Snapshot <b><time datetime="2026-12-11T21:11:00Z" data-ago>2026-12-11 21:11 UTC</time></b></span></div>
 <div class="frame prose">
 <div class="hero">
 <p class="kicker">Method</p>
@@ -87,7 +87,7 @@ its debt"): no single liquidation there can be that large.</dd>
 sale costs less than the break-even, through on-chain pools alone it costs as much or more, or has no route. Such a market
 stays liquidatable at that size only while the market makers keep quoting.</dd>
 </dl>
-<p class="note">Example, snapshot 2026-12-11 18:22 UTC: <a href="markets/usde-usdc-91-5.html">USDe/USDC 91.5%</a>, bonus 2.62%, break-even exit cost 2.55%. $25k: exit 0.1%, clearance +2.5 pp; $200k: exit 0.1%, clearance +2.4 pp; $1M: exit 39.1%, clearance -36.6 pp. Clearing size: $200k.</p>
+<p class="note">Example, snapshot 2026-12-11 21:11 UTC: <a href="markets/usde-usdc-91-5.html">USDe/USDC 91.5%</a>, bonus 2.62%, break-even exit cost 2.55%. $25k: exit 0.0%, clearance +2.5 pp; $200k: exit 0.1%, clearance +2.5 pp; $1M: exit 38.9%, clearance -36.4 pp. Clearing size: $200k.</p>
 </section>
 
 <section>
@@ -141,6 +141,22 @@ went through the Chainlink SVR auction contract (Atlas); the bid is what the win
 takes the liquidation, the margin left for the exit is the bonus minus the bid, smaller than the bonus.</p>
 </section>
 
+<section id="episodes">
+<h2>Episode records</h2>
+<p class="read">A liquidation episode is a run of liquidations in one market where no two transactions are more than 15 minutes
+apart. For each one I record the collateral seized and the debt repaid, then follow the seized collateral: sold into
+pools in the same transaction or later, sold in the same transaction to a counterparty outside the pools, or pledged
+back as collateral. Collateral moved to other addresses is left unallocated and noted, never guessed.</p>
+<p class="read">Pool depth within the bonus is read in the block just before the first liquidation, so pools drained by the episode
+itself don't make it look worse. It is set against the largest seizure in one transaction rather than the episode
+total, since a liquidator usually can't sell a whole episode at once.</p>
+<p class="read">The reference price is Coinbase's 1-minute close. "Price back" means that close got back above its level in the minute
+before the first liquidation. That bar is stricter than any single position's liquidation price, so the minutes given
+are an upper bound. It is checked at every minute for three hours after the episode.</p>
+<p class="read">What the records don't show: what happens to collateral after it leaves for other addresses, such as exchange or OTC
+sales, and sales on venues outside the observed Base pools.</p>
+</section>
+
 <section>
 <h2>What is not measured</h2>
 <ul class="read">
@@ -156,11 +172,11 @@ exactly when liquidations are needed.</li>
 
 <section id="cite">
 <h2>How to cite</h2>
-<p class="read">In text: "Per Underkeel (Clearance v3, snapshot 2026-12-11 18:22 UTC), selling $1M of a token into USDC costs
+<p class="read">In text: "Per Underkeel (Clearance v3, snapshot 2026-12-11 21:11 UTC), selling $1M of a token into USDC costs
 X% against a Y% liquidation bonus on Morpho, Base." Short: "(Underkeel, Clearance v3, 2026-12-11)". Always give
 the size and the bonus with a clearance figure: "clearance at $1M" alone does not say what it is measured against. Link to
 the market page, not to the home page: each market page has its own "Cite as" line.</p>
-<p class="cap">Cite as: Underkeel, Clearance v3, Morpho Blue markets on Base, snapshot 2026-12-11T18:22Z, data sha256 a59f95ab. https://underkeel.xyz/method.html (this snapshot: https://github.com/underkeel/site/tree/snapshot-2026-12-11T1822Z)</p>
+<p class="cap">Cite as: Underkeel, Clearance v3, Morpho Blue markets on Base, snapshot 2026-12-11T21:11Z, data sha256 0a01d682. https://underkeel.xyz/method.html (this snapshot: https://github.com/underkeel/site/tree/snapshot-2026-12-11T2111Z)</p>
 <p class="read"><b>What the number is not.</b> Clearance describes one liquidation of one size in one transaction. It is not a
 rating of a market, a vault or a curator, and it does not say whether any position will be liquidated.</p>
 </section>
@@ -183,9 +199,9 @@ Raw data: <a href="data/exit-depth.json">data/exit-depth.json</a>, <a href="data
 </div></main>
 <footer class="foot"><div class="wrap">
 <p class="attr">Quotes: KyberSwap Aggregator public API. Markets and positions: Morpho API. Liquidations: Morpho Blue events on Base.</p>
-<p><b>Underkeel</b> - exit depth and liquidations of Morpho Blue markets on Base. Snapshot <time datetime="2026-12-11T18:22:00Z">2026-12-11 18:22 UTC</time>, rebuilt every 6 hours. Every snapshot is kept: <a href="https://github.com/underkeel/site/commits/main/data/exit-depth.json" rel="noopener noreferrer">history of the data</a>.</p>
+<p><b>Underkeel</b> - exit depth and liquidations of Morpho Blue markets on Base. Snapshot <time datetime="2026-12-11T21:11:00Z">2026-12-11 21:11 UTC</time>, rebuilt every 6 hours. Every snapshot is kept: <a href="https://github.com/underkeel/site/commits/main/data/exit-depth.json" rel="noopener noreferrer">history of the data</a>.</p>
 <p>Independent: not affiliated with Morpho, Base, KyberSwap or Chainlink. Informational only, not investment advice.
-<a href="about.html">About &amp; disclosure</a> - <a href="method.html">Method</a> - <a href="data.html">Data</a> - <a href="services.html">Services</a> - <a href="notes/feed.xml">Atom feed</a></p>
+<a href="about.html">About &amp; disclosure</a> - <a href="method.html">Method</a> - <a href="data.html">Data</a> - <a href="episodes.html">Episodes</a> - <a href="services.html">Services</a> - <a href="notes/feed.xml">Atom feed</a></p>
 <p>Contact: Telegram <a href="https://t.me/dimanoshe" rel="noopener noreferrer">@dimanoshe</a> · email <a href="mailto:hello@underkeel.xyz?subject=Underkeel">hello@underkeel.xyz</a></p>
 </div></footer>
 <script>(function(){var d=document.documentElement,b=document.getElementById('theme-btn'),modes=['auto','light','dark'];
