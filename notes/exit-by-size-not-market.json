@@ -1,0 +1,567 @@
+{
+ "schema": 1,
+ "slug": "exit-by-size-not-market",
+ "url": "https://underkeel.xyz/notes/exit-by-size-not-market.html",
+ "title": "In four markets a tenth would keep a margin and the whole would not",
+ "kind": "market",
+ "snapshot": "2026-12-12T06:51Z",
+ "data_sha256": "d3f492e6",
+ "method": "Clearance v3",
+ "published": "2026-12-12T12:23:33Z",
+ "numbers": [
+  {
+   "id": "snapshot",
+   "what": "The minute all figures are frozen at (block 69339544)",
+   "text": [
+    "06:51",
+    "12 December",
+    "12 Dec"
+   ],
+   "value": "2026-12-12T06:51:24Z",
+   "unit": "UTC time",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC; KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "lltv",
+   "what": "LLTV of the markets",
+   "text": [
+    "91.5%",
+    "86%"
+   ],
+   "value": {
+    "91.5%": 0.915,
+    "86%": 0.86
+   },
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "bonus",
+   "what": "Liquidation bonus at 91.5% and 86% LLTV (Morpho: from the LLTV, cap 15%)",
+   "text": [
+    "2.62%",
+    "4.38%"
+   ],
+   "value": {
+    "91.5%": 0.02617,
+    "86%": 0.04384
+   },
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho Blue: the liquidation bonus set from the LLTV"
+  },
+  {
+   "id": "break_even",
+   "what": "Break-even exit cost at 91.5% LLTV (Clearance v3)",
+   "text": [
+    "2.55%"
+   ],
+   "value": 0.0255,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "method.html, Clearance v3: the break-even exit cost for a 2.62% bonus"
+  },
+  {
+   "id": "jito_borrowed",
+   "what": "JitoSOL/SOL 91.5%: borrowed in the market",
+   "text": [
+    "$527k"
+   ],
+   "value": 526667.59,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "jito_largest",
+   "what": "JitoSOL/SOL 91.5%: debt of the largest position",
+   "text": [
+    "$272k"
+   ],
+   "value": 271566.02,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "jito_whole",
+   "what": "JitoSOL/SOL 91.5%: margin before gas of selling the collateral a liquidation of the whole largest position seizes, against the debt repaid",
+   "text": [
+    "-10.5%",
+    "10.5%"
+   ],
+   "value": -0.10531,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "jito_tenth",
+   "what": "JitoSOL/SOL 91.5%: the same for a tenth of the largest position",
+   "text": [
+    "+2.4%"
+   ],
+   "value": 0.02361,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "jito_tenth_title",
+   "what": "JitoSOL/SOL: the tenth's margin as in the title and first paragraph",
+   "text": [
+    "2.4%"
+   ],
+   "value": 0.02361,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "jito_half",
+   "what": "JitoSOL/SOL: margin for half of the largest position",
+   "text": [
+    "1.5%"
+   ],
+   "value": 0.01517,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "jito_quarter",
+   "what": "JitoSOL/SOL: margin for a quarter of the largest position",
+   "text": [
+    "2.3%"
+   ],
+   "value": 0.02256,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "jito_half_debt",
+   "what": "JitoSOL/SOL: half of the largest position's debt",
+   "text": [
+    "$136k"
+   ],
+   "value": 135783.01,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "jito_hf",
+   "what": "JitoSOL/SOL: health factor of the largest position",
+   "text": [
+    "1.036"
+   ],
+   "value": 1.0365,
+   "unit": "ratio",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "jito_exit",
+   "what": "JitoSOL/SOL: exit cost of the whole sale and of a tenth (1 - proceeds / oracle value)",
+   "text": [
+    "12.8%",
+    "0.25%"
+   ],
+   "value": {
+    "whole": 0.12812,
+    "tenth": 0.00249
+   },
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC; the market's oracle price() on Base, block 69339544"
+  },
+  {
+   "id": "jito_feed_growth",
+   "what": "JitoSOL/SOL oracle base feed (JITOSOL-SOL Calculated): growth a year over the last 60 rounds",
+   "text": [
+    "4.8%"
+   ],
+   "value": {
+    "growth": 0.04778,
+    "days": 60.01
+   },
+   "unit": "share a year",
+   "at": "2026-12-12T06:51Z",
+   "source": "the oracle's base feed on Base (JITOSOL-SOL Calculated), rounds of the last 60 days, block 69340553"
+  },
+  {
+   "id": "jito_borrow_apy",
+   "what": "JitoSOL/SOL: borrow APY on SOL",
+   "text": [
+    "3.1%"
+   ],
+   "value": 0.03085,
+   "unit": "share a year",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "mxnb_borrowed",
+   "what": "USDC/MXNB 91.5%: borrowed in the market",
+   "text": [
+    "$214k"
+   ],
+   "value": 214019.51,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "mxnb_largest",
+   "what": "USDC/MXNB 91.5%: debt of the largest position",
+   "text": [
+    "$214k"
+   ],
+   "value": 213994.64,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "mxnb_whole",
+   "what": "USDC/MXNB 91.5%: margin before gas of selling the collateral a liquidation of the whole largest position seizes, against the debt repaid",
+   "text": [
+    "-65.6%"
+   ],
+   "value": -0.65574,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "mxnb_tenth",
+   "what": "USDC/MXNB 91.5%: the same for a tenth of the largest position",
+   "text": [
+    "+1.4%"
+   ],
+   "value": 0.01409,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "mxnb_hf",
+   "what": "USDC/MXNB: health factor of the largest position",
+   "text": [
+    "1.35"
+   ],
+   "value": 1.3487,
+   "unit": "ratio",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "mxnb_peso",
+   "what": "USDC/MXNB: peso gain against the dollar that brings the largest position to a health factor of 1",
+   "text": [
+    "35%"
+   ],
+   "value": 0.3487,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC; oracle USDC/USD over MXN/USD"
+  },
+  {
+   "id": "cmxnb_borrowed",
+   "what": "cbBTC/MXNB 86%: borrowed in the market",
+   "text": [
+    "$700k"
+   ],
+   "value": 699750.36,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "cmxnb_largest",
+   "what": "cbBTC/MXNB 86%: debt of the largest position",
+   "text": [
+    "$699k"
+   ],
+   "value": 698993.48,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "cmxnb_whole",
+   "what": "cbBTC/MXNB 86%: margin before gas of selling the collateral a liquidation of the whole largest position seizes, against the debt repaid",
+   "text": [
+    "-89.5%"
+   ],
+   "value": -0.89461,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "cmxnb_tenth",
+   "what": "cbBTC/MXNB 86%: the same for a tenth of the largest position",
+   "text": [
+    "+1.5%"
+   ],
+   "value": 0.01542,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "cmxnb_hf",
+   "what": "cbBTC/MXNB: health factor of the largest position",
+   "text": [
+    "2.34"
+   ],
+   "value": 2.3419,
+   "unit": "ratio",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "cmxnb_fall",
+   "what": "cbBTC/MXNB: fall of bitcoin in pesos that brings the largest position to 1",
+   "text": [
+    "57%"
+   ],
+   "value": 0.573,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "others",
+   "what": "Debt of all other positions together in USDC/MXNB and cbBTC/MXNB",
+   "text": [
+    "less than $1k"
+   ],
+   "value": {
+    "USDC/MXNB": 24.88,
+    "cbBTC/MXNB": 756.88
+   },
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "eusd_borrowed",
+   "what": "cbBTC/eUSD 86%: borrowed in the market",
+   "text": [
+    "$58k"
+   ],
+   "value": 58315.07,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "eusd_largest",
+   "what": "cbBTC/eUSD 86%: debt of the largest position",
+   "text": [
+    "$52k"
+   ],
+   "value": 51628.6,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "eusd_whole",
+   "what": "cbBTC/eUSD 86%: margin before gas of selling the collateral a liquidation of the whole largest position seizes, against the debt repaid",
+   "text": [
+    "-38.3%"
+   ],
+   "value": -0.38296,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "eusd_tenth",
+   "what": "cbBTC/eUSD 86%: the same for a tenth of the largest position",
+   "text": [
+    "+4.5%"
+   ],
+   "value": 0.04475,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "eusd_share",
+   "what": "cbBTC/eUSD: the largest position's share of the market's debt",
+   "text": [
+    "89%"
+   ],
+   "value": 0.8853,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "eusd_hf",
+   "what": "cbBTC/eUSD: health factor of the largest position and the bitcoin fall that brings it to 1",
+   "text": [
+    "1.23",
+    "19%"
+   ],
+   "value": {
+    "hf": 1.2313,
+    "fall": 0.1879
+   },
+   "unit": "ratio",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "eusd_apy",
+   "what": "cbBTC/eUSD: borrow APY",
+   "text": [
+    "99.8%"
+   ],
+   "value": 0.99825,
+   "unit": "share a year",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "pt_borrowed",
+   "what": "PT-sjEUR Jan 2027/jEUR 86%: borrowed, positions, lowest health factor",
+   "text": [
+    "$203k",
+    "12 borrowers",
+    "1.017"
+   ],
+   "value": {
+    "usd": 203010.53,
+    "positions": 12,
+    "min_hf": 1.0174
+   },
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "pt_hf",
+   "what": "PT-sjEUR Jan 2027/jEUR 86%: health factor of the largest position",
+   "text": [
+    "1.17"
+   ],
+   "value": 1.1682,
+   "unit": "ratio",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "jito_fall",
+   "what": "JitoSOL/SOL: fall in the oracle's reading that brings the largest position to a health factor of 1",
+   "text": [
+    "3.5%"
+   ],
+   "value": 0.0352,
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "pt_largest",
+   "what": "PT-sjEUR Jan 2027/jEUR 86%: debt of the largest position",
+   "text": [
+    "$61k"
+   ],
+   "value": 60506.0,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "pt_probe",
+   "what": "PT-sjEUR: a probe of 1,000 PT (about $1k) - KyberSwap 400, code 4008, route not found",
+   "text": [
+    "1,000 PT",
+    "$1k"
+   ],
+   "value": {
+    "amount": 1000,
+    "usd_about": 1075
+   },
+   "unit": "PT",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "controls_whole",
+   "what": "The five of the ten largest positions that sold whole (cbBTC/XSGD, wstETH/jEUR, cbETH/VCHF, gtusdcp/jEUR, steakUSDC/XSGD): margin of the whole sale, each above zero (2.4% to 4.1%)",
+   "text": [
+    "with a margin"
+   ],
+   "value": {
+    "cbBTC/XSGD": 0.03885,
+    "wstETH/jEUR": 0.04075,
+    "cbETH/VCHF": 0.02384,
+    "gtusdcp/jEUR": 0.02656,
+    "steakUSDC/XSGD": 0.02504
+   },
+   "unit": "share",
+   "at": "2026-12-12T06:51Z",
+   "source": "KyberSwap Aggregator public API (aggregator-api.kyberswap.com, Base), 2026-12-12 06:51 UTC; cbBTC/XSGD and wstETH/jEUR at 2026-12-12T07:00:31Z"
+  },
+  {
+   "id": "controls_biggest",
+   "what": "The biggest of those five: debt of the largest position in cbBTC/XSGD",
+   "text": [
+    "$117k"
+   ],
+   "value": 116974.57,
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho public API (blue-api.morpho.org), positions and markets on Base, 2026-12-12 06:51 UTC"
+  },
+  {
+   "id": "record_start",
+   "what": "The period read: the first and the last Morpho liquidation on Base in the record",
+   "text": [
+    "21 September",
+    "11 December"
+   ],
+   "value": {
+    "first": "2026-09-21 20:20:03+00:00",
+    "last": "2026-12-11 20:18:21+00:00"
+   },
+   "unit": "UTC time",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho Liquidate events on Base (all of them, every liquidator), 21 September to 11 December 2026"
+  },
+  {
+   "id": "record_largest",
+   "what": "Since 21 September: liquidations in JitoSOL/SOL, USDC/MXNB, PT-sjEUR/jEUR (none) and the largest repaid amount in cbBTC/eUSD (eUSD, about $1) and cbBTC/MXNB (MXNB)",
+   "text": [
+    "$1.2k"
+   ],
+   "value": {
+    "none": {
+     "JitoSOL/SOL": "0",
+     "USDC/MXNB": "0",
+     "PT-sjEUR/jEUR": "0"
+    },
+    "cbBTC/eUSD": {
+     "n": "7",
+     "largest_eusd": "1221.663308915886870756"
+    },
+    "cbBTC/MXNB": {
+     "n": "2",
+     "largest_mxnb": "21.115802000000000000"
+    }
+   },
+   "unit": "USD",
+   "at": "2026-12-12T06:51Z",
+   "source": "Morpho Liquidate events on Base (all of them, every liquidator), 21 September to 11 December 2026"
+  }
+ ]
+}
