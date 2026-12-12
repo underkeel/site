@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "days": 30,
- "since": "2026-11-11",
- "until": "2026-12-11",
- "count": 36984,
- "bonus_usd": 25802837.72833386,
- "auction_bonus_usd": 19133895.587321244,
- "auction_bids_usd": 13393295.437543264,
- "repaid_usd": 548164602.6038227,
+ "since": "2026-11-12",
+ "until": "2026-12-12",
+ "count": 36977,
+ "bonus_usd": 25802741.973985612,
+ "auction_bonus_usd": 19133820.28587547,
+ "auction_bids_usd": 13393274.615700822,
+ "repaid_usd": 548163818.7273098,
  "bad_debt_usd": 6113.808404543161,
  "pairs": [
   {
@@ -54,15 +54,15 @@
   },
   {
    "pair": "cbDOGE/USDC",
-   "count": 742,
-   "bonus_usd": 67461.97069483138,
+   "count": 741,
+   "bonus_usd": 67460.73598824553,
    "auction_bonus_usd": 50107.51022990443
   },
   {
    "pair": "cbZEC/USDC",
-   "count": 184,
-   "bonus_usd": 51057.79275007336,
-   "auction_bonus_usd": 47951.5946016027
+   "count": 181,
+   "bonus_usd": 50966.359488476104,
+   "auction_bonus_usd": 47876.29315582811
   },
   {
    "pair": "cbADA/USDC",
@@ -72,8 +72,8 @@
   },
   {
    "pair": "cbLTC/USDC",
-   "count": 278,
-   "bonus_usd": 33728.53984605185,
+   "count": 277,
+   "bonus_usd": 33727.6632811061,
    "auction_bonus_usd": 30307.023848694298
   },
   {
@@ -90,8 +90,8 @@
   },
   {
    "pair": "yoUSD/USDC",
-   "count": 55,
-   "bonus_usd": 5591.466927011919,
+   "count": 54,
+   "bonus_usd": 5590.527797200808,
    "auction_bonus_usd": 0.0
   },
   {
@@ -198,8 +198,8 @@
   },
   {
    "pair": "NVDAc/USDC",
-   "count": 3,
-   "bonus_usd": 7.598877048014746,
+   "count": 2,
+   "bonus_usd": 6.328191740586405,
    "auction_bonus_usd": 0.0
   },
   {
@@ -246,12 +246,6 @@
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-11",
-   "bonus_usd": 95.75434824739162,
-   "repaid_usd": 783.8765128388476,
-   "bad_debt_usd": 0.0
-  },
   {
    "day": "2026-11-12",
    "bonus_usd": 386057.67454794,
@@ -430,6 +424,12 @@
    "day": "2026-12-11",
    "bonus_usd": 1074.3952936674555,
    "repaid_usd": 8479.564681451437,
+   "bad_debt_usd": 0.0
+  },
+  {
+   "day": "2026-12-12",
+   "bonus_usd": 0.0,
+   "repaid_usd": 0.0,
    "bad_debt_usd": 0.0
   }
  ]
