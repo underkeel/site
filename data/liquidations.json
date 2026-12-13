@@ -3,84 +3,84 @@
  "days": 30,
  "since": "2026-11-13",
  "until": "2026-12-13",
- "count": 35795,
- "bonus_usd": 25416684.2994377,
- "auction_bonus_usd": 18758232.188782774,
- "auction_bids_usd": 13046299.565862926,
- "repaid_usd": 540147387.6505504,
+ "count": 33976,
+ "bonus_usd": 24086841.352149554,
+ "auction_bonus_usd": 17467792.945955455,
+ "auction_bids_usd": 11937733.529899267,
+ "repaid_usd": 510692107.37428755,
  "bad_debt_usd": 6113.808404543161,
  "pairs": [
   {
    "pair": "cbBTC/USDC",
-   "count": 20586,
-   "bonus_usd": 21360417.022022773,
-   "auction_bonus_usd": 15769811.329215726
+   "count": 19162,
+   "bonus_usd": 20173100.878883954,
+   "auction_bonus_usd": 14598402.67377934
   },
   {
    "pair": "cbXRP/USDC",
-   "count": 5101,
-   "bonus_usd": 1970411.1027242066,
-   "auction_bonus_usd": 1562632.8067932867
+   "count": 5054,
+   "bonus_usd": 1948508.9033530545,
+   "auction_bonus_usd": 1540753.4792851538
   },
   {
    "pair": "WETH/USDC",
-   "count": 3522,
-   "bonus_usd": 1083122.2050878746,
-   "auction_bonus_usd": 957964.1429631117
+   "count": 3393,
+   "bonus_usd": 1011629.4899244903,
+   "auction_bonus_usd": 886499.6273051567
   },
   {
    "pair": "cbETH/USDC",
-   "count": 3136,
-   "bonus_usd": 273943.9831622859,
-   "auction_bonus_usd": 3122.752992629691
+   "count": 3037,
+   "bonus_usd": 250461.57487919176,
+   "auction_bonus_usd": 2152.7541975729246
   },
   {
    "pair": "SOL/USDC",
-   "count": 737,
-   "bonus_usd": 204942.3703542101,
-   "auction_bonus_usd": 146408.11743991362
+   "count": 696,
+   "bonus_usd": 197948.3231087059,
+   "auction_bonus_usd": 139423.1757010135
   },
   {
    "pair": "cbBTC/EURC",
-   "count": 101,
-   "bonus_usd": 149950.45636215876,
-   "auction_bonus_usd": 793.6444319247312
+   "count": 96,
+   "bonus_usd": 148500.10691328044,
+   "auction_bonus_usd": 0.0
   },
   {
    "pair": "JitoSOL/USDC",
-   "count": 852,
-   "bonus_usd": 146359.69046739797,
-   "auction_bonus_usd": 141400.5955909037
+   "count": 820,
+   "bonus_usd": 137741.80983356832,
+   "auction_bonus_usd": 132808.3330441047
   },
   {
    "pair": "cbDOGE/USDC",
-   "count": 709,
-   "bonus_usd": 63367.11619347887,
-   "auction_bonus_usd": 46087.18221717743
-  },
-  {
-   "pair": "cbZEC/USDC",
-   "count": 174,
-   "bonus_usd": 49946.145216951896,
-   "auction_bonus_usd": 46857.15281835082
+   "count": 686,
+   "bonus_usd": 60722.79420812959,
+   "auction_bonus_usd": 43448.09575081168
   },
   {
    "pair": "cbADA/USDC",
-   "count": 233,
-   "bonus_usd": 48390.36714541606,
-   "auction_bonus_usd": 42648.90739040502
+   "count": 232,
+   "bonus_usd": 48325.1162038144,
+   "auction_bonus_usd": 42583.65644880335
+  },
+  {
+   "pair": "cbZEC/USDC",
+   "count": 167,
+   "bonus_usd": 45621.95424836237,
+   "auction_bonus_usd": 42535.42187990621
   },
   {
    "pair": "cbLTC/USDC",
-   "count": 271,
-   "bonus_usd": 29379.925338976023,
-   "auction_bonus_usd": 25962.989954340344
+   "count": 265,
+   "bonus_usd": 29293.188454720326,
+   "auction_bonus_usd": 25885.069003651617
   },
   {
    "pair": "wstETH/USDC",
-   "count": 62,
-   "bonus_usd": 10892.711000198033,
-   "auction_bonus_usd": 6268.622230089335
+   "count": 60,
+   "bonus_usd": 10787.567869577797,
+   "auction_bonus_usd": 6163.981965236795
   },
   {
    "pair": "cbHYPE/USDC",
@@ -96,9 +96,9 @@
   },
   {
    "pair": "wstETH/EURC",
-   "count": 16,
-   "bonus_usd": 4424.263666719307,
-   "auction_bonus_usd": 2006.6739899526
+   "count": 15,
+   "bonus_usd": 3286.9965164828072,
+   "auction_bonus_usd": 869.4068397160991
   },
   {
    "pair": "WETH/EURC",
@@ -125,12 +125,6 @@
    "auction_bonus_usd": 0.0
   },
   {
-   "pair": "weETH/USDC",
-   "count": 9,
-   "bonus_usd": 575.6439291256644,
-   "auction_bonus_usd": 0.0
-  },
-  {
    "pair": "VVV/USDC",
    "count": 3,
    "bonus_usd": 552.8028469322334,
@@ -143,15 +137,15 @@
    "auction_bonus_usd": 0.0
   },
   {
-   "pair": "superOETHb/USDC",
+   "pair": "weETH/USDC",
    "count": 8,
-   "bonus_usd": 382.76065985666827,
+   "bonus_usd": 508.52383457869934,
    "auction_bonus_usd": 0.0
   },
   {
-   "pair": "uniBTC/USDC",
-   "count": 5,
-   "bonus_usd": 157.28105466801264,
+   "pair": "superOETHb/USDC",
+   "count": 8,
+   "bonus_usd": 382.76065985666827,
    "auction_bonus_usd": 0.0
   },
   {
@@ -239,6 +233,12 @@
    "auction_bonus_usd": 0.0
   },
   {
+   "pair": "uniBTC/USDC",
+   "count": 4,
+   "bonus_usd": 0.10820645243768999,
+   "auction_bonus_usd": 0.0
+  },
+  {
    "pair": "AAPLc/USDC",
    "count": 1,
    "bonus_usd": 0.008347044831180012,
@@ -248,8 +248,8 @@
  "by_day": [
   {
    "day": "2026-11-13",
-   "bonus_usd": 1330420.6320123426,
-   "repaid_usd": 29459837.567332022,
+   "bonus_usd": 577.6847242721141,
+   "repaid_usd": 4557.291068585205,
    "bad_debt_usd": 0.0
   },
   {
