@@ -1,0 +1,413 @@
+{
+ "schema": 1,
+ "slug": "changes-2026-12-a",
+ "url": "https://underkeel.xyz/notes/changes-2026-12-a.html",
+ "title": "USDe/USDC debt came back to $213M and its exit stayed as thin",
+ "kind": "changes",
+ "snapshot": "2026-12-15T12:23Z",
+ "data_sha256": "f1a6af34",
+ "commit": "2afbc35",
+ "method": "Clearance v3",
+ "published": "2026-12-15T18:22:58Z",
+ "numbers": [
+  {
+   "id": "window",
+   "what": "The snapshots of this review: from the one the second review froze at to the latest",
+   "text": [
+    "By the last review, on 28 November",
+    "28 Nov 06:22",
+    "15 Dec 12:23",
+    "between 28 November and 15 December"
+   ],
+   "value": [
+    "2026-11-28T06:22:51Z",
+    "2026-12-15T12:23:17Z"
+   ],
+   "unit": "time",
+   "at": "2026-12-15T12:23Z",
+   "source": "every version of data/exit-depth.json from commit b2d5456 (2026-11-28T06:22Z) to 2afbc35 (2026-12-15T12:23Z), 75 snapshots, github.com/underkeel/site"
+  },
+  {
+   "id": "usde_14nov",
+   "what": "USDe/USDC 91.5%: borrowed at the site's first snapshot, 14 Nov 21:23 UTC (from the first review)",
+   "text": [
+    "On 14 November borrowers in USDe/USDC 91.5% owed $339.9M"
+   ],
+   "value": 339888931,
+   "unit": "USD",
+   "at": "2026-11-14T21:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-14T21:23Z (commit a772784 of github.com/underkeel/site), borrow_usd of the USDe/USDC row; Underkeel note changes-2026-11-a"
+  },
+  {
+   "id": "usde_borrow_first",
+   "what": "USDe/USDC 91.5%: borrowed at the last review",
+   "text": [
+    "all but $50.8M",
+    "$50.8M"
+   ],
+   "value": 50775768.59,
+   "unit": "USD",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z (commit b2d5456 of github.com/underkeel/site), data sha256 6b5a954f"
+  },
+  {
+   "id": "usde_borrow_last",
+   "what": "USDe/USDC 91.5%: borrowed at the latest snapshot",
+   "text": [
+    "by 15 December they owed $212.7M again",
+    "$212.7M",
+    "$213M"
+   ],
+   "value": 212739194.83,
+   "unit": "USD",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "usde_ratio",
+   "what": "USDe/USDC 91.5%: latest debt over the debt at the last review",
+   "text": [
+    "more than four times the debt"
+   ],
+   "value": 4.19,
+   "unit": "ratio",
+   "at": "2026-12-15T12:23Z",
+   "source": "every version of data/exit-depth.json from commit b2d5456 (2026-11-28T06:22Z) to 2afbc35 (2026-12-15T12:23Z), 75 snapshots, github.com/underkeel/site"
+  },
+  {
+   "id": "usde_1m_last",
+   "what": "USDe -> USDC, $1M sale, exit cost at the latest snapshot",
+   "text": [
+    "37.36%"
+   ],
+   "value": 0.373632,
+   "unit": "share",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "usde_1m_first",
+   "what": "USDe -> USDC, $1M sale, exit cost at the last review",
+   "text": [
+    "39.87%",
+    "about what it cost then"
+   ],
+   "value": 0.398706,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z (commit b2d5456 of github.com/underkeel/site), data sha256 6b5a954f"
+  },
+  {
+   "id": "be_915",
+   "what": "Break-even exit cost at LLTV 91.5% (USDe/USDC and mGLO/USDC): 1 - 1/(1 + bonus)",
+   "text": [
+    "2.55%"
+   ],
+   "value": 0.0255,
+   "unit": "share",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "usde_liq",
+   "what": "Liquidations in the USDe/USDC pair in the 30-day file of the latest snapshot (2026-11-15 to 2026-12-15; the pair is absent)",
+   "text": [
+    "No position in the pair has been liquidated since the last review"
+   ],
+   "value": 0,
+   "unit": "count",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/liquidations.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), sha256 24a85a19"
+  },
+  {
+   "id": "fluid_pause",
+   "what": "Fluid's pause of 11 pools on Base (block 62671218, 20:23:39 UTC), from the last review",
+   "text": [
+    "paused on 26 November"
+   ],
+   "value": "2026-11-26T20:23:39Z",
+   "unit": "time",
+   "at": "2026-11-26T20:23Z",
+   "source": "the public Base node (mainnet.base.org), eth_call to Fluid's pools; Underkeel note changes-2026-11-b"
+  },
+  {
+   "id": "wsteth_reopen",
+   "what": "First block after the pause where Fluid's wstETH/ETH pool answers a swap estimate (binary search)",
+   "text": [
+    "reopened late on 7 December"
+   ],
+   "value": "2026-12-07T23:13:41Z",
+   "unit": "time",
+   "at": "2026-12-07T23:13Z",
+   "source": "the public Base node (mainnet.base.org), eth_call to Fluid's pools and its DexReservesResolver, block 67474229"
+  },
+  {
+   "id": "pool_eth_reopen",
+   "what": "wstETH/ETH pool: real collateral reserves, ETH side, at the reopening block (381.879 ETH in the block before the pause, from the note changes-2026-11-b)",
+   "text": [
+    "the 382 ETH it held before the pause"
+   ],
+   "value": 382.001,
+   "unit": "ETH",
+   "at": "2026-12-07T23:13Z",
+   "source": "the public Base node (mainnet.base.org), eth_call to Fluid's pools and its DexReservesResolver, getPoolReserves at block 67474229"
+  },
+  {
+   "id": "week",
+   "what": "From the reopening to the latest snapshot, days",
+   "text": [
+    "A week later",
+    "a week later most of its ETH"
+   ],
+   "value": 7.55,
+   "unit": "days",
+   "at": "2026-12-15T12:23Z",
+   "source": "the public Base node (mainnet.base.org), eth_call to Fluid's pools and its DexReservesResolver"
+  },
+  {
+   "id": "pool_eth_last",
+   "what": "wstETH/ETH pool: real collateral reserves, ETH side, at the latest snapshot's block (what depositors left; the pool could also borrow up to 227.4 ETH more)",
+   "text": [
+    "55 ETH were left",
+    "The 55 ETH is only the depositors' ETH"
+   ],
+   "value": 55.206,
+   "unit": "ETH",
+   "at": "2026-12-15T12:23Z",
+   "source": "the public Base node (mainnet.base.org), eth_call to Fluid's pools and its DexReservesResolver, getPoolReserves at block 70735107"
+  },
+  {
+   "id": "pool_wst",
+   "what": "wstETH/ETH pool: real collateral reserves, wstETH side, at the reopening and at the latest snapshot",
+   "text": [
+    "nearly tripled"
+   ],
+   "value": [
+    158.958,
+    430.84
+   ],
+   "unit": "wstETH",
+   "at": "2026-12-15T12:23Z",
+   "source": "the public Base node (mainnet.base.org), eth_call to Fluid's pools and its DexReservesResolver, getPoolReserves at blocks 67474229 and 70735107"
+  },
+  {
+   "id": "pool_quote",
+   "what": "wstETH/ETH pool's own swap estimate at the latest snapshot's block: ETH out for 80 wstETH; 90 wstETH reverts without a result",
+   "text": [
+    "99.98 ETH for 80 wstETH",
+    "It refused 90"
+   ],
+   "value": {
+    "80": 99.9818,
+    "90": "error other"
+   },
+   "unit": "ETH",
+   "at": "2026-12-15T12:23Z",
+   "source": "the public Base node (mainnet.base.org), eth_call to Fluid's pools and its DexReservesResolver, swapIn at block 70735107"
+  },
+  {
+   "id": "wst_200k_last",
+   "what": "wstETH -> WETH, $200k sale, exit cost at the latest snapshot (wstETH/WETH 94.5%)",
+   "text": [
+    "0.06%"
+   ],
+   "value": 0.000643,
+   "unit": "share",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "be_945",
+   "what": "Break-even exit cost at LLTV 94.5%",
+   "text": [
+    "1.65%"
+   ],
+   "value": 0.0165,
+   "unit": "share",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "wst_200k_first",
+   "what": "wstETH -> WETH, $200k sale, exit cost at the last review",
+   "text": [
+    "3.40%"
+   ],
+   "value": 0.034004,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z (commit b2d5456 of github.com/underkeel/site), data sha256 6b5a954f"
+  },
+  {
+   "id": "wst_1m_last",
+   "what": "wstETH -> WETH, $1M sale, exit cost at the latest snapshot",
+   "text": [
+    "47.66%"
+   ],
+   "value": 0.476626,
+   "unit": "share",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "wst_1m_first",
+   "what": "wstETH -> WETH, $1M sale, exit cost at the last review",
+   "text": [
+    "62.62%"
+   ],
+   "value": 0.626194,
+   "unit": "share",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z (commit b2d5456 of github.com/underkeel/site), data sha256 6b5a954f"
+  },
+  {
+   "id": "wst_1m_before",
+   "what": "wstETH -> WETH, $1M sale, last snapshot before the pause (from the last review)",
+   "text": [
+    "the almost-free sale before the pause"
+   ],
+   "value": 0.000734,
+   "unit": "share",
+   "at": "2026-11-26T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-26T18:23Z (commit 3cdd412 of github.com/underkeel/site)"
+  },
+  {
+   "id": "wst_fluid_snapshots",
+   "what": "Snapshots since the first with Fluid in the $200k wstETH route (2026-12-08T00:22Z): with Fluid, all",
+   "text": [
+    "21 of the 35 snapshots"
+   ],
+   "value": [
+    21,
+    35
+   ],
+   "unit": "count",
+   "at": "2026-12-15T12:23Z",
+   "source": "every version of data/exit-depth.json from commit b2d5456 (2026-11-28T06:22Z) to 2afbc35 (2026-12-15T12:23Z), 75 snapshots, github.com/underkeel/site"
+  },
+  {
+   "id": "loss_count",
+   "what": "Markets in the loss group (website.metrics.breakdown: a single liquidation loses money at some size), at the last review and now",
+   "text": [
+    "the count stayed at 17",
+    "Loss group, 17 markets"
+   ],
+   "value": [
+    17,
+    17
+   ],
+   "unit": "count",
+   "at": "2026-12-15T12:23Z",
+   "source": "every version of data/exit-depth.json from commit b2d5456 (2026-11-28T06:22Z) to 2afbc35 (2026-12-15T12:23Z), 75 snapshots, github.com/underkeel/site"
+  },
+  {
+   "id": "loss_moves",
+   "what": "Markets that left the loss group / joined it between the two snapshots: cbXRP/USDC 62.5%, cbXRP/USDC 77.0%, weETH/WETH 91.5%, weETH/WETH 94.5%, wstETH/EURC 86.0%, wstETH/WETH 96.5% / JitoSOL/SOL 91.5%, cbBTC/MXNB 86.0%, cbHYPE/USDC 62.5%, mGLO/USDC 91.5%, mGLO/USDC 91.5%, rETH/WETH 94.5%",
+   "text": [
+    "Six markets left it and six joined"
+   ],
+   "value": [
+    6,
+    6
+   ],
+   "unit": "count",
+   "at": "2026-12-15T12:23Z",
+   "source": "every version of data/exit-depth.json from commit b2d5456 (2026-11-28T06:22Z) to 2afbc35 (2026-12-15T12:23Z), 75 snapshots, github.com/underkeel/site"
+  },
+  {
+   "id": "loss_borrow",
+   "what": "Debt in the loss group at the last review and now",
+   "text": [
+    "$121.7M",
+    "$320.1M",
+    "more than doubled"
+   ],
+   "value": [
+    121692191.05,
+    320143428.42
+   ],
+   "unit": "USD",
+   "at": "2026-12-15T12:23Z",
+   "source": "every version of data/exit-depth.json from commit b2d5456 (2026-11-28T06:22Z) to 2afbc35 (2026-12-15T12:23Z), 75 snapshots, github.com/underkeel/site"
+  },
+  {
+   "id": "mglo_borrow",
+   "what": "The two mGLO/USDC 91.5% markets: debt at the latest snapshot, together; with the 161963426.0 USD USDe/USDC added, most of the new debt in the group",
+   "text": [
+    "the two markets have $88.5M borrowed"
+   ],
+   "value": 88524584.82,
+   "unit": "USD",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "mglo_first_route",
+   "what": "First snapshot with a $25k mGLO quote (before: no route at any size, group no_route)",
+   "text": [
+    "Until early December"
+   ],
+   "value": "2026-12-02T18:22:32Z",
+   "unit": "time",
+   "at": "2026-12-02T18:22Z",
+   "source": "every version of data/exit-depth.json from commit b2d5456 (2026-11-28T06:22Z) to 2afbc35 (2026-12-15T12:23Z), 75 snapshots, github.com/underkeel/site"
+  },
+  {
+   "id": "mglo_25k",
+   "what": "mGLO -> USDC, $25k sale, exit cost at the latest snapshot",
+   "text": [
+    "65.0%"
+   ],
+   "value": 0.649573,
+   "unit": "share",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "cbxrp_borrow_first",
+   "what": "cbXRP/USDC 62.5%: debt at the last review (in the loss group then; at the latest snapshot no $1M quote, $25k 0.06% and $200k 1.00% against an 11.25% break-even)",
+   "text": [
+    "$48.6M at the last review"
+   ],
+   "value": 48641817.98,
+   "unit": "USD",
+   "at": "2026-11-28T06:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-11-28T06:22Z (commit b2d5456 of github.com/underkeel/site), data sha256 6b5a954f"
+  },
+  {
+   "id": "sizes",
+   "what": "Sale sizes of the snapshots (data/exit-depth.json, sizes)",
+   "text": [
+    "$25k",
+    "$200k",
+    "$1M"
+   ],
+   "value": [
+    25000,
+    200000,
+    1000000
+   ],
+   "unit": "USD",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "lltv",
+   "what": "LLTV in the market names: 91.5%, 94.5%, 62.5%",
+   "text": [
+    "USDe/USDC 91.5%",
+    "mGLO/USDC 91.5%",
+    "wstETH/WETH 94.5%",
+    "cbXRP/USDC 62.5%"
+   ],
+   "value": [
+    0.915,
+    0.945,
+    0.625
+   ],
+   "unit": "share",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  }
+ ]
+}
