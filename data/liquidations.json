@@ -3,24 +3,24 @@
  "days": 30,
  "since": "2026-11-16",
  "until": "2026-12-16",
- "count": 30294,
- "bonus_usd": 20978608.29050821,
- "auction_bonus_usd": 14422403.624095012,
- "auction_bids_usd": 9464404.56108341,
- "repaid_usd": 450821480.34534025,
+ "count": 30301,
+ "bonus_usd": 20978756.420653213,
+ "auction_bonus_usd": 14422516.19230006,
+ "auction_bids_usd": 9464475.088341108,
+ "repaid_usd": 450822859.5447642,
  "bad_debt_usd": 6113.808404543161,
  "pairs": [
   {
    "pair": "cbBTC/USDC",
-   "count": 17667,
-   "bonus_usd": 18011390.090086207,
+   "count": 17669,
+   "bonus_usd": 18011404.213850535,
    "auction_bonus_usd": 12449697.260315184
   },
   {
    "pair": "cbXRP/USDC",
-   "count": 4248,
-   "bonus_usd": 1375425.5171485771,
-   "auction_bonus_usd": 971669.3994186419
+   "count": 4249,
+   "bonus_usd": 1375488.9364312696,
+   "auction_bonus_usd": 971732.8187013343
   },
   {
    "pair": "WETH/USDC",
@@ -60,9 +60,9 @@
   },
   {
    "pair": "cbDOGE/USDC",
-   "count": 541,
-   "bonus_usd": 43456.702802206746,
-   "auction_bonus_usd": 26439.23808094755
+   "count": 545,
+   "bonus_usd": 43527.29279397828,
+   "auction_bonus_usd": 26488.387003305495
   },
   {
    "pair": "cbADA/USDC",
@@ -84,8 +84,8 @@
   },
   {
    "pair": "yoUSD/USDC",
-   "count": 53,
-   "bonus_usd": 5483.814213192241,
+   "count": 52,
+   "bonus_usd": 5483.809076528121,
    "auction_bonus_usd": 0.0
   },
   {
@@ -162,8 +162,8 @@
   },
   {
    "pair": "rETH/EURC",
-   "count": 3,
-   "bonus_usd": 22.735352823746915,
+   "count": 4,
+   "bonus_usd": 22.737595695879325,
    "auction_bonus_usd": 0.0
   },
   {
@@ -248,8 +248,8 @@
  "by_day": [
   {
    "day": "2026-11-16",
-   "bonus_usd": 0.3228870275400014,
-   "repaid_usd": 11.85537979962,
+   "bonus_usd": 0.3177503634200014,
+   "repaid_usd": 11.658974878179999,
    "bad_debt_usd": 0.0
   },
   {
@@ -428,8 +428,8 @@
   },
   {
    "day": "2026-12-16",
-   "bonus_usd": 0.0,
-   "repaid_usd": 0.0,
+   "bonus_usd": 148.13528166464528,
+   "repaid_usd": 1379.3958289297814,
    "bad_debt_usd": 0.0
   }
  ]
