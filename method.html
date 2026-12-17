@@ -5,13 +5,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;sha256-ETONqRJVbf9hIvd+02L5/loPS8TPePDMZqpSlx7dZmE=&#x27; &#x27;sha256-LVAu9lCqQWwlLYbGlnZMBgSuzo3gGssQpBV4mMJSLzc=&#x27; &#x27;sha256-X8LH7g1FcNRqrcw7P8kXeAtsnkh6+f3KCIN8P4Fp6Is=&#x27; &#x27;sha256-YAljnj3iomHSqV+AdcmGd7nIEBdqgoEFCCuQ7MQ6CtI=&#x27;; style-src &#x27;unsafe-inline&#x27;; style-src-elem &#x27;sha256-JInBqSAIK/O75qA897Ewm+Z0S9QJryzavUAiF1JxsTE=&#x27;; style-src-attr &#x27;unsafe-inline&#x27;; img-src &#x27;self&#x27; data:; font-src &#x27;self&#x27;; connect-src https://stats.underkeel.xyz; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clearance v3: how the numbers are measured - Underkeel</title>
+<title>Clearance v4: how the numbers are measured - Underkeel</title>
 <meta name="description" content="How exit cost, clearance, clearing size and quote-dependent debt are measured for Morpho Blue markets on Base, how to repeat each number, and what is not measured.">
 <meta name="author" content="Dmitrii Luzin">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Underkeel">
-<meta property="og:title" content="Clearance v3: how the numbers are measured - Underkeel">
+<meta property="og:title" content="Clearance v4: how the numbers are measured - Underkeel">
 <meta property="og:description" content="How exit cost, clearance, clearing size and quote-dependent debt are measured for Morpho Blue markets on Base, how to repeat each number, and what is not measured.">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://underkeel.xyz/og-v3.png">
@@ -51,12 +51,12 @@
 <button class="theme" id="theme-btn" type="button" title="Colour theme" hidden><svg class="ic" aria-hidden="true"><use href="#i-theme"/></svg><span class="tl">auto</span></button></div>
 </div></header>
 <main id="main"><div class="wrap">
-<div class="marg"><span>Underkeel - <b>Method</b></span><span>Snapshot <b><time datetime="2026-12-16T18:23:00Z" data-ago>2026-12-16 18:23 UTC</time></b></span></div>
+<div class="marg"><span>Underkeel - <b>Method</b></span><span>Snapshot <b><time datetime="2026-12-17T00:23:00Z" data-ago>2026-12-17 00:23 UTC</time></b></span></div>
 <div class="frame prose">
 <div class="hero">
 <p class="kicker">Method</p>
 <h1>Method</h1>
-<p class="ver">Clearance v3 · method of 16 Nov 2026 · by Dmitrii Luzin</p>
+<p class="ver">Clearance v4 · method of 17 Dec 2026 · by Dmitrii Luzin</p>
 <p class="dek">How each number on this site is measured, how to repeat it, and what it does not measure.</p>
 </div>
 <section>
@@ -87,7 +87,7 @@ its debt"): no single liquidation there can be that large.</dd>
 sale costs less than the break-even, through on-chain pools alone it costs as much or more, or has no route. Such a market
 stays liquidatable at that size only while the market makers keep quoting.</dd>
 </dl>
-<p class="note">Example, snapshot 2026-12-16 18:23 UTC: <a href="markets/usde-usdc-91-5.html">USDe/USDC 91.5%</a>, bonus 2.62%, break-even exit cost 2.55%. $25k: exit 0.0%, clearance +2.6 pp; $200k: exit 0.0%, clearance +2.6 pp; $1M: exit 31.2%, clearance -28.7 pp. Clearing size: $200k.</p>
+<p class="note">Example, snapshot 2026-12-17 00:23 UTC: <a href="markets/usde-usdc-91-5.html">USDe/USDC 91.5%</a>, bonus 2.62%, break-even exit cost 2.55%. $25k: exit 0.1%, clearance +2.5 pp; $200k: exit 0.1%, clearance +2.4 pp; $1M: exit 31.8%, clearance -29.3 pp. Clearing size: $200k.</p>
 </section>
 
 <section>
@@ -101,8 +101,10 @@ Base they include spam markets with fake prices.</dd>
 <dt>Exit cost</dt>
 <dd>For $25k, $200k and $1M: that much collateral (sized at the Morpho API USD price), quoted into the loan token through
 KyberSwap's public aggregator on Base (best route, every source including RFQ market makers and limit orders). Cost = 1 -
-(USD value out / USD value in), both sides valued by KyberSwap at the moment of the quote, floored at zero: the slippage and
-fees of the route. Where KyberSwap gives no USD values, the amount out at the Morpho API price against the size. Gas is not included (cents on Base). One quote per collateral/loan pair and size (a second one when the
+amount out / (amount in x oracle price), in loan token units, floored at zero: the oracle price (<code>price()</code> of the
+oracle of the pair's largest market, read on a Base node at the time of the quote) is the price a liquidator seizes the
+collateral at, so the cost is the route's slippage and fees plus the gap between the market and the oracle. Without the oracle price, 1 - USD value out / USD value in,
+both valued by KyberSwap. Gas is not included (cents on Base). One quote per collateral/loan pair and size (a second one when the
 first does not fit, see below), shared by all markets of the pair. Costs above 50% are shown as &gt;50%: there no liquidity and a wrong price quote look the same.</dd>
 <dt>No RFQ</dt>
 <dd>The same quote with KyberSwap's <code>excludeRFQSources</code>: off-chain signed quotes from RFQ market makers and limit
@@ -172,18 +174,18 @@ exactly when liquidations are needed.</li>
 
 <section id="cite">
 <h2>How to cite</h2>
-<p class="read">In text: "Per Underkeel (Clearance v3, snapshot 2026-12-16 18:23 UTC), selling $1M of a token into USDC costs
-X% against a Y% liquidation bonus on Morpho, Base." Short: "(Underkeel, Clearance v3, 2026-12-16)". Always give
+<p class="read">In text: "Per Underkeel (Clearance v4, snapshot 2026-12-17 00:23 UTC), selling $1M of a token into USDC costs
+X% against a Y% liquidation bonus on Morpho, Base." Short: "(Underkeel, Clearance v4, 2026-12-17)". Always give
 the size and the bonus with a clearance figure: "clearance at $1M" alone does not say what it is measured against. Link to
 the market page, not to the home page: each market page has its own "Cite as" line.</p>
-<p class="cap">Cite as: Underkeel, Clearance v3, Morpho Blue markets on Base, snapshot 2026-12-16T18:23Z, data sha256 66c9e48e. https://underkeel.xyz/method.html (this snapshot: https://github.com/underkeel/site/tree/snapshot-2026-12-16T1823Z)</p>
+<p class="cap">Cite as: Underkeel, Clearance v4, Morpho Blue markets on Base, snapshot 2026-12-17T00:23Z, data sha256 58a6492f. https://underkeel.xyz/method.html (this snapshot: https://github.com/underkeel/site/tree/snapshot-2026-12-17T0023Z)</p>
 <p class="read"><b>What the number is not.</b> Clearance describes one liquidation of one size in one transaction. It is not a
 rating of a market, a vault or a curator, and it does not say whether any position will be liquidated.</p>
 </section>
 
 <section id="changelog">
 <h2>Changelog</h2>
-<dl class="defs"><dt>v1 - 13 Nov 2026</dt><dd>Sale sizes $25k, $200k and $1M. Exit cost from the KyberSwap Aggregator public API, with and without RFQ sources, against the Morpho API price. Bonus from the LLTV: min(15%, 1/(0.3 x LLTV + 0.7) - 1). Clearance = bonus - exit cost. Markets: listed by Morpho, at least $100k borrowed.</dd><dt>v2 - 14 Nov 2026</dt><dd>Exit cost = 1 - USD value out / USD value in, both valued by KyberSwap at the moment of the quote: the route&#x27;s own cost. In a fast market on 14 Nov the Morpho API price lagged ETH by 1.7%, and measured against it a $25k WETH sale showed 1.7% instead of 0.1%. Quotes without RFQ are asked after every market has its best route.</dd><dt>v3 - 16 Nov 2026</dt><dd>Clearance = break-even exit cost - exit cost, where the break-even is 1 - 1/(1 + bonus): a liquidator repays 1, seizes 1 + bonus and breaks even when the sale loses bonus/(1 + bonus), not the bonus itself (11.25% at a 12.68% bonus). Before, the exit cost was set against the bonus, which overstated every clearance by 0.01 pp (LLTV 96.5%) to 1.43 pp (LLTV 62.5%). On the snapshot of 16 Nov 12:23 UTC no market of 47 changed its status; in the 8 snapshots published before the change, 2 market readings of 376 did. A market whose first break is a sale larger than everything borrowed in it is now counted apart from the markets that break.</dd></dl>
+<dl class="defs"><dt>v1 - 13 Nov 2026</dt><dd>Sale sizes $25k, $200k and $1M. Exit cost from the KyberSwap Aggregator public API, with and without RFQ sources, against the Morpho API price. Bonus from the LLTV: min(15%, 1/(0.3 x LLTV + 0.7) - 1). Clearance = bonus - exit cost. Markets: listed by Morpho, at least $100k borrowed.</dd><dt>v2 - 14 Nov 2026</dt><dd>Exit cost = 1 - USD value out / USD value in, both valued by KyberSwap at the moment of the quote: the route&#x27;s own cost. In a fast market on 14 Nov the Morpho API price lagged ETH by 1.7%, and measured against it a $25k WETH sale showed 1.7% instead of 0.1%. Quotes without RFQ are asked after every market has its best route.</dd><dt>v3 - 16 Nov 2026</dt><dd>Clearance = break-even exit cost - exit cost, where the break-even is 1 - 1/(1 + bonus): a liquidator repays 1, seizes 1 + bonus and breaks even when the sale loses bonus/(1 + bonus), not the bonus itself (11.25% at a 12.68% bonus). Before, the exit cost was set against the bonus, which overstated every clearance by 0.01 pp (LLTV 96.5%) to 1.43 pp (LLTV 62.5%). On the snapshot of 16 Nov 12:23 UTC no market of 47 changed its status; in the 8 snapshots published before the change, 2 market readings of 376 did. A market whose first break is a sale larger than everything borrowed in it is now counted apart from the markets that break.</dd><dt>v4 - 17 Dec 2026</dt><dd>Exit cost = 1 - amount out / (amount in x the market&#x27;s oracle price), in loan token units: a liquidator seizes the collateral at the oracle price, not at KyberSwap&#x27;s USD value of it. On 16 Dec KyberSwap valued cbBTC 0.65% under Coinbase; a $200k cbBTC sale read -0.15% (shown as 0%) by its USD values and 0.18% against the oracle; $1M, 0.08% and 0.41%. Without the oracle price, KyberSwap&#x27;s USD values as before (exit_basis).</dd></dl>
 <p class="read">A change of a size, a source, a threshold or a formula gets a new version and a line here. Past numbers are
 not recalculated; the history stays in git.</p>
 </section>
@@ -195,11 +197,11 @@ quotes or 20% of the markets are missing; the previous one stays. Every publishe
 Raw data: <a href="data/exit-depth.json">data/exit-depth.json</a>, <a href="data/liquidations.json">data/liquidations.json</a>.</p>
 </section>
 </div>
-<div class="marg low"><span>Clearance v3 - 16 Nov 2026</span><span>Rebuilt every 6 hours</span></div>
+<div class="marg low"><span>Clearance v4 - 17 Dec 2026</span><span>Rebuilt every 6 hours</span></div>
 </div></main>
 <footer class="foot"><div class="wrap">
 <p class="attr">Quotes: KyberSwap Aggregator public API. Markets and positions: Morpho API. Liquidations: Morpho Blue events on Base.</p>
-<p><b>Underkeel</b> - exit depth and liquidations of Morpho Blue markets on Base. Snapshot <time datetime="2026-12-16T18:23:00Z">2026-12-16 18:23 UTC</time>, rebuilt every 6 hours. Every snapshot is kept: <a href="https://github.com/underkeel/site/commits/main/data/exit-depth.json" rel="noopener noreferrer">history of the data</a>.</p>
+<p><b>Underkeel</b> - exit depth and liquidations of Morpho Blue markets on Base. Snapshot <time datetime="2026-12-17T00:23:00Z">2026-12-17 00:23 UTC</time>, rebuilt every 6 hours. Every snapshot is kept: <a href="https://github.com/underkeel/site/commits/main/data/exit-depth.json" rel="noopener noreferrer">history of the data</a>.</p>
 <p>Independent: not affiliated with Morpho, Base, KyberSwap or Chainlink. Informational only, not investment advice.
 <a href="about.html">About &amp; disclosure</a> - <a href="method.html">Method</a> - <a href="data.html">Data</a> - <a href="episodes.html">Episodes</a> - <a href="services.html">Services</a> - <a href="notes/feed.xml">Atom feed</a></p>
 <p>Contact: Telegram <a href="https://t.me/dimanoshe" rel="noopener noreferrer">@dimanoshe</a> · email <a href="mailto:hello@underkeel.xyz?subject=Underkeel">hello@underkeel.xyz</a></p>

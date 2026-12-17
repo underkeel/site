@@ -2,7 +2,7 @@
 
 Site: https://underkeel.xyz
 
-Exit depth and liquidations of Morpho Blue markets on Base, refreshed every 6 hours. Method: Clearance v3 of 16 Nov 2026
+Exit depth and liquidations of Morpho Blue markets on Base, refreshed every 6 hours. Method: Clearance v4 of 17 Dec 2026
 (`method.html`).
 
 Clearance at a size = break-even exit cost - exit cost, in percentage points. The break-even exit cost is
@@ -14,8 +14,8 @@ Before 16 Nov 2026 (v1, v2) the exit cost was set against the bonus itself; see 
 
 - `exit-depth.html`, `data/exit-depth.json` - for every Morpho-listed market on Base with at least $100k borrowed: the
   liquidation bonus fixed by its LLTV, `min(15%, 1/(0.3 x LLTV + 0.7) - 1)`, and the share lost selling its collateral
-  into the loan token at $25k, $200k and $1M (best KyberSwap route, market makers included, both sides valued by
-  KyberSwap), and the collateral of positions with health factor below 1.1 and 1.25.
+  into the loan token at $25k, $200k and $1M (best KyberSwap route, market makers included, against the market's
+  oracle price: `exit_basis`, `exit_raw`), and the collateral of positions with health factor below 1.1 and 1.25.
 - `venues.html` - where each sale goes: in `data/exit-depth.json`, `venues` is the share of the collateral each
   KyberSwap source takes on the hops out of the collateral token (`kind`: `rfq` - off-chain RFQ quote or limit order,
   `maker_pool` - on-chain pool priced by a market maker, `vault` - vault redemption, `amm` - AMM pool), and
