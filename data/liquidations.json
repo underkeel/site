@@ -3,11 +3,11 @@
  "days": 30,
  "since": "2026-11-17",
  "until": "2026-12-17",
- "count": 30492,
- "bonus_usd": 20999336.40695579,
+ "count": 30490,
+ "bonus_usd": 20999336.23968907,
  "auction_bonus_usd": 14441124.82723403,
  "auction_bids_usd": 9482450.962679384,
- "repaid_usd": 451159797.4487485,
+ "repaid_usd": 451159791.0563198,
  "bad_debt_usd": 6113.808404543161,
  "pairs": [
   {
@@ -84,8 +84,8 @@
   },
   {
    "pair": "yoUSD/USDC",
-   "count": 50,
-   "bonus_usd": 5483.2649395221815,
+   "count": 48,
+   "bonus_usd": 5483.097672803957,
    "auction_bonus_usd": 0.0
   },
   {
@@ -248,8 +248,8 @@
  "by_day": [
   {
    "day": "2026-11-17",
-   "bonus_usd": 106.34259854855114,
-   "repaid_usd": 2135.1203155455923,
+   "bonus_usd": 106.17533183032688,
+   "repaid_usd": 2128.727886776417,
    "bad_debt_usd": 0.0
   },
   {
