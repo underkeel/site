@@ -1,20 +1,20 @@
 {
  "schema": 2,
  "days": 30,
- "since": "2026-11-18",
- "until": "2026-12-18",
- "count": 30466,
- "bonus_usd": 20999227.542962316,
- "auction_bonus_usd": 14441093.144146651,
- "auction_bids_usd": 9482447.37061307,
- "repaid_usd": 451157494.3714548,
+ "since": "2026-11-19",
+ "until": "2026-12-19",
+ "count": 30455,
+ "bonus_usd": 20999082.473264843,
+ "auction_bonus_usd": 14440939.123539645,
+ "auction_bids_usd": 9482354.381111987,
+ "repaid_usd": 451154180.8457946,
  "bad_debt_usd": 6113.808404543161,
  "pairs": [
   {
    "pair": "cbBTC/USDC",
-   "count": 17767,
-   "bonus_usd": 18021305.831827074,
-   "auction_bonus_usd": 12459483.180642579
+   "count": 17759,
+   "bonus_usd": 18021161.057452615,
+   "auction_bonus_usd": 12459329.160035573
   },
   {
    "pair": "cbXRP/USDC",
@@ -84,8 +84,8 @@
   },
   {
    "pair": "yoUSD/USDC",
-   "count": 22,
-   "bonus_usd": 5438.85110776223,
+   "count": 19,
+   "bonus_usd": 5438.5557847443415,
    "auction_bonus_usd": 0.0
   },
   {
@@ -246,12 +246,6 @@
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-18",
-   "bonus_usd": 154.38261040476044,
-   "repaid_usd": 3525.9586333989264,
-   "bad_debt_usd": 0.0
-  },
   {
    "day": "2026-11-19",
    "bonus_usd": 64149.76855098047,
@@ -428,8 +422,14 @@
   },
   {
    "day": "2026-12-18",
-   "bonus_usd": 15.477468608862534,
-   "repaid_usd": 318.52091394303943,
+   "bonus_usd": 24.79038154173963,
+   "repaid_usd": 530.9538870615569,
+   "bad_debt_usd": 0.0
+  },
+  {
+   "day": "2026-12-19",
+   "bonus_usd": 0.0,
+   "repaid_usd": 0.0,
    "bad_debt_usd": 0.0
   }
  ]
