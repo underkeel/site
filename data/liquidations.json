@@ -1,20 +1,20 @@
 {
  "schema": 2,
  "days": 30,
- "since": "2026-11-19",
- "until": "2026-12-19",
- "count": 30440,
- "bonus_usd": 20999084.211514298,
- "auction_bonus_usd": 14440939.123539645,
- "auction_bids_usd": 9482354.381111987,
- "repaid_usd": 451154198.0534207,
+ "since": "2026-11-20",
+ "until": "2026-12-20",
+ "count": 30322,
+ "bonus_usd": 20934948.4580479,
+ "auction_bonus_usd": 14376820.406696651,
+ "auction_bids_usd": 9420972.274941571,
+ "repaid_usd": 449692581.5275368,
  "bad_debt_usd": 6113.808404543161,
  "pairs": [
   {
    "pair": "cbBTC/USDC",
-   "count": 17759,
-   "bonus_usd": 18021169.974387806,
-   "auction_bonus_usd": 12459329.160035573
+   "count": 17645,
+   "bonus_usd": 17957119.543505747,
+   "auction_bonus_usd": 12395298.14280229
   },
   {
    "pair": "cbXRP/USDC",
@@ -30,8 +30,8 @@
   },
   {
    "pair": "cbETH/USDC",
-   "count": 2806,
-   "bonus_usd": 209735.34245411342,
+   "count": 2807,
+   "bonus_usd": 209738.30242593575,
    "auction_bonus_usd": 2152.7541975729246
   },
   {
@@ -72,9 +72,9 @@
   },
   {
    "pair": "cbLTC/USDC",
-   "count": 205,
-   "bonus_usd": 20762.983784523003,
-   "auction_bonus_usd": 17393.339258525277
+   "count": 201,
+   "bonus_usd": 20674.701256348995,
+   "auction_bonus_usd": 17305.63964881145
   },
   {
    "pair": "wstETH/USDC",
@@ -84,8 +84,8 @@
   },
   {
    "pair": "yoUSD/USDC",
-   "count": 13,
-   "bonus_usd": 5435.655332131433,
+   "count": 12,
+   "bonus_usd": 5435.655304135353,
    "auction_bonus_usd": 0.0
   },
   {
@@ -246,12 +246,6 @@
   }
  ],
  "by_day": [
-  {
-   "day": "2026-11-19",
-   "bonus_usd": 64141.003047166974,
-   "repaid_usd": 1461708.6996843528,
-   "bad_debt_usd": 0.0
-  },
   {
    "day": "2026-11-20",
    "bonus_usd": 2129806.926867675,
@@ -428,8 +422,14 @@
   },
   {
    "day": "2026-12-19",
-   "bonus_usd": 10.503753270292567,
-   "repaid_usd": 239.62470039054702,
+   "bonus_usd": 15.753334032300568,
+   "repaid_usd": 331.7985004978203,
+   "bad_debt_usd": 0.0
+  },
+  {
+   "day": "2026-12-20",
+   "bonus_usd": 0.0,
+   "repaid_usd": 0.0,
    "bad_debt_usd": 0.0
   }
  ]
