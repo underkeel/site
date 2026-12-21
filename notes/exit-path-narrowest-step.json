@@ -1,0 +1,308 @@
+{
+ "schema": 1,
+ "slug": "exit-path-narrowest-step",
+ "url": "https://underkeel.xyz/notes/exit-path-narrowest-step.html",
+ "title": "cbBTC into USDC held $13M on 16 December, its narrowest step $16M",
+ "kind": "method",
+ "snapshot": "2026-12-16T21:15Z",
+ "data_sha256": "f20ee004",
+ "method": "Clearance v4",
+ "published": "2026-12-21T18:23:12Z",
+ "numbers": [
+  {
+   "id": "time",
+   "what": "When the quotes were taken (UTC): the table 21:15, the depth search to 21:16",
+   "text": [
+    "21:15-21:16 UTC",
+    "16 December"
+   ],
+   "value": [
+    "2026-12-16T21:15:09+00:00",
+    "2026-12-16T21:16:43+00:00"
+   ],
+   "unit": "time",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "depth_weth",
+   "what": "Size of a cbBTC sale into WETH at which it costs 4.20% against Coinbase (bisection: last size under, first over)",
+   "text": [
+    "$19M"
+   ],
+   "value": [
+    19234508,
+    19869725
+   ],
+   "unit": "USD",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "depth_weth_usdc",
+   "what": "Size of a WETH sale into USDC at which it costs 4.20% against Coinbase",
+   "text": [
+    "$16M"
+   ],
+   "value": [
+    15827648,
+    16350354
+   ],
+   "unit": "USD",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "depth_whole",
+   "what": "Size of a cbBTC sale into USDC, best route end to end, at which it costs 4.20% against Coinbase",
+   "text": [
+    "$13M"
+   ],
+   "value": [
+    13024219,
+    13454343
+   ],
+   "unit": "USD",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "break_even",
+   "what": "cbBTC/USDC 86%: LLTV, the collateral $100 of debt seizes at the oracle price, and the break-even exit cost (1 - 1/LIF, LIF = 1/(0.3 x 0.86 + 0.7))",
+   "text": [
+    "86%",
+    "4.20%",
+    "$100",
+    "$104.38"
+   ],
+   "value": {
+    "lltv": 0.86,
+    "seized_per_100": 104.38,
+    "break_even": 0.042
+   },
+   "unit": "share",
+   "at": "2026-12-16T21:15Z",
+   "source": "Morpho Blue liquidation incentive from the LLTV"
+  },
+  {
+   "id": "gap_3m",
+   "what": "How far the best route into USDC sat under the narrowest step (WETH->USDC): the two depth brackets, smallest and largest difference",
+   "text": [
+    "$3M"
+   ],
+   "value": [
+    2373305,
+    3326135
+   ],
+   "unit": "USD",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "precision",
+   "what": "Width of the last bracket of each depth search (over minus under)",
+   "text": [
+    "$0.5M"
+   ],
+   "value": {
+    "step1": 635217,
+    "step2": 522706,
+    "whole": 430124
+   },
+   "unit": "USD",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "amaury_routes",
+   "what": "SigmaLabs' decode of 4 December: liquidating transactions above $10k, 22:40-23:30 UTC; cost cbBTC->WETH and WETH->USDC (worst trades near 7%, not in the text)",
+   "text": [
+    "4 December",
+    "$10k",
+    "22:40",
+    "23:30",
+    "0.5%",
+    "3%"
+   ],
+   "value": {
+    "tx": 523,
+    "min_usd": 10000,
+    "cbbtc_weth": 0.005,
+    "weth_usdc": 0.03,
+    "worst": 0.07
+   },
+   "unit": "share",
+   "at": "2026-12-04T22:40Z",
+   "source": "Amaury Denny (SigmaLabs), Morpho forum t/2301 post 54, 11 Dec 2026: https://forum.morpho.org/t/2301/54"
+  },
+  {
+   "id": "night_reads",
+   "what": "4 December 22:50 UTC: a $1k cbBTC sale for WETH against Coinbase's BTC/ETH ratio, and a $1k ETH sale for USDC against Coinbase",
+   "text": [
+    "22:50",
+    "$1k",
+    "14.5%"
+   ],
+   "value": {
+    "cbbtc_weth": -0.00311,
+    "weth_usdc": -0.14461
+   },
+   "unit": "share",
+   "at": "2026-12-04T22:50Z",
+   "source": "Underkeel note base-usdc-pools-fell-dec-2026, Table 1 reads: pools on Base at the first block of 22:50 UTC, 4 December 2026, against Coinbase"
+  },
+  {
+   "id": "table_200k",
+   "what": "Table 1, $200k: cost against Coinbase of cbBTC->WETH, that WETH->USDC, the two in a row, best route cbBTC->USDC",
+   "text": [
+    "$200k",
+    "0.04%",
+    "0.02%",
+    "0.05%",
+    "0.04%"
+   ],
+   "value": [
+    0.000353,
+    0.00017,
+    0.000524,
+    0.000362
+   ],
+   "unit": "share",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "table_1m",
+   "what": "Table 1, $1M: cost against Coinbase of cbBTC->WETH, that WETH->USDC, the two in a row, best route cbBTC->USDC",
+   "text": [
+    "$1M",
+    "0.24%",
+    "0.12%",
+    "0.36%",
+    "0.23%"
+   ],
+   "value": [
+    0.002354,
+    0.001223,
+    0.003574,
+    0.00229
+   ],
+   "unit": "share",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "table_5m",
+   "what": "Table 1, $5M: cost against Coinbase of cbBTC->WETH, that WETH->USDC, the two in a row, best route cbBTC->USDC",
+   "text": [
+    "$5M",
+    "0.70%",
+    "0.64%",
+    "1.34%",
+    "1.15%"
+   ],
+   "value": [
+    0.006955,
+    0.006447,
+    0.013358,
+    0.011547
+   ],
+   "unit": "share",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "table_20m",
+   "what": "Table 1, $20M: cost against Coinbase of cbBTC->WETH, that WETH->USDC, the two in a row, best route cbBTC->USDC",
+   "text": [
+    "$20M",
+    "4.91%",
+    "7.96%",
+    "12.48%",
+    "11.59%"
+   ],
+   "value": [
+    0.04906,
+    0.079618,
+    0.124772,
+    0.115891
+   ],
+   "unit": "share",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "split_5m",
+   "what": "$5M: share of the cbBTC the best end-to-end route sends first into WETH",
+   "text": [
+    "90%"
+   ],
+   "value": 0.8967,
+   "unit": "share",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "amaury_depth",
+   "what": "SigmaLabs: depth of the cbBTC/WETH 0.05% pool (the largest cbBTC pool: $12.5M of their $18M across six pools, post 50) within the break-even on 9 Dec and on 10 Dec, in cbBTC (in the text: in a day); depth end to end into USDC on 10 Dec along cbBTC->WETH 0.05%->USDC 0.3%",
+   "text": [
+    "256",
+    "139",
+    "10 December",
+    "$6.3M"
+   ],
+   "value": {
+    "pool_9_dec": 256,
+    "pool_10_dec": 139,
+    "end_to_end_usd": 6300000.0
+   },
+   "unit": "mixed",
+   "at": "2026-12-10T00:00Z",
+   "source": "Amaury Denny (SigmaLabs), Morpho forum t/2301 post 54, 11 Dec 2026: https://forum.morpho.org/t/2301/54"
+  },
+  {
+   "id": "no_rfq_20m",
+   "what": "$20M cbBTC->USDC best route without RFQ sources and with them, against Coinbase, and the difference in points",
+   "text": [
+    "1.9 points"
+   ],
+   "value": {
+    "no_rfq": 0.134691,
+    "with_rfq": 0.115891,
+    "difference_pp": 1.88
+   },
+   "unit": "share",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "oracle_gap",
+   "what": "The market's oracle price against Coinbase BTC-USD at the four sizes",
+   "text": [
+    "0.15-0.20%"
+   ],
+   "value": [
+    0.00146,
+    0.0018,
+    0.0017,
+    0.002
+   ],
+   "unit": "share",
+   "at": "2026-12-16T21:15Z",
+   "source": "KyberSwap Aggregator public API (Base), Coinbase Exchange public tickers BTC-USD and ETH-USD, the market's oracle on Base via mainnet.base.org; measured 2026-12-16 21:15-21:16 UTC"
+  },
+  {
+   "id": "method_v4_date",
+   "what": "Date the site's exit cost moved to the market's oracle price (method Clearance v4)",
+   "text": [
+    "17 December"
+   ],
+   "value": [
+    "2026-12-17"
+   ],
+   "unit": "date",
+   "at": "2026-12-17",
+   "source": "website/render.py, method changelog line v4 (17 Dec 2026)"
+  }
+ ]
+}
