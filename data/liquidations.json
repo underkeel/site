@@ -3,11 +3,11 @@
  "days": 30,
  "since": "2026-11-21",
  "until": "2026-12-21",
- "count": 25578,
+ "count": 25576,
  "bonus_usd": 16789808.6815178,
  "auction_bonus_usd": 10534926.498684093,
  "auction_bids_usd": 6334459.760268012,
- "repaid_usd": 358032685.1461428,
+ "repaid_usd": 358032685.1461229,
  "bad_debt_usd": 6113.808390545045,
  "pairs": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "pair": "WETH/USDC",
-   "count": 2407,
+   "count": 2405,
    "bonus_usd": 627457.43819596,
    "auction_bonus_usd": 502528.95459700376
   },
@@ -237,7 +237,7 @@
   {
    "day": "2026-11-21",
    "bonus_usd": 0.0,
-   "repaid_usd": 3.9997415199999995e-05,
+   "repaid_usd": 1.9998707599999998e-05,
    "bad_debt_usd": 0.0
   },
   {
