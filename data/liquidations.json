@@ -3,23 +3,23 @@
  "days": 30,
  "since": "2026-11-22",
  "until": "2026-12-22",
- "count": 25587,
- "bonus_usd": 16789979.265910782,
- "auction_bonus_usd": 10535041.827768385,
- "auction_bids_usd": 6334511.111882935,
- "repaid_usd": 358034139.01390725,
+ "count": 25590,
+ "bonus_usd": 16790043.696790464,
+ "auction_bonus_usd": 10535079.120368754,
+ "auction_bids_usd": 6334519.548072714,
+ "repaid_usd": 358034591.0927436,
  "bad_debt_usd": 6113.808390545045,
  "pairs": [
   {
    "pair": "cbBTC/USDC",
-   "count": 14634,
-   "bonus_usd": 14287192.12442666,
-   "auction_bonus_usd": 8933770.745516494
+   "count": 14633,
+   "bonus_usd": 14287188.377051398,
+   "auction_bonus_usd": 8933766.99814123
   },
   {
    "pair": "cbXRP/USDC",
-   "count": 3872,
-   "bonus_usd": 1267221.7304141275,
+   "count": 3875,
+   "bonus_usd": 1267248.3063602538,
    "auction_bonus_usd": 864304.2434192433
   },
   {
@@ -48,9 +48,9 @@
   },
   {
    "pair": "cbZEC/USDC",
-   "count": 96,
-   "bonus_usd": 56014.93988029914,
-   "auction_bonus_usd": 55961.200196998274
+   "count": 98,
+   "bonus_usd": 56056.55194732195,
+   "auction_bonus_usd": 56002.240172632366
   },
   {
    "pair": "JitoSOL/USDC",
@@ -186,8 +186,8 @@
   },
   {
    "pair": "yoUSD/USDC",
-   "count": 5,
-   "bonus_usd": 3.351142204557748,
+   "count": 4,
+   "bonus_usd": 3.341384000696968,
    "auction_bonus_usd": 0.0
   },
   {
@@ -236,8 +236,8 @@
  "by_day": [
   {
    "day": "2026-11-22",
-   "bonus_usd": 3.757133468044795,
-   "repaid_usd": 85.8489308728227,
+   "bonus_usd": 0.0,
+   "repaid_usd": 0.0,
    "bad_debt_usd": 0.0
   },
   {
@@ -416,8 +416,8 @@
   },
   {
    "day": "2026-12-22",
-   "bonus_usd": 21.741357337429996,
-   "repaid_usd": 171.51530740405,
+   "bonus_usd": 89.92937048643,
+   "repaid_usd": 709.4430745546799,
    "bad_debt_usd": 0.0
   }
  ]
