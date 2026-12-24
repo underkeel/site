@@ -1,19 +1,19 @@
 {
  "schema": 2,
  "days": 30,
- "since": "2026-11-23",
- "until": "2026-12-23",
- "count": 25595,
- "bonus_usd": 16790152.332293388,
- "auction_bonus_usd": 10535183.537971074,
- "auction_bids_usd": 6334593.260925885,
- "repaid_usd": 358035339.16763586,
+ "since": "2026-11-24",
+ "until": "2026-12-24",
+ "count": 25594,
+ "bonus_usd": 16790061.768103518,
+ "auction_bonus_usd": 10535135.765627632,
+ "auction_bids_usd": 6334582.61425005,
+ "repaid_usd": 358034393.4654406,
  "bad_debt_usd": 6113.808390545045,
  "pairs": [
   {
    "pair": "cbBTC/USDC",
-   "count": 14632,
-   "bonus_usd": 14287184.606491912,
+   "count": 14634,
+   "bonus_usd": 14287185.13362823,
    "auction_bonus_usd": 8933763.227581747
   },
   {
@@ -48,9 +48,9 @@
   },
   {
    "pair": "cbZEC/USDC",
-   "count": 100,
-   "bonus_usd": 56169.31638396594,
-   "auction_bonus_usd": 56110.42833443371
+   "count": 98,
+   "bonus_usd": 56120.89665942108,
+   "auction_bonus_usd": 56062.65599099258
   },
   {
    "pair": "JitoSOL/USDC",
@@ -134,12 +134,6 @@
    "pair": "VVV/USDC",
    "count": 2,
    "bonus_usd": 43.651153150133666,
-   "auction_bonus_usd": 0.0
-  },
-  {
-   "pair": "cbXRP/WETH",
-   "count": 1,
-   "bonus_usd": 42.67160164050449,
    "auction_bonus_usd": 0.0
   },
   {
@@ -235,12 +229,6 @@
  ],
  "by_day": [
   {
-   "day": "2026-11-23",
-   "bonus_usd": 48.41972454485583,
-   "repaid_usd": 381.9779520639319,
-   "bad_debt_usd": 0.0
-  },
-  {
    "day": "2026-11-24",
    "bonus_usd": 5401.926029396845,
    "repaid_usd": 45501.86209302382,
@@ -302,8 +290,8 @@
   },
   {
    "day": "2026-12-04",
-   "bonus_usd": 6616672.500782814,
-   "repaid_usd": 131389382.72178301,
+   "bonus_usd": 6616629.829181174,
+   "repaid_usd": 131388806.96436977,
    "bad_debt_usd": 3697.610262880598
   },
   {
@@ -416,8 +404,14 @@
   },
   {
    "day": "2026-12-23",
-   "bonus_usd": 113.20275202108648,
-   "repaid_usd": 899.5841185205619,
+   "bonus_usd": 113.72988833974665,
+   "repaid_usd": 911.6172886620249,
+   "bad_debt_usd": 0.0
+  },
+  {
+   "day": "2026-12-24",
+   "bonus_usd": 0.0,
+   "repaid_usd": 0.0,
    "bad_debt_usd": 0.0
   }
  ]
