@@ -3,18 +3,18 @@
  "days": 30,
  "since": "2026-11-24",
  "until": "2026-12-24",
- "count": 25594,
- "bonus_usd": 16790061.768103518,
- "auction_bonus_usd": 10535135.765627632,
- "auction_bids_usd": 6334582.61425005,
- "repaid_usd": 358034393.4654406,
+ "count": 25590,
+ "bonus_usd": 16784768.069698904,
+ "auction_bonus_usd": 10529846.154717533,
+ "auction_bids_usd": 6329498.161822962,
+ "repaid_usd": 357989755.10141253,
  "bad_debt_usd": 6113.808390545045,
  "pairs": [
   {
    "pair": "cbBTC/USDC",
-   "count": 14634,
-   "bonus_usd": 14287185.13362823,
-   "auction_bonus_usd": 8933763.227581747
+   "count": 14633,
+   "bonus_usd": 14286992.353876729,
+   "auction_bonus_usd": 8933570.447830245
   },
   {
    "pair": "cbXRP/USDC",
@@ -30,14 +30,14 @@
   },
   {
    "pair": "cbETH/USDC",
-   "count": 2553,
-   "bonus_usd": 181071.09384952078,
+   "count": 2552,
+   "bonus_usd": 181070.99233858136,
    "auction_bonus_usd": 435.4173483963232
   },
   {
    "pair": "SOL/USDC",
-   "count": 480,
-   "bonus_usd": 142555.3646436012,
+   "count": 479,
+   "bonus_usd": 142551.3786660467,
    "auction_bonus_usd": 84212.18459223717
   },
   {
@@ -48,9 +48,9 @@
   },
   {
    "pair": "cbZEC/USDC",
-   "count": 98,
-   "bonus_usd": 56120.89665942108,
-   "auction_bonus_usd": 56062.65599099258
+   "count": 97,
+   "bonus_usd": 51024.06550082266,
+   "auction_bonus_usd": 50965.82483239416
   },
   {
    "pair": "JitoSOL/USDC",
@@ -193,7 +193,7 @@
   {
    "pair": "yoUSD/USDC",
    "count": 3,
-   "bonus_usd": 0.2696861879453593,
+   "bonus_usd": 0.2696801878253593,
    "auction_bonus_usd": 0.0
   },
   {
@@ -230,8 +230,8 @@
  "by_day": [
   {
    "day": "2026-11-24",
-   "bonus_usd": 5401.926029396845,
-   "repaid_usd": 45501.86209302382,
+   "bonus_usd": 108.2276218034073,
+   "repaid_usd": 863.4978600173798,
    "bad_debt_usd": 0.0
   },
   {
@@ -410,8 +410,8 @@
   },
   {
    "day": "2026-12-24",
-   "bonus_usd": 0.0,
-   "repaid_usd": 0.0,
+   "bonus_usd": 2.999519999999985e-06,
+   "repaid_usd": 0.0002049672,
    "bad_debt_usd": 0.0
   }
  ]

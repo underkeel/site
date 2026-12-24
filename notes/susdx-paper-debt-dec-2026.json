@@ -1,0 +1,370 @@
+{
+ "schema": 1,
+ "slug": "susdx-paper-debt-dec-2026",
+ "url": "https://underkeel.xyz/notes/susdx-paper-debt-dec-2026.html",
+ "title": "$415M repaid in Base liquidations on 20 December was borrowed again",
+ "kind": "event",
+ "event": "2026-12-20T07:12Z",
+ "snapshot": "2026-12-22T22:41Z",
+ "data_sha256": "63e1f9c4",
+ "method": "Clearance v4",
+ "published": "2026-12-24T12:23:01Z",
+ "numbers": [
+  {
+   "id": "event_time",
+   "what": "When the three liquidations of 20 December were included (UTC; blocks 72801834-72801839)",
+   "text": [
+    "07:12 UTC",
+    "20 December"
+   ],
+   "value": [
+    "2026-12-20T07:12:22+00:00",
+    "2026-12-20T07:12:23+00:00"
+   ],
+   "unit": "time",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709)"
+  },
+  {
+   "id": "repaid_20",
+   "what": "Debt repaid by the three liquidations of 20 December, at Coinbase prices of the loan token (the server's Liquidation table gives $415,194,211)",
+   "text": [
+    "$415M",
+    "$415.2M"
+   ],
+   "value": [
+    415246708
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); Coinbase Exchange one-minute candles (close) at the minute of each liquidation: BTC-USD, ETH-USD, USDT-USD with USDT-USDC, EURC-USDC"
+  },
+  {
+   "id": "listed_days",
+   "what": "Debt repaid by liquidations in Morpho-listed markets on Base, 20 December and 4 December (the largest day of 22 Nov - 22 Dec)",
+   "text": [
+    "$54",
+    "$131M",
+    "4 December"
+   ],
+   "value": [
+    54,
+    131000000
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T18:20Z",
+   "source": "underkeel.xyz/liquidations.html, build of 2026-12-22 18:20 UTC (data/liquidations.json): debt repaid by day in Morpho-listed markets on Base"
+  },
+  {
+   "id": "cbbtc_20",
+   "what": "sUSDX/cbBTC 86%, 20 December: cbBTC repaid (and borrowed in the same block), cbBTC written off as bad debt and its value",
+   "text": [
+    "5,812 cbBTC",
+    "2,240 cbBTC ($103.9M)"
+   ],
+   "value": [
+    5812.12074083,
+    2239.81815966,
+    103949289
+   ],
+   "unit": "cbBTC, USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); Coinbase Exchange one-minute candles (close) at the minute of each liquidation: BTC-USD, ETH-USD, USDT-USD with USDT-USDC, EURC-USDC"
+  },
+  {
+   "id": "created",
+   "what": "Creation of the five sUSDX markets (CreateMarket, UTC): USDC 86% on 17 October, the other four on 18 October",
+   "text": [
+    "17-18 October"
+   ],
+   "value": [
+    "2026-10-17T08:58:39+00:00",
+    "2026-10-18T05:19:17+00:00"
+   ],
+   "unit": "time",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709)"
+  },
+  {
+   "id": "same_tx",
+   "what": "Transactions before the first liquidation (block 72059365, 18 December) with equal Supply and Borrow in one market and Morpho's inflow and outflow of the loan token equal; the cbBTC and WETH lent that way, of all lent",
+   "text": [
+    "15 transactions",
+    "4,960 cbBTC",
+    "all but a fraction of the WETH",
+    "the first liquidation (18 December)"
+   ],
+   "value": [
+    15,
+    4960.09232196,
+    84920.417492,
+    84920.972661
+   ],
+   "unit": "count, cbBTC, WETH",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709)"
+  },
+  {
+   "id": "full_util",
+   "what": "The cbBTC market at 100% utilization from 18 Oct 05:20:45 UTC (created 05:19:03); borrowRateView at every liquidation block: 253678335868 per second (1e18 scale) = 800% a year",
+   "text": [
+    "within two minutes",
+    "100% utilization",
+    "800% a year"
+   ],
+   "value": [
+    1.0,
+    8.0
+   ],
+   "unit": "share, rate a year",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); Morpho's AdaptiveCurveIRM"
+  },
+  {
+   "id": "interest",
+   "what": "Interest added by the first liquidation, as a share of net supply (five markets: 60-67%); in the cbBTC market, AccrueInterest total",
+   "text": [
+    "60-67%",
+    "3,127 cbBTC",
+    "the 4,960"
+   ],
+   "value": [
+    0.6,
+    0.67,
+    3127.01372273
+   ],
+   "unit": "share, cbBTC",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); protocol fee (feeShares) zero in all five markets"
+  },
+  {
+   "id": "oracle",
+   "what": "Oracle value of one sUSDX in the three markets on 20 December (cbBTC, WETH, USDC markets) and the sUSDX seized with its oracle value",
+   "text": [
+    "$1,392-1,550",
+    "300,771 sUSDX",
+    "$434M"
+   ],
+   "value": [
+    1392.29,
+    1542.31,
+    1549.77,
+    300770.741783,
+    433558800
+   ],
+   "unit": "USD, sUSDX",
+   "at": "2026-12-22T22:41Z",
+   "source": "each market's oracle price() at its liquidation block; Coinbase Exchange one-minute candles (close) at the minute of each liquidation: BTC-USD, ETH-USD, USDT-USD with USDT-USDC, EURC-USDC"
+  },
+  {
+   "id": "trades",
+   "what": "Last sUSDX trades found before the end of 20 December: USDC pair 17 December at $1.0458 for $0.18 of volume; WETH pair 18 December at $1,483.25 for $0.0012; the two prices about 1,400 times apart (1,483.25 / 1.0458 = 1,418), each trade under $1",
+   "text": [
+    "$1.05",
+    "$1,483",
+    "about 1,400 times apart",
+    "less than $1",
+    "17 December",
+    "$0.18",
+    "18 December",
+    "$0.0012"
+   ],
+   "value": [
+    1.0458,
+    0.18,
+    1483.25,
+    0.0012
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "GeckoTerminal public API, sUSDX pools on Base"
+  },
+  {
+   "id": "no_market",
+   "what": "Active liquidity of both sUSDX Uniswap v4 pools on three blocks of 20 December (zero); KyberSwap route for 1 sUSDX into USDC on 22 December (none)",
+   "text": [
+    "At three blocks I checked",
+    "22 December",
+    "a single sUSDX"
+   ],
+   "value": [
+    0,
+    1
+   ],
+   "unit": "liquidity, sUSDX",
+   "at": "2026-12-22T22:41Z",
+   "source": "Uniswap v4 StateView on Base via mainnet.base.org; KyberSwap Aggregator public API (Base), 2026-12-22"
+  },
+  {
+   "id": "day_18",
+   "what": "18 December 13:57 UTC (block 72059365): four liquidations in USDC 86% (two), USDC 77% and EURC 86%, debt repaid and written off; $797M is 1.92 times the $415.2M repaid on 20 December",
+   "text": [
+    "13:57 UTC on 18 December",
+    "$62.6M",
+    "$797M"
+   ],
+   "value": [
+    62567319,
+    796705477
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); Coinbase Exchange one-minute candles (close) at the minute of each liquidation: BTC-USD, ETH-USD, USDT-USD with USDT-USDC, EURC-USDC"
+  },
+  {
+   "id": "t1_cbbtc",
+   "what": "Table 1, sUSDX/cbBTC 86%, 20 Dec: repaid, written off",
+   "text": [
+    "sUSDX/cbBTC 86%",
+    "$269.7M",
+    "$103.9M"
+   ],
+   "value": [
+    269738780,
+    103949289
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); Coinbase Exchange one-minute candles (close) at the minute of each liquidation: BTC-USD, ETH-USD, USDT-USD with USDT-USDC, EURC-USDC"
+  },
+  {
+   "id": "t1_weth",
+   "what": "Table 1, sUSDX/WETH 86%, 20 Dec: repaid, written off",
+   "text": [
+    "$142.5M",
+    "$0"
+   ],
+   "value": [
+    142508199,
+    0
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); Coinbase Exchange one-minute candles (close) at the minute of each liquidation: BTC-USD, ETH-USD, USDT-USD with USDT-USDC, EURC-USDC"
+  },
+  {
+   "id": "t1_usdc77_20",
+   "what": "Table 1, sUSDX/USDC 77%, 20 Dec: repaid, written off",
+   "text": [
+    "sUSDX/USDC 77%",
+    "$3.0M"
+   ],
+   "value": [
+    2999729,
+    0
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); Coinbase Exchange one-minute candles (close) at the minute of each liquidation: BTC-USD, ETH-USD, USDT-USD with USDT-USDC, EURC-USDC"
+  },
+  {
+   "id": "t1_usdc86",
+   "what": "Table 1, sUSDX/USDC 86%, 18 Dec, two liquidations: repaid, written off",
+   "text": [
+    "$41.1M",
+    "$417.2M"
+   ],
+   "value": [
+    41112220,
+    417238053
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); Coinbase Exchange one-minute candles (close) at the minute of each liquidation: BTC-USD, ETH-USD, USDT-USD with USDT-USDC, EURC-USDC"
+  },
+  {
+   "id": "t1_usdc77_18",
+   "what": "Table 1, sUSDX/USDC 77%, 18 Dec: repaid, written off",
+   "text": [
+    "$21.3M",
+    "$376.5M"
+   ],
+   "value": [
+    21308547,
+    376466302
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); Coinbase Exchange one-minute candles (close) at the minute of each liquidation: BTC-USD, ETH-USD, USDT-USD with USDT-USDC, EURC-USDC"
+  },
+  {
+   "id": "t1_eurc",
+   "what": "Table 1, sUSDX/EURC 86%, 18 Dec: repaid, written off",
+   "text": [
+    "$147k",
+    "$3.0M"
+   ],
+   "value": [
+    146551,
+    3001123
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); Coinbase Exchange one-minute candles (close) at the minute of each liquidation: BTC-USD, ETH-USD, USDT-USD with USDT-USDC, EURC-USDC"
+  },
+  {
+   "id": "t1_days",
+   "what": "Table 1 days",
+   "text": [
+    "20 Dec",
+    "18 Dec"
+   ],
+   "value": [
+    "2026-12-20",
+    "2026-12-18"
+   ],
+   "unit": "date",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709)"
+  },
+  {
+   "id": "hermes",
+   "what": "Unlisted HERMES/USDC markets on Base at 100% utilization for more than six months with over $1M borrowed in the API; the API's borrowAssetsUsd sum (with accrued interest); totalBorrowAssets stored in the contract (block 73946629), last updated in March 2026",
+   "text": [
+    "24 unlisted HERMES/USDC markets",
+    "more than six months",
+    "$3.2B",
+    "95.1M USDC"
+   ],
+   "value": [
+    24,
+    3198287616,
+    95100000
+   ],
+   "unit": "count, USD, USDC",
+   "at": "2026-12-22T22:48Z",
+   "source": "Morpho Blue API (blue-api.morpho.org) 2026-12-22 22:48 UTC, listed flag checked 2026-12-23; market() on Base via mainnet.base.org"
+  },
+  {
+   "id": "lenders",
+   "what": "sUSDX/cbBTC: lenders before the liquidation (two addresses) and the larger one's share of supply (5,209.67 of 5,232.42 cbBTC)",
+   "text": [
+    "two supplying addresses",
+    "99.6%"
+   ],
+   "value": [
+    0.9957
+   ],
+   "unit": "share",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709)"
+  },
+  {
+   "id": "usdc_interest",
+   "what": "USDC markets, 18 December: write-off (Table 1) against interest added by then - USDC 77%: 149,666,911 USDC (lifetime 150,610,212 less 943,301 accrued on 20 December, no accrual between); USDC 86%: 183,419,122 USDC; USDC at $0.99994",
+   "text": [
+    "$376.5M against about $150M",
+    "$417.2M against about $183M"
+   ],
+   "value": [
+    376466302,
+    149660000,
+    417238053,
+    183410000
+   ],
+   "unit": "USD",
+   "at": "2026-12-22T22:41Z",
+   "source": "Morpho Blue on Base: Liquidate, Supply, Withdraw, Borrow and AccrueInterest events and market() state, read from mainnet.base.org; measured 2026-12-22 22:41 UTC (block 73944709); protocol fee (feeShares) zero in all five markets"
+  }
+ ]
+}
