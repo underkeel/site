@@ -3,11 +3,11 @@
  "days": 30,
  "since": "2026-11-26",
  "until": "2026-12-26",
- "count": 25568,
- "bonus_usd": 16783216.815015014,
- "auction_bonus_usd": 10528343.480632363,
- "auction_bids_usd": 6328224.84665724,
- "repaid_usd": 357972600.75648355,
+ "count": 25559,
+ "bonus_usd": 16778125.168178767,
+ "auction_bonus_usd": 10523254.107068988,
+ "auction_bids_usd": 6323570.264251129,
+ "repaid_usd": 357932433.32011104,
  "bad_debt_usd": 6113.808390545045,
  "pairs": [
   {
@@ -47,16 +47,16 @@
    "auction_bonus_usd": 0.0
   },
   {
-   "pair": "cbZEC/USDC",
-   "count": 94,
-   "bonus_usd": 50938.65859130623,
-   "auction_bonus_usd": 50882.829378345115
-  },
-  {
    "pair": "JitoSOL/USDC",
    "count": 524,
    "bonus_usd": 48219.33810195746,
    "auction_bonus_usd": 43392.38514940812
+  },
+  {
+   "pair": "cbZEC/USDC",
+   "count": 85,
+   "bonus_usd": 45847.01175505886,
+   "auction_bonus_usd": 45793.45581496749
   },
   {
    "pair": "cbDOGE/USDC",
@@ -230,8 +230,8 @@
  "by_day": [
   {
    "day": "2026-11-26",
-   "bonus_usd": 5091.646836247364,
-   "repaid_usd": 40167.4363724834,
+   "bonus_usd": 0.0,
+   "repaid_usd": 0.0,
    "bad_debt_usd": 0.0
   },
   {
