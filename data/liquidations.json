@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "days": 30,
- "since": "2026-11-26",
- "until": "2026-12-26",
+ "since": "2026-11-27",
+ "until": "2026-12-27",
  "count": 25559,
  "bonus_usd": 16778125.168178767,
  "auction_bonus_usd": 10523254.107068988,
@@ -229,12 +229,6 @@
  ],
  "by_day": [
   {
-   "day": "2026-11-26",
-   "bonus_usd": 0.0,
-   "repaid_usd": 0.0,
-   "bad_debt_usd": 0.0
-  },
-  {
    "day": "2026-11-27",
    "bonus_usd": 7.9518814732703955,
    "repaid_usd": 184.87790313526975,
@@ -410,6 +404,12 @@
   },
   {
    "day": "2026-12-26",
+   "bonus_usd": 0.0,
+   "repaid_usd": 0.0,
+   "bad_debt_usd": 0.0
+  },
+  {
+   "day": "2026-12-27",
    "bonus_usd": 0.0,
    "repaid_usd": 0.0,
    "bad_debt_usd": 0.0
