@@ -1,0 +1,451 @@
+{
+ "schema": 1,
+ "slug": "liquidation-map-dec-2026",
+ "url": "https://underkeel.xyz/notes/liquidation-map-dec-2026.html",
+ "title": "BTC came back to $45,370 and found most Morpho debt near it gone",
+ "kind": "market",
+ "snapshot": "2026-12-24T13:05Z",
+ "data_sha256": "dcbce0c3",
+ "method": "Clearance v4",
+ "published": "2026-12-27T18:23:11Z",
+ "numbers": [
+  {
+   "id": "snapshot",
+   "what": "The moment the current figures were read",
+   "text": [
+    "24 Dec 13:05",
+    "On 24 December borrowers in cbBTC/USDC 86%"
+   ],
+   "value": "2026-12-24T13:05:34+00:00",
+   "at": "2026-12-24T13:05Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-12-24 13:05:34 UTC"
+  },
+  {
+   "id": "december_low",
+   "what": "BTC's lowest one-minute low on Coinbase, 3-6 December 2026 (also the lowest daily low of 1-24 December)",
+   "text": [
+    "early in the afternoon of the 5th it touched $40,788 on Coinbase, its low for the month"
+   ],
+   "value": {
+    "price": 40787.96,
+    "minute": "2026-12-05T13:10:00+00:00"
+   },
+   "unit": "USD",
+   "at": "2026-12-24T13:05Z",
+   "source": "Coinbase public API, BTC-USD one-minute candles; Coinbase daily candles 1-24 Dec for the low of the month"
+  },
+  {
+   "id": "above_low",
+   "what": "BTC now against the December low; cbBTC/USDC 86% debt with its liquidation line (oracle price / HF) at or above the December low, of the market's total",
+   "text": [
+    "borrowers in cbBTC/USDC 86% owed $986.4M, and only $13.0M of it had its line above the December low"
+   ],
+   "value": {
+    "coinbase_now": 48670.11,
+    "above": 0.19324697778462085,
+    "borrowed": 986440513.32,
+    "at_or_above_low": 13037536.61,
+    "positions": 447,
+    "share": 0.013216748941221395
+   },
+   "unit": "USD",
+   "at": "2026-12-24T13:05Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-12-24 13:05:34 UTC; Coinbase public API, BTC-USD one-minute candles"
+  },
+  {
+   "id": "levels",
+   "what": "The falls the count reads",
+   "text": [
+    "a 10% fall",
+    "same 10%",
+    "the 10% row",
+    "the 20% row",
+    "A 20% fall",
+    "After 15%",
+    "After 20%"
+   ],
+   "value": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+   ],
+   "at": "2026-12-24T13:05Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-12-24 13:05:34 UTC"
+  },
+  {
+   "id": "btc20_now",
+   "what": "BTC-backed debt liquidatable after a 20% fall, listed markets (cbBTC/USDC 86% all but $3,406)",
+   "text": [
+    "A 20% fall from that day's price would end just past the low and reach $64.8M"
+   ],
+   "value": {
+    "debt": 64804233.9,
+    "positions": 1937,
+    "cbbtc_usdc": 64800827.77
+   },
+   "unit": "USD",
+   "at": "2026-12-24T13:05Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-12-24 13:05:34 UTC"
+  },
+  {
+   "id": "btc20_nov",
+   "what": "The same count on 30 November 19:46 UTC, and BTC's price then",
+   "text": [
+    "$446.0M"
+   ],
+   "value": {
+    "debt": 446035242.33,
+    "btc_usd": 58050
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Underkeel note liquidation-map-nov-2026 (snapshot 2026-11-30 19:46 UTC), numbers.json (btc20_now, table1_row7)"
+  },
+  {
+   "id": "nov_low",
+   "what": "BTC's 21 November low on Coinbase, as in the November note",
+   "text": [
+    "BTC went through it less than three days later"
+   ],
+   "value": 55106,
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Underkeel note liquidation-map-nov-2026 (snapshot 2026-11-30 19:46 UTC), numbers.json (november_low)"
+  },
+  {
+   "id": "dec3_cleared",
+   "what": "Share of cbBTC/USDC 86% debt whose line the 3 December fall crossed that liquidations repaid (62%) or owners repaid or added collateral on (31%), to 14:00 UTC",
+   "text": [
+    "crossed by 14:00 UTC, liquidations took 62% and owners acted on 31%"
+   ],
+   "value": {
+    "liquidated_share": 0.6194,
+    "acted_share": 0.311,
+    "sum": 0.9303999999999999
+   },
+   "at": "2026-12-03T14:00Z",
+   "source": "Underkeel note past-the-november-low-dec-2026, numbers.json (crossed)"
+  },
+  {
+   "id": "cbbtc_borrowed",
+   "what": "cbBTC/USDC 86% borrowed USD by the Morpho API's daily points: 3 Dec (before the fall; 2 Dec $1,420.7M), 6 Dec, and the range from 6 to 24 Dec",
+   "text": [
+    "almost a third of its debt between 3 and 6 December",
+    "From then to the 24th the total moved by about 1%"
+   ],
+   "value": {
+    "3_dec": 1420646478.56,
+    "6_dec": 977472167.76,
+    "min_after": 975967210.11,
+    "max_after": 985585980.53,
+    "range": 9618770.419999957,
+    "max_from_6_dec": 8113812.769999981,
+    "25_dec_site_snapshot_18_23": 989007234.14,
+    "drop": 0.312
+   },
+   "unit": "USD",
+   "at": "2026-12-24T13:05Z",
+   "source": "Morpho API historicalState.borrowAssetsUsd (daily points), cbBTC/USDC 86% on Base"
+  },
+  {
+   "id": "new_shelf",
+   "what": "cbBTC/USDC 86% debt with its line between 0.8 x the oracle price and the December low; and in the six $1,000 bands from $34,000 to $39,999",
+   "text": [
+    "thicker with every $1,000 down to $34,000"
+   ],
+   "value": {
+    "oracle_price": 48648.0,
+    "20pct_line": 38918.4,
+    "bands_1000": {
+     "39000": 32852670.49,
+     "38000": 37290545.49,
+     "37000": 43655822.97,
+     "36000": 51447263.34,
+     "35000": 62472238.55,
+     "34000": 79603213.12,
+     "33000": 59252510.38
+    }
+   },
+   "unit": "USD",
+   "at": "2026-12-24T13:05Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-12-24 13:05:34 UTC; liquidation line = oracle price (state.price) / HF"
+  },
+  {
+   "id": "site_record",
+   "what": "The site's liquidation map: one snapshot every 6 hours since 1 December",
+   "text": [
+    "went from $22.6M on 9 December to $334.3M a week later"
+   ],
+   "value": {
+    "snapshots": 97,
+    "first": "2026-12-01T15:45:11Z",
+    "last": "2026-12-24T12:23:01Z",
+    "btc_20_min_since_6_dec": [
+     "2026-12-09T18:22:50Z",
+     22580000
+    ],
+    "btc_20_max_since_6_dec": [
+     "2026-12-16T18:23:21Z",
+     334311112.59
+    ],
+    "ratio": 14.8
+   },
+   "at": "2026-12-24T13:05Z",
+   "source": "Underkeel liquidation map, data/liquidation-map.json in the snapshots of the public site repository (github.com/underkeel/site), every 6 hours from 2026-12-01 15:45 UTC"
+  },
+  {
+   "id": "table1_row2",
+   "what": "Table 1, site snapshot 2026-12-03T12:22:31Z (commit 350bbb5): BTC price, BTC-backed debt after a 10/15/20% fall",
+   "text": [
+    "3 Dec 12:22 | $51,773 | $246.4M | $433.7M | $644.2M |"
+   ],
+   "value": {
+    "at": "2026-12-03T12:22:31Z",
+    "commit": "350bbb5",
+    "btc_usd": 51773.29,
+    "btc_10": 246435557.58,
+    "btc_15": 433728381.14,
+    "btc_20": 644236989.19,
+    "markets": 45
+   },
+   "unit": "USD",
+   "at": "2026-12-03T12:22Z",
+   "source": "Underkeel liquidation map, data/liquidation-map.json in the snapshots of the public site repository (github.com/underkeel/site), every 6 hours from 2026-12-01 15:45 UTC; Coinbase public API, BTC-USD one-minute candles"
+  },
+  {
+   "id": "table1_row3",
+   "what": "Table 1, site snapshot 2026-12-05T00:22:33Z (commit 2309105): BTC price, BTC-backed debt after a 10/15/20% fall",
+   "text": [
+    "5 Dec 00:22 | $45,371 | $218.9M | $360.8M | $537.9M |"
+   ],
+   "value": {
+    "at": "2026-12-05T00:22:33Z",
+    "commit": "2309105",
+    "btc_usd": 45371.25,
+    "btc_10": 218916932.84,
+    "btc_15": 360832873.1,
+    "btc_20": 537889619.19,
+    "markets": 43
+   },
+   "unit": "USD",
+   "at": "2026-12-05T00:22Z",
+   "source": "Underkeel liquidation map, data/liquidation-map.json in the snapshots of the public site repository (github.com/underkeel/site), every 6 hours from 2026-12-01 15:45 UTC; Coinbase public API, BTC-USD one-minute candles"
+  },
+  {
+   "id": "table1_row4",
+   "what": "Table 1, site snapshot 2026-12-07T00:22:44Z (commit b6279ef): BTC price, BTC-backed debt after a 10/15/20% fall",
+   "text": [
+    "7 Dec 00:22 | $46,563 | $0.02M | $54.2M | $163.8M |"
+   ],
+   "value": {
+    "at": "2026-12-07T00:22:44Z",
+    "commit": "b6279ef",
+    "btc_usd": 46563.1,
+    "btc_10": 17173.06,
+    "btc_15": 54194907.4,
+    "btc_20": 163796957.81,
+    "markets": 45
+   },
+   "unit": "USD",
+   "at": "2026-12-07T00:22Z",
+   "source": "Underkeel liquidation map, data/liquidation-map.json in the snapshots of the public site repository (github.com/underkeel/site), every 6 hours from 2026-12-01 15:45 UTC; Coinbase public API, BTC-USD one-minute candles"
+  },
+  {
+   "id": "table1_row5",
+   "what": "Table 1, site snapshot 2026-12-16T18:23:21Z (commit bdd26b3): BTC price, BTC-backed debt after a 10/15/20% fall",
+   "text": [
+    "16 Dec 18:23 | $42,614 | $69.9M | $184.0M | $334.3M |"
+   ],
+   "value": {
+    "at": "2026-12-16T18:23:21Z",
+    "commit": "bdd26b3",
+    "btc_usd": 42613.99,
+    "btc_10": 69859233.88,
+    "btc_15": 184009419.9,
+    "btc_20": 334311112.59,
+    "markets": 49
+   },
+   "unit": "USD",
+   "at": "2026-12-16T18:23Z",
+   "source": "Underkeel liquidation map, data/liquidation-map.json in the snapshots of the public site repository (github.com/underkeel/site), every 6 hours from 2026-12-01 15:45 UTC; Coinbase public API, BTC-USD one-minute candles"
+  },
+  {
+   "id": "table1_row1",
+   "what": "Table 1, 30 Nov 19:46 UTC (the November note): BTC price, BTC-backed debt after a 10/15/20% fall, listed markets",
+   "text": [
+    "30 Nov 19:46 | $58,050 | $86.1M | $243.7M | $446.0M |"
+   ],
+   "value": {
+    "btc_usd": 58050,
+    "btc_10": 86106845.11,
+    "btc_15": 243700000.0,
+    "btc_20": 446035242.33
+   },
+   "unit": "USD",
+   "at": "2026-11-30T19:46Z",
+   "source": "Underkeel note liquidation-map-nov-2026 (snapshot 2026-11-30 19:46 UTC), numbers.json (table1_row7; 15% - its remarks and MEASURE.md §4а)"
+  },
+  {
+   "id": "table1_row7",
+   "what": "Table 1, 24 Dec 13:05 UTC (this note): BTC price, BTC-backed debt after a 10/15/20% fall, listed markets",
+   "text": [
+    "24 Dec 13:05 | $48,670 | $0.03M | $7.7M | $64.8M |"
+   ],
+   "value": {
+    "btc_usd": 48670.11,
+    "btc_10": 27144.05,
+    "btc_15": 7669456.01,
+    "btc_20": 64804233.9
+   },
+   "unit": "USD",
+   "at": "2026-12-24T13:05Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-12-24 13:05:34 UTC; Coinbase public API, BTC-USD one-minute candles"
+  },
+  {
+   "id": "table1_source",
+   "what": "Table 1 source line: the site's map reads listed markets with at least $100k borrowed (website/exposure.py MIN_BORROW_USD)",
+   "text": [
+    "at least $100k borrowed"
+   ],
+   "value": 100000,
+   "unit": "USD",
+   "at": "2026-12-24T13:05Z",
+   "source": "website/exposure.py (MIN_BORROW_USD), website/liq_map.py"
+  },
+  {
+   "id": "oracle_gap",
+   "what": "price() of the cbBTC/USDC 86% market's oracle in the first block at or after each snapshot, and the lowest of 211 readings between 12:30 and 13:45 UTC on 5 December (every 150 blocks, every 5 blocks around the low)",
+   "text": [
+    "agreed to within $70",
+    "about $130 above Coinbase's"
+   ],
+   "value": {
+    "5_dec": 45306.05,
+    "22_dec": 45376.73,
+    "low_5_dec": 40918.31,
+    "low_at": "2026-12-05T13:09:36Z",
+    "above_coinbase_low": 130.35,
+    "coinbase_minus_oracle": [
+     65.2,
+     -10.96
+    ]
+   },
+   "unit": "USD",
+   "at": "2026-12-22T12:23Z",
+   "source": "Base public node mainnet.base.org, eth_call price()"
+  },
+  {
+   "id": "footnote",
+   "what": "Markets read and the rule of the count (same as the November note)",
+   "text": [
+    "under 0.8",
+    "one that crosses at 8%",
+    "one that needs 12%"
+   ],
+   "value": {
+    "listed": 101,
+    "site_set": 49,
+    "hf_window": [
+     0.8,
+     1.5
+    ]
+   },
+   "at": "2026-12-24T13:05Z",
+   "source": "Morpho API (api.morpho.org/graphql), Morpho Blue on Base: every position with debt and a health factor of 0.8-1.5, markets Morpho lists, read 2026-12-24 13:05:34 UTC"
+  },
+  {
+   "id": "pair",
+   "what": "BTC on Coinbase and BTC-backed debt liquidatable after a 10% fall in two site snapshots with the same BTC price; 10% below either is near $40,800",
+   "text": [
+    "with BTC at $45,371",
+    "a 10% fall would make $218.9M of BTC-backed Morpho debt",
+    "within six dollars of that price",
+    "This time the map said $5.6M",
+    "both falls would end near $40,800",
+    "came back to $45,370",
+    "have made $218.9M of Morpho debt",
+    "from the same price, $5.6M"
+   ],
+   "value": {
+    "2309105": [
+     45371.25,
+     218916932.84
+    ],
+    "5f74e99": [
+     45365.77,
+     5609706.5
+    ],
+    "10pct_below": [
+     40834.13,
+     40829.19
+    ]
+   },
+   "unit": "USD",
+   "at": "2026-12-22T12:23Z",
+   "source": "Underkeel liquidation map, data/liquidation-map.json in the snapshots of the public site repository (github.com/underkeel/site), every 6 hours from 2026-12-01 15:45 UTC; Coinbase public API, BTC-USD one-minute candles"
+  },
+  {
+   "id": "thirteen_hours",
+   "what": "From the snapshot of 5 Dec 00:22:33 UTC to the Coinbase low at 13:10 UTC: 12 h 47 min; BTC -10.1% on Coinbase, -9.7% at the oracle",
+   "text": [
+    "less than thirteen hours",
+    "By that price the fall was 9.7%, just short of the 10%"
+   ],
+   "value": {
+    "hours": 12.8,
+    "coinbase": -0.10102,
+    "oracle": -0.09685
+   },
+   "unit": "hours",
+   "at": "2026-12-05T13:10Z",
+   "source": "Coinbase public API, BTC-USD one-minute candles; price() of the market oracle, eth_call on mainnet.base.org"
+  },
+  {
+   "id": "six_hours_later",
+   "what": "The next site snapshot after the second reading, 22 Dec 18:23 UTC (commit 96b3bda)",
+   "text": [
+    "with BTC $340 lower, the 10% row held $11.7M",
+    "a small part of $218.9M",
+    "about twice the figure"
+   ],
+   "value": {
+    "btc_usd": 45025.29,
+    "btc_10": 11685157.19
+   },
+   "unit": "USD",
+   "at": "2026-12-22T18:23Z",
+   "source": "Underkeel liquidation map, data/liquidation-map.json in the snapshots of the public site repository (github.com/underkeel/site), every 6 hours from 2026-12-01 15:45 UTC; Coinbase public API, BTC-USD one-minute candles"
+  },
+  {
+   "id": "table1_row6",
+   "what": "Table 1, row 22 Dec 12:23",
+   "text": [
+    "22 Dec 12:23 | $45,366 | $5.6M | $74.3M | $177.6M |"
+   ],
+   "value": {
+    "at": "2026-12-22T12:23:02Z",
+    "commit": "5f74e99",
+    "btc_usd": 45365.77,
+    "btc_10": 5609706.5,
+    "btc_15": 74333603.05,
+    "btc_20": 177623725.54,
+    "markets": 50
+   },
+   "unit": "USD",
+   "at": "2026-12-22T12:23Z",
+   "source": "Underkeel liquidation map, data/liquidation-map.json in the snapshots of the public site repository (github.com/underkeel/site), every 6 hours from 2026-12-01 15:45 UTC; Coinbase public API, BTC-USD one-minute candles"
+  },
+  {
+   "id": "v4",
+   "what": "Date the site moved to Clearance v4",
+   "text": [
+    "Clearance v4 on 17 December"
+   ],
+   "value": "2026-12-17",
+   "unit": "date",
+   "at": "2026-12-17",
+   "source": "website/render.py CHANGELOG"
+  }
+ ]
+}
