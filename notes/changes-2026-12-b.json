@@ -1,0 +1,521 @@
+{
+ "schema": 1,
+ "slug": "changes-2026-12-b",
+ "url": "https://underkeel.xyz/notes/changes-2026-12-b.html",
+ "title": "PRIME/USDC debt doubled, then the cost of a $1M sale hit 60%",
+ "kind": "changes",
+ "snapshot": "2026-12-24T12:23Z",
+ "data_sha256": "6f448f98",
+ "commit": "694c061",
+ "method": "Clearance v4",
+ "published": "2026-12-28T18:23:09Z",
+ "numbers": [
+  {
+   "id": "window",
+   "what": "The snapshots of this review: from the one the third review froze at to the latest",
+   "text": [
+    "15 Dec 12:23",
+    "24 Dec 12:23",
+    "the 15 December column"
+   ],
+   "value": [
+    "2026-12-15T12:23:17Z",
+    "2026-12-24T12:23:01Z"
+   ],
+   "unit": "time",
+   "at": "2026-12-24T12:23Z",
+   "source": "every version of data/exit-depth.json from commit 2afbc35 (2026-12-15T12:23Z) to 694c061 (2026-12-24T12:23Z), 37 snapshots, github.com/underkeel/site"
+  },
+  {
+   "id": "prime_borrow_first",
+   "what": "PRIME/USDC 86%: borrowed at the last review",
+   "text": [
+    "$7.5M"
+   ],
+   "value": 7476295.61,
+   "unit": "USD",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "prime_borrow_last",
+   "what": "PRIME/USDC 86%: borrowed at the latest snapshot",
+   "text": [
+    "$15.3M"
+   ],
+   "value": 15275643.23,
+   "unit": "USD",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98"
+  },
+  {
+   "id": "prime_borrow_ratio",
+   "what": "PRIME/USDC 86%: latest debt over the debt at the last review",
+   "text": [
+    "doubled their debt",
+    "debt doubled"
+   ],
+   "value": 2.0432,
+   "unit": "ratio",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34; data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98"
+  },
+  {
+   "id": "prime_borrow_19dec",
+   "what": "PRIME/USDC 86%: borrowed at the snapshot of 19 Dec 00:22 UTC, already above the latest",
+   "text": [
+    "doubled their debt by 19 December",
+    "Between the last review and 19 December"
+   ],
+   "value": 15593934.62,
+   "unit": "USD",
+   "at": "2026-12-19T00:22Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-19T00:22Z (commit 9bb7a16 of github.com/underkeel/site)"
+  },
+  {
+   "id": "be_86",
+   "what": "Break-even exit cost of an 86% LLTV market: 1 - 1/(1 + bonus), bonus 4.38%",
+   "text": [
+    "4.20%"
+   ],
+   "value": 0.042,
+   "unit": "share",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98; method.html"
+  },
+  {
+   "id": "prime_1m_first",
+   "what": "PRIME/USDC 86%: cost of a $1M PRIME sale at the last review (Clearance v3, KyberSwap's USD values)",
+   "text": [
+    "0.33%"
+   ],
+   "value": 0.003276,
+   "unit": "share",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34"
+  },
+  {
+   "id": "prime_1m_last",
+   "what": "PRIME/USDC 86%: cost of a $1M PRIME sale at the latest snapshot (Clearance v4, against the oracle)",
+   "text": [
+    "49.0%"
+   ],
+   "value": 0.490448,
+   "unit": "share",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98"
+  },
+  {
+   "id": "prime_1m_before_break",
+   "what": "PRIME/USDC 86%: $1M sale cost at the last snapshot before the break, 21 Dec 18:23 UTC",
+   "text": [
+    "On the evening of 21 December, selling $1M of PRIME on Base cost 0.08%"
+   ],
+   "value": 0.000813,
+   "unit": "share",
+   "at": "2026-12-21T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-21T18:23Z (commit 17b95db of github.com/underkeel/site)"
+  },
+  {
+   "id": "prime_1m_at_break",
+   "what": "PRIME/USDC 86%: $1M sale cost at the first snapshot after the break, 22 Dec 00:23 UTC",
+   "text": [
+    "Six hours later",
+    "it cost 59.8%",
+    "the cost of a $1M sale hit 60%"
+   ],
+   "value": 0.597591,
+   "unit": "share",
+   "at": "2026-12-22T00:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-22T00:23Z (commit 116ef66 of github.com/underkeel/site)"
+  },
+  {
+   "id": "prime_1m_midday_24",
+   "what": "PRIME/USDC 86%: cost of a $1M PRIME sale at the latest snapshot (24 Dec 12:23 UTC)",
+   "text": [
+    "$1M still cost 49% at midday on the 24th"
+   ],
+   "value": 0.490448,
+   "unit": "share",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json, snapshot 2026-12-24T12:23Z (commit 694c061) of github.com/underkeel/site"
+  },
+  {
+   "id": "prime_200k_last",
+   "what": "PRIME/USDC 86%: cost of a $200k PRIME sale at the latest snapshot",
+   "text": [
+    "to 0.06%"
+   ],
+   "value": 0.000559,
+   "unit": "share",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98"
+  },
+  {
+   "id": "pool_drop_time",
+   "what": "The block in which the Uniswap v4 PRIME/USDC pool's in-range liquidity fell under half (binary search between the blocks of the 21 Dec 18:23 and 22 Dec 00:23 snapshots)",
+   "text": [
+    "just before midnight UTC",
+    "Late on the 21st",
+    "By the end of the 21st"
+   ],
+   "value": "2026-12-21T23:59:50Z",
+   "unit": "time",
+   "at": "2026-12-21T23:59:50Z",
+   "source": "Base public node mainnet.base.org, eth_call at the block of the snapshots; Uniswap v4 StateView getLiquidity and getSlot0"
+  },
+  {
+   "id": "pool_drop",
+   "what": "Uniswap v4 PRIME/USDC 0.01% pool: share of its in-range liquidity gone in that block; tick and price unchanged",
+   "text": [
+    "61% of the pool's liquidity at the current price disappeared at once",
+    "lost most of its liquidity in a single block"
+   ],
+   "value": 0.6118,
+   "unit": "share",
+   "at": "2026-12-21T23:59:50Z",
+   "source": "Base public node mainnet.base.org, eth_call at the block of the snapshots; Uniswap v4 StateView getLiquidity and getSlot0 one block before and in the block"
+  },
+  {
+   "id": "pool_count",
+   "what": "PRIME pools on Base listed by GeckoTerminal; every PRIME route in the window went through uniswap-v4",
+   "text": [
+    "GeckoTerminal lists a single PRIME pool on Base"
+   ],
+   "value": 1,
+   "unit": "count",
+   "at": "2026-12-24T13:05Z",
+   "source": "GeckoTerminal public API /networks/base/tokens/<PRIME>/pools; venues of data/exit-depth.json"
+  },
+  {
+   "id": "pool_reserve",
+   "what": "Uniswap v4 PRIME/USDC 0.01% pool: reserves in USD by GeckoTerminal at the time of the run",
+   "text": [
+    "GeckoTerminal puts the whole pool at $1.1M"
+   ],
+   "value": 1121344.7736,
+   "unit": "USD",
+   "at": "2026-12-24T13:05Z",
+   "source": "GeckoTerminal public API, reserve_in_usd"
+  },
+  {
+   "id": "held_by_morpho",
+   "what": "PRIME held by Morpho Blue's contract on Base at the latest snapshot, the supply then and Morpho's share of it; Morpho's balance at the first snapshot last",
+   "text": [
+    "97% of its supply on Base sits in Morpho's contract"
+   ],
+   "value": [
+    17940098.774143,
+    18575431.662517,
+    0.9658,
+    8920518.564288
+   ],
+   "unit": "PRIME",
+   "at": "2026-12-24T12:23Z",
+   "source": "Base public node mainnet.base.org, eth_call at the block of the snapshot; PRIME balanceOf(Morpho Blue)"
+  },
+  {
+   "id": "near_first",
+   "what": "PRIME/USDC 86%: collateral in positions with health factor below 1.1 at the last review",
+   "text": [
+    "$4.0M"
+   ],
+   "value": 4017686.78,
+   "unit": "USD",
+   "at": "2026-12-15T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34, near[1.1]"
+  },
+  {
+   "id": "near_last",
+   "what": "PRIME/USDC 86%: collateral in positions with health factor below 1.1 at the latest snapshot",
+   "text": [
+    "$13.9M"
+   ],
+   "value": 13942340.51,
+   "unit": "USD",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98, near[1.1]"
+  },
+  {
+   "id": "hf",
+   "what": "Health factor threshold of the site's near field",
+   "text": [
+    "health factor below 1.1"
+   ],
+   "value": 1.1,
+   "unit": "ratio",
+   "at": "2026-12-24T12:23Z",
+   "source": "method.html; data/exit-depth.json near"
+  },
+  {
+   "id": "ladder",
+   "what": "PRIME/USDC 86%: debt liquidatable after a 10% fall in the oracle price, by the site's ladder",
+   "text": [
+    "A 10% fall in PRIME's oracle price would make $11.2M of this debt liquidatable"
+   ],
+   "value": 11223228.18,
+   "unit": "USD",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98, ladder.debt[0.1]"
+  },
+  {
+   "id": "liq_30d",
+   "what": "PRIME/USDC liquidations in the site's liquidation file at the latest snapshot",
+   "text": [
+    "No PRIME liquidation tested either exit in the past month"
+   ],
+   "value": 0,
+   "unit": "count",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/liquidations.json of the snapshot 2026-12-24T12:23Z (commit 694c061), 2026-11-24 - 2026-12-24, sha256 e2b8a6f7"
+  },
+  {
+   "id": "usde_borrow",
+   "what": "USDe/USDC 91.5%: borrowed at the last review and at the latest snapshot",
+   "text": [
+    "$212.7M",
+    "$226.0M"
+   ],
+   "value": [
+    212739194.83,
+    225960568.38
+   ],
+   "unit": "USD",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34; data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98"
+  },
+  {
+   "id": "usde_1m",
+   "what": "USDe/USDC 91.5%: cost of a $1M USDe sale at the last review and at the latest snapshot",
+   "text": [
+    "37.36%",
+    "32.85%"
+   ],
+   "value": [
+    0.373632,
+    0.32855
+   ],
+   "unit": "share",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34; data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98"
+  },
+  {
+   "id": "usde_ratio",
+   "what": "USDe/USDC 91.5%: latest $1M sale cost over the break-even",
+   "text": [
+    "more than twelve times its break-even"
+   ],
+   "value": 12.88,
+   "unit": "ratio",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98"
+  },
+  {
+   "id": "be_915",
+   "what": "Break-even exit cost of a 91.5% LLTV market",
+   "text": [
+    "2.55%"
+   ],
+   "value": 0.0255,
+   "unit": "share",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98; method.html"
+  },
+  {
+   "id": "loss_count",
+   "what": "Markets in the loss group (website.metrics.breakdown) at the last review and at the latest snapshot",
+   "text": [
+    "17, $320.1M",
+    "15, $344.8M",
+    "three markets left it"
+   ],
+   "value": [
+    17,
+    15
+   ],
+   "unit": "count",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34; data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98"
+  },
+  {
+   "id": "loss_borrow",
+   "what": "Debt in the loss group at the last review and at the latest snapshot",
+   "text": [
+    "$320.1M",
+    "$344.8M"
+   ],
+   "value": [
+    320143428.42,
+    344763562.43
+   ],
+   "unit": "USD",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-15T12:23Z (commit 2afbc35 of github.com/underkeel/site), data sha256 f1a6af34; data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98"
+  },
+  {
+   "id": "method_v4",
+   "what": "The date the site's method set exit cost against the oracle price (Clearance v4)",
+   "text": [
+    "On 17 December the site began",
+    "Clearance v4"
+   ],
+   "value": "2026-12-17",
+   "unit": "time",
+   "at": "2026-12-17T00:23Z",
+   "source": "method.html changelog; first snapshot with exit_basis 2026-12-17T00:23Z"
+  },
+  {
+   "id": "sizes",
+   "what": "Sale sizes of the site",
+   "text": [
+    "$200k",
+    "$1M"
+   ],
+   "value": [
+    200000,
+    1000000
+   ],
+   "unit": "USD",
+   "at": "2026-12-24T12:23Z",
+   "source": "method.html"
+  },
+  {
+   "id": "lltv",
+   "what": "LLTV of the markets named",
+   "text": [
+    "PRIME/USDC 86%",
+    "USDe/USDC 91.5%",
+    "cbZEC/USDC 62.5%",
+    "cbHYPE/USDC 62.5%",
+    "rETH/WETH 94.5%"
+   ],
+   "value": [
+    0.86,
+    0.915,
+    0.625,
+    0.625,
+    0.945
+   ],
+   "unit": "share",
+   "at": "2026-12-24T12:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-24T12:23Z (commit 694c061 of github.com/underkeel/site), data sha256 6f448f98"
+  },
+  {
+   "id": "prime_200k_before_break",
+   "what": "Exit cost of a $200k PRIME sale in the last snapshot before the pool lost its liquidity",
+   "text": [
+    "$200k went from 0.03%"
+   ],
+   "value": 0.000275,
+   "unit": "share",
+   "at": "2026-12-21T18:23Z",
+   "source": "data/exit-depth.json of the snapshot 2026-12-21T18:23Z (commit 17b95db of github.com/underkeel/site)"
+  },
+  {
+   "id": "hastra_guide",
+   "what": "How PRIME is turned into USDC on Base, by the issuer: unstaking to wYLDS is immediate (§4.4), wYLDS to USDC is a request the operator completes after KYC/AML and sanctions checks, one open request per address (§4.2). The PRIME contract named there has the name, supply and Morpho balance measured in §4 of MEASURE.md",
+   "text": [
+    "turned back at once into wYLDS",
+    "home equity loans"
+   ],
+   "value": [
+    "§4.2",
+    "§4.4"
+   ],
+   "unit": "text",
+   "at": "2026-12-24T13:20Z",
+   "source": "Hastra, Curator Integration Guide for Base (github.com/provenance-io/hastra-eth-vault, docs/CURATOR_INTEGRATION_BASE.md); help.hastra.io, 'What is PRIME' (yield from HELOC lending)"
+  },
+  {
+   "id": "hastra_payouts",
+   "what": "wYLDS redemption requests paid in USDC since the first one in the window, 30 November 16:38 UTC",
+   "text": [
+    "Hastra paid 88 requests"
+   ],
+   "value": 88,
+   "unit": "requests",
+   "at": "2026-12-26T23:50Z",
+   "source": "RedemptionRequested and RedemptionCompleted events of the wYLDS vault 0x85ADB3Fd...3cf4 on Base, blocks 62193675-75693675, public node base-rpc.publicnode.com"
+  },
+  {
+   "id": "hastra_open_request",
+   "what": "wYLDS redemption request of 25 December 16:18 UTC, paid 26 December 05:12 UTC, 12.9 hours later; the requester is the address with the most payouts, 31 of 88",
+   "text": [
+    "waited 13 hours for $21.6k requested on 25 December"
+   ],
+   "value": 21569.18,
+   "unit": "USDC",
+   "at": "2026-12-26T23:50Z",
+   "source": "RedemptionRequested and RedemptionCompleted events of the wYLDS vault 0x85ADB3Fd...3cf4 on Base, blocks 62193675-75693675, public node base-rpc.publicnode.com"
+  },
+  {
+   "id": "hastra_first_request",
+   "what": "First wYLDS redemption request in the search window (which starts on 25 November, block 62193675), 30 November 16:38 UTC, and the last payout, 26 December 21:11 UTC",
+   "text": [
+    "From 30 November through 26 December"
+   ],
+   "value": [
+    "2026-11-30T16:38Z",
+    "2026-12-26T21:11Z"
+   ],
+   "unit": "time",
+   "at": "2026-12-26T23:50Z",
+   "source": "RedemptionRequested and RedemptionCompleted events of the wYLDS vault 0x85ADB3Fd...3cf4 on Base, blocks 62193675-75693675, public node base-rpc.publicnode.com"
+  },
+  {
+   "id": "hastra_wait_median",
+   "what": "Median wait between a wYLDS redemption request and its payout",
+   "text": [
+    "half within 48 minutes"
+   ],
+   "value": 47.8,
+   "unit": "minutes",
+   "at": "2026-12-26T23:50Z",
+   "source": "RedemptionRequested and RedemptionCompleted events of the wYLDS vault 0x85ADB3Fd...3cf4 on Base, blocks 62193675-75693675, public node base-rpc.publicnode.com"
+  },
+  {
+   "id": "hastra_wait_82_of_88",
+   "what": "Longest wait among the 82 fastest of the 88 payouts; the other six took 1.9, 2.4, 2.6, 5.9, 12.9 and 24.8 hours",
+   "text": [
+    "all but six within 71"
+   ],
+   "value": 70.5,
+   "unit": "minutes",
+   "at": "2026-12-26T23:50Z",
+   "source": "RedemptionRequested and RedemptionCompleted events of the wYLDS vault 0x85ADB3Fd...3cf4 on Base, blocks 62193675-75693675, public node base-rpc.publicnode.com"
+  },
+  {
+   "id": "hastra_largest",
+   "what": "Largest wYLDS redemption paid in the window (15 December, 66 minutes)",
+   "text": [
+    "The largest payout was $203k"
+   ],
+   "value": 203112.04,
+   "unit": "USDC",
+   "at": "2026-12-26T23:50Z",
+   "source": "RedemptionRequested and RedemptionCompleted events of the wYLDS vault 0x85ADB3Fd...3cf4 on Base, blocks 62193675-75693675, public node base-rpc.publicnode.com"
+  },
+  {
+   "id": "hastra_addresses",
+   "what": "Payouts out of 88 received by the four most frequent addresses (31, 20, 17 and 14); five more addresses received the other six",
+   "text": [
+    "Four addresses received 82 of the 88 payouts"
+   ],
+   "value": 82,
+   "unit": "payouts",
+   "at": "2026-12-26T23:50Z",
+   "source": "RedemptionRequested and RedemptionCompleted events of the wYLDS vault 0x85ADB3Fd...3cf4 on Base, blocks 62193675-75693675, public node base-rpc.publicnode.com"
+  },
+  {
+   "id": "hastra_slow_recent",
+   "what": "Of the six payouts slower than 71 minutes, those requested on 24-26 December: 24.12 14:12 (2.6 h), 25.12 16:18 (12.9 h), 26.12 05:20 (5.9 h), 26.12 15:15 (1.9 h), all from the most frequent address",
+   "text": [
+    "Four of those six date from 24-26 December"
+   ],
+   "value": 4,
+   "unit": "payouts",
+   "at": "2026-12-26T23:50Z",
+   "source": "RedemptionRequested and RedemptionCompleted events of the wYLDS vault 0x85ADB3Fd...3cf4 on Base, blocks 62193675-75693675, public node base-rpc.publicnode.com"
+  }
+ ]
+}
