@@ -1,0 +1,332 @@
+{
+ "schema": 1,
+ "slug": "house-token-interest-dec-2026",
+ "url": "https://underkeel.xyz/notes/house-token-interest-dec-2026.html",
+ "title": "None of this $1,277 of bad debt was ever lent",
+ "kind": "market",
+ "snapshot": "2026-12-29T00:24Z",
+ "data_sha256": "3a1c0059",
+ "method": "Clearance v4",
+ "published": "2026-12-29T12:23:07Z",
+ "numbers": [
+  {
+   "id": "written_off",
+   "what": "Bad debt written off by the liquidations of 28 December",
+   "text": [
+    "$1,277 of bad debt"
+   ],
+   "value": 1276.986659,
+   "unit": "USDC",
+   "at": "2026-12-28T08:00Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "drawn",
+   "what": "Upper bound on what the open loans had drawn: their debt on 16 July, interest to that day included",
+   "text": [
+    "had drawn $320 at most",
+    "The $320 and the $1 share"
+   ],
+   "value": 320.431894,
+   "unit": "USDC",
+   "at": "2026-07-16T14:51Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "price",
+   "what": "Oracle price of the token in the December blocks read",
+   "text": [
+    "The oracle prices it at about $10",
+    "within a cent of that",
+    "priced at $10 back then"
+   ],
+   "value": {
+    "70000000": 10.000745855625912,
+    "76271539": 10.002119849280856,
+    "76271540": 10.002119849280856,
+    "76272323": 10.002119849280856,
+    "76567035": 10.00198359338624
+   },
+   "at": "2026-12-29T00:24Z",
+   "source": "The market's oracle, read from a public Base node"
+  },
+  {
+   "id": "limit",
+   "what": "Most debt one token can back: price x 86%, and the largest loan per token among the nine",
+   "text": [
+    "In an 86% market you can borrow at most $8.60 against one token",
+    "nobody had borrowed more than $8.60 against one"
+   ],
+   "value": {
+    "limit": 8.601823070381537,
+    "largest_per_token": 8.602661995158345
+   },
+   "at": "2026-07-16T14:51Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "used",
+   "what": "Share of the market lent out from 16 July, and the rate model's target",
+   "text": [
+    "to have 90% of a market lent out",
+    "sat at 94.7%"
+   ],
+   "value": {
+    "target": 0.9,
+    "used": 0.9467908574257281
+   },
+   "at": "2026-07-16T14:51Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "rate",
+   "what": "Borrow rate a year on 16 July and at the ceiling, and the days it took to double",
+   "text": [
+    "about every eleven days",
+    "6.9% a year in mid-July, 481% by 20 September"
+   ],
+   "value": {
+    "july": 0.06851432902056419,
+    "ceiling": 4.807451445543685,
+    "doubling_days": 10.814023714182591,
+    "ceiling_reached": "2026-09-20 22:31:15.943365+00:00"
+   },
+   "at": "2026-09-20T22:31Z",
+   "source": "The formula of Morpho's adaptive rate model, run forward from the market's state on 16 July"
+  },
+  {
+   "id": "untouched",
+   "what": "Last transaction before December, and the first deposit after it",
+   "text": [
+    "After 16 July nobody touched the market",
+    "On 17 December somebody paid one cent",
+    "no withdrawals after 16 July"
+   ],
+   "value": {
+    "last": "2026-07-16 14:51:19",
+    "next": [
+     "2026-12-17 21:47:35",
+     0.01
+    ]
+   },
+   "at": "2026-12-17T21:47Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "interest_booked",
+   "what": "Interest the contract added on 17 December, and the same by formula",
+   "text": [
+    "added five months of unpaid interest on the spot, $1,058.20, to what borrowers owed",
+    "gives December's $1,058.20 to the cent"
+   ],
+   "value": {
+    "booked": 1058.196567,
+    "formula": 1058.1965675267759
+   },
+   "at": "2026-12-17T21:47Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "row_july",
+   "what": "Market state, 16 July",
+   "text": [
+    "| 16 Jul 14:51 | $338.44 | $320.43 | $18.01 |"
+   ],
+   "value": {
+    "supplied": 338.439996,
+    "borrowed": 320.431894,
+    "free": 18.008102000000008
+   },
+   "unit": "USDC",
+   "at": "2026-07-16T14:51Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "row_before",
+   "what": "Market state before the liquidations, interest to that minute included",
+   "text": [
+    "| 28 Dec, before 07:58 | $1,715.76 | $1,694.31 | $21.45 |"
+   ],
+   "value": {
+    "supplied": 1715.762514,
+    "borrowed": 1694.314412,
+    "free": 21.448102000000063
+   },
+   "unit": "USDC",
+   "at": "2026-12-28T07:58Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "row_after",
+   "what": "Market state after the liquidations",
+   "text": [
+    "| 28 Dec 08:00 | $438.78 | $373.39 | $65.40 |"
+   ],
+   "value": {
+    "supplied": 438.780487,
+    "borrowed": 373.385009,
+    "free": 65.39547799999997
+   },
+   "unit": "USDC",
+   "at": "2026-12-28T08:00Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "liquidated",
+   "what": "Tokens liquidated and USDC repaid, in all and per token",
+   "text": [
+    "On 28 December a small Morpho market",
+    "43 tokens in all",
+    "Each token brought in $9.58",
+    "That repaid $412",
+    "the 43 tokens were pledged again, and $368 of the $412"
+   ],
+   "value": {
+    "tokens": 43,
+    "repaid": 412.027376,
+    "written_off": 1276.986659,
+    "per_token": 9.582032,
+    "borrowers": 9,
+    "borrowed_again": 368.08
+   },
+   "at": "2026-12-28T08:00Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "largest_loan",
+   "what": "When the largest loan passed its limit",
+   "text": [
+    "against 20 tokens, had passed its limit around 30 August"
+   ],
+   "value": "2026-08-30 19:51",
+   "at": "2026-08-30T19:51Z",
+   "source": "The formula of Morpho's adaptive rate model, run forward from the market's state on 16 July, at a token price of $10"
+  },
+  {
+   "id": "bonus",
+   "what": "Liquidation bonus on all the tokens: their oracle value less the USDC repaid",
+   "text": [
+    "the bonus on all 43 was about $18"
+   ],
+   "value": 18.06377751907678,
+   "unit": "USDC",
+   "at": "2026-12-28T08:00Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "vault_share",
+   "what": "Value of one vault share: at most this when bought before 16 July, just before the liquidations, after them",
+   "text": [
+    "cost about $1 when the old deposits went in",
+    "it stood at $5.08, and after them at $1.30",
+    "Even $1.30 is partly a promise"
+   ],
+   "value": {
+    "july_at_most": 1.0039137806089191,
+    "before": 5.076704648416854,
+    "after": 1.2982909456900424,
+    "now": 1.302115698278011
+   },
+   "at": "2026-12-28T08:00Z",
+   "source": "The vault's contract on Base, read from a public Base node"
+  },
+  {
+   "id": "late_deposit",
+   "what": "Paid into the vault by one new depositor, and its value now",
+   "text": [
+    "paid in $3.44 between 17 and 25 December",
+    "the deposit was worth 96 cents",
+    "they paid more than $4 a share"
+   ],
+   "value": {
+    "paid": 3.44,
+    "worth": 0.961295892688874,
+    "deposits": [
+     [
+      "2026-12-17 21:47:35",
+      0.01
+     ],
+     [
+      "2026-12-17 23:17:33",
+      0.24
+     ],
+     [
+      "2026-12-23 04:23:25",
+      1.0
+     ],
+     [
+      "2026-12-24 07:02:00",
+      0.51
+     ],
+     [
+      "2026-12-25 05:51:53",
+      1.68
+     ]
+    ],
+    "paid_per_share": 4.66
+   },
+   "unit": "USDC",
+   "at": "2026-12-29T00:24Z",
+   "source": "The vault's contract on Base, read from a public Base node"
+  },
+  {
+   "id": "free_now",
+   "what": "USDC lenders could withdraw, and the borrow rate",
+   "text": [
+    "On the 29th, after two small repayments, lenders could withdraw $73.90",
+    "at 188% a year"
+   ],
+   "value": {
+    "free": 73.89547799999997,
+    "rate": 1.8817683222087538,
+    "repayments": {
+     "count": 2,
+     "usdc": 8.5
+    }
+   },
+   "at": "2026-12-29T00:24Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "ceiling",
+   "what": "USDC markets on Base with at least $100 borrowed: how many stand at the rate ceiling and how full they are",
+   "text": [
+    "I have 111 USDC markets on Base on record with this rate model and at least $100 borrowed, and 45 were there, all of them more than 99% lent out",
+    "25 of them hold 99% of the debt on the books, and none of those is on Morpho's list",
+    "what backs those 45 markets"
+   ],
+   "value": {
+    "markets_asked": 3325,
+    "markets": 111,
+    "at_ceiling": 45,
+    "and_99_used": 45,
+    "booked": 3314465665.246604,
+    "with_pending": 8109165325.604851,
+    "largest_25": 3281054308.767839,
+    "largest_25_on_list": 0
+   },
+   "at": "2026-12-29T00:24Z",
+   "source": "Morpho Blue on Base, read from a public Base node; Morpho's list of 101 Base markets, 29 December 00:00:58 UTC"
+  },
+  {
+   "id": "growth_to_july",
+   "what": "Growth of the price of a debt share from the market's opening to 16 July; a supply share grew less",
+   "text": [
+    "less than half a percent by July"
+   ],
+   "value": 0.003913780608919115,
+   "at": "2026-07-16T14:51Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  },
+  {
+   "id": "log_window",
+   "what": "First day of market events the node gave",
+   "text": [
+    "from before 8 December"
+   ],
+   "value": "2026-12-08T22:23Z",
+   "at": "2026-12-08T22:23Z",
+   "source": "Morpho Blue on Base, read from a public Base node"
+  }
+ ]
+}
