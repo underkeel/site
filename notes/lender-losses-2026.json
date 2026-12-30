@@ -1,0 +1,522 @@
+{
+ "schema": 1,
+ "slug": "lender-losses-2026",
+ "url": "https://underkeel.xyz/notes/lender-losses-2026.html",
+ "title": "Morpho's listed Base markets have lost $6,114 in 2026, most in an hour",
+ "kind": "market",
+ "snapshot": "2026-12-28T23:59Z",
+ "data_sha256": "11564689",
+ "method": "Clearance v4",
+ "published": "2026-12-30T00:23:04Z",
+ "numbers": [
+  {
+   "id": "total",
+   "what": "Bad debt written off by liquidations in listed markets, 1 January to 28 December",
+   "text": [
+    "$6,114",
+    "wrote off $6,114 of bad debt"
+   ],
+   "value": 6114.09,
+   "unit": "USD",
+   "at": "2026-12-28T23:59Z",
+   "source": "Morpho API (api.morpho.org/graphql), every Liquidate transaction in Morpho Blue on Base from 1 January 2026, markets Morpho listed on 25 December; write-offs in USD at Morpho's hourly price of the loan token; 25 December 19:35 to 28 December 23:59 UTC from the same contract's Liquidate events (base-rpc.publicnode.com, blocks 75184687-76560121): no bad debt in listed markets, 343.30 USDC repaid"
+  },
+  {
+   "id": "repaid",
+   "what": "Debt repaid by the same liquidations, USDC loans only",
+   "text": [
+    "They repaid more than $924M, counting USDC loans alone"
+   ],
+   "value": 924116725.19,
+   "unit": "USDC",
+   "at": "2026-12-28T23:59Z",
+   "source": "Morpho API (api.morpho.org/graphql), every Liquidate transaction in Morpho Blue on Base from 1 January 2026, markets Morpho listed on 25 December; write-offs in USD at Morpho's hourly price of the loan token; 25 December 19:35 to 28 December 23:59 UTC from the same contract's Liquidate events (base-rpc.publicnode.com, blocks 75184687-76560121): no bad debt in listed markets, 343.30 USDC repaid"
+  },
+  {
+   "id": "three_months",
+   "what": "USDC repaid in February (162.4M), June (100.3M) and November (218.2M)",
+   "text": [
+    "repaid $481M between them"
+   ],
+   "value": 480857449.67,
+   "unit": "USDC",
+   "at": "2026-12-25T19:35Z",
+   "source": "Morpho API (api.morpho.org/graphql), every Liquidate transaction in Morpho Blue on Base from 1 January 2026, markets Morpho listed on 25 December; write-offs in USD at Morpho's hourly price of the loan token"
+  },
+  {
+   "id": "jan_nov",
+   "what": "Written off from January through November",
+   "text": [
+    "the write-offs came to two cents"
+   ],
+   "value": 0.020417,
+   "unit": "USD",
+   "at": "2026-12-25T19:35Z",
+   "source": "Morpho API (api.morpho.org/graphql), every Liquidate transaction in Morpho Blue on Base from 1 January 2026, markets Morpho listed on 25 December; write-offs in USD at Morpho's hourly price of the loan token"
+  },
+  {
+   "id": "window",
+   "what": "First and last write-off of $1 or more: 23:04:46 and 00:00:40 UTC",
+   "text": [
+    "nearly all of it inside one hour on the night of 4 December"
+   ],
+   "value": [
+    "2026-12-04T23:04:46Z",
+    "2026-12-05T00:00:40Z"
+   ],
+   "at": "2026-12-28T23:59Z",
+   "source": "Morpho API (api.morpho.org/graphql), every Liquidate transaction in Morpho Blue on Base from 1 January 2026, markets Morpho listed on 25 December; write-offs in USD at Morpho's hourly price of the loan token; 25 December 19:35 to 28 December 23:59 UTC from the same contract's Liquidate events (base-rpc.publicnode.com, blocks 75184687-76560121): no bad debt in listed markets, 343.30 USDC repaid"
+  },
+  {
+   "id": "cbeth_usdc",
+   "what": "Written off in cbETH/USDC 86% and its share of the total",
+   "text": [
+    "$5,939, or 97% of the $6,114, fell on one market, cbETH/USDC 86%"
+   ],
+   "value": {
+    "usd": 5939.0,
+    "share": 0.971
+   },
+   "at": "2026-12-28T23:59Z",
+   "source": "Morpho API (api.morpho.org/graphql), every Liquidate transaction in Morpho Blue on Base from 1 January 2026, markets Morpho listed on 25 December; write-offs in USD at Morpho's hourly price of the loan token; 25 December 19:35 to 28 December 23:59 UTC from the same contract's Liquidate events (base-rpc.publicnode.com, blocks 75184687-76560121): no bad debt in listed markets, 343.30 USDC repaid"
+  },
+  {
+   "id": "cbeth_eurc",
+   "what": "Written off in cbETH/EURC 86%",
+   "text": [
+    "most of the rest on its EURC twin"
+   ],
+   "value": 175.02,
+   "unit": "USD",
+   "at": "2026-12-28T23:59Z",
+   "source": "Morpho API (api.morpho.org/graphql), every Liquidate transaction in Morpho Blue on Base from 1 January 2026, markets Morpho listed on 25 December; write-offs in USD at Morpho's hourly price of the loan token; 25 December 19:35 to 28 December 23:59 UTC from the same contract's Liquidate events (base-rpc.publicnode.com, blocks 75184687-76560121): no bad debt in listed markets, 343.30 USDC repaid"
+  },
+  {
+   "id": "cbbtc",
+   "what": "Bad debt of cbBTC/USDC 86%, 3-5 December",
+   "text": [
+    "The big cbBTC/USDC market had practically no bad debt"
+   ],
+   "value": 2.8e-05,
+   "unit": "USDC",
+   "at": "2026-12-28T23:59Z",
+   "source": "OnchainBeat, 6 December 2026; Morpho API, my count of the same events; 25 December 19:35 to 28 December 23:59 UTC from the same contract's Liquidate events (base-rpc.publicnode.com, blocks 75184687-76560121): no bad debt in listed markets, 343.30 USDC repaid"
+  },
+  {
+   "id": "t1_2240",
+   "what": "cbETH/USDC 86% at 22:40 UTC: supplied, free to withdraw, value of $100,000 lent at 22:40",
+   "text": [
+    "22:40",
+    "$922k",
+    "$162k",
+    "$100,000"
+   ],
+   "value": {
+    "supplied": 922233,
+    "free": 161838,
+    "worth": 100000
+   },
+   "unit": "USD",
+   "at": "2026-12-04T22:40Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "t1_2300",
+   "what": "cbETH/USDC 86% at 23:00 UTC: supplied, free to withdraw, value of $100,000 lent at 22:40",
+   "text": [
+    "23:00",
+    "$749k",
+    "$3",
+    "$100,000"
+   ],
+   "value": {
+    "supplied": 748993,
+    "free": 3,
+    "worth": 100000
+   },
+   "unit": "USD",
+   "at": "2026-12-04T23:00Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "t1_2307",
+   "what": "cbETH/USDC 86% at 23:07 UTC: supplied, free to withdraw, value of $100,000 lent at 22:40",
+   "text": [
+    "23:07",
+    "$695k",
+    "$227k",
+    "$99,534"
+   ],
+   "value": {
+    "supplied": 694505,
+    "free": 227103,
+    "worth": 99534
+   },
+   "unit": "USD",
+   "at": "2026-12-04T23:07Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "t1_2333",
+   "what": "cbETH/USDC 86% at 23:33 UTC: supplied, free to withdraw, value of $100,000 lent at 22:40",
+   "text": [
+    "23:33",
+    "$757k",
+    "$311k",
+    "$99,534"
+   ],
+   "value": {
+    "supplied": 756664,
+    "free": 310950,
+    "worth": 99534
+   },
+   "unit": "USD",
+   "at": "2026-12-04T23:33Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "t1_2334",
+   "what": "cbETH/USDC 86% at 23:34 UTC: supplied, free to withdraw, value of $100,000 lent at 22:40",
+   "text": [
+    "23:34",
+    "$450k",
+    "$4k",
+    "$99,534"
+   ],
+   "value": {
+    "supplied": 449571,
+    "free": 3858,
+    "worth": 99534
+   },
+   "unit": "USD",
+   "at": "2026-12-04T23:34Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "t1_0001",
+   "what": "cbETH/USDC 86% at 00:01 UTC: supplied, free to withdraw, value of $100,000 lent at 22:40",
+   "text": [
+    "00:01",
+    "$449k",
+    "$6k",
+    "$98,948"
+   ],
+   "value": {
+    "supplied": 449427,
+    "free": 6406,
+    "worth": 98948
+   },
+   "unit": "USD",
+   "at": "2026-12-05T00:01Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "peg",
+   "what": "Oracle price of cbETH over oracle price of WETH at 22:40",
+   "text": [
+    "normally worth a little more than one ETH"
+   ],
+   "value": 1.1437,
+   "at": "2026-12-04T22:40Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "cbeth_fall",
+   "what": "Oracle price of cbETH/USDC 86% at 22:40:00 and 23:04:45",
+   "text": [
+    "the market's oracle marked it down 24.3%"
+   ],
+   "value": {
+    "from": 1712.33,
+    "to": 1296.85,
+    "fall": 0.2426
+   },
+   "at": "2026-12-04T23:04Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "weth_fall",
+   "what": "Largest fall of the WETH/USDC 86% oracle from 22:40, minute reads to 00:10",
+   "text": [
+    "The oracle of WETH/USDC 86% fell 11.1% at most between 22:40 and 00:10"
+   ],
+   "value": {
+    "from": 1497.18,
+    "to": 1331.37,
+    "fall": 0.1107
+   },
+   "at": "2026-12-04T23:09Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "weth_loss",
+   "what": "Written off in WETH/USDC 86%",
+   "text": [
+    "wrote off less than a cent in 2026"
+   ],
+   "value": 0.007571,
+   "unit": "USD",
+   "at": "2026-12-28T23:59Z",
+   "source": "Morpho API (api.morpho.org/graphql), every Liquidate transaction in Morpho Blue on Base from 1 January 2026, markets Morpho listed on 25 December; write-offs in USD at Morpho's hourly price of the loan token; 25 December 19:35 to 28 December 23:59 UTC from the same contract's Liquidate events (base-rpc.publicnode.com, blocks 75184687-76560121): no bad debt in listed markets, 343.30 USDC repaid"
+  },
+  {
+   "id": "rule",
+   "what": "Fall past the liquidation line at which the collateral stops covering debt and bonus: 1 - LLTV x LIF",
+   "text": [
+    "At 86% the price can drop 10.2% below a position's liquidation price before lenders lose anything",
+    "At 77% the room is 17.3%"
+   ],
+   "value": {
+    "86": 0.1023,
+    "77": 0.1729
+   },
+   "at": "2026-12-25T19:35Z",
+   "source": "Morpho Blue: LIF = 1 / (0.3 x LLTV + 0.7), 1.0438 at 86% and 1.0741 at 77%"
+  },
+  {
+   "id": "cbeth77_fall",
+   "what": "Largest fall of the cbETH/USDC 77% market's own oracle from 22:40, minute reads",
+   "text": [
+    "its oracle fell 22.3%"
+   ],
+   "value": {
+    "from": 1705.88,
+    "to": 1325.17,
+    "fall": 0.2232
+   },
+   "at": "2026-12-04T23:03Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "cbeth77_loss",
+   "what": "Written off in cbETH/USDC 77%",
+   "text": [
+    "wrote off four cents"
+   ],
+   "value": 0.044115,
+   "unit": "USD",
+   "at": "2026-12-28T23:59Z",
+   "source": "Morpho API (api.morpho.org/graphql), every Liquidate transaction in Morpho Blue on Base from 1 January 2026, markets Morpho listed on 25 December; write-offs in USD at Morpho's hourly price of the loan token; 25 December 19:35 to 28 December 23:59 UTC from the same contract's Liquidate events (base-rpc.publicnode.com, blocks 75184687-76560121): no bad debt in listed markets, 343.30 USDC repaid"
+  },
+  {
+   "id": "pool",
+   "what": "ETH in the largest of the five cbETH/ETH pools checked on Base (Aerodrome Slipstream), 22:40 and 22:56",
+   "text": [
+    "By 22:56 the largest of five cbETH/ETH pools I checked on Base held 1.7 ETH, down from 124"
+   ],
+   "value": {
+    "22:40": 123.86,
+    "22:56": 1.7
+   },
+   "unit": "ETH",
+   "at": "2026-12-04T22:56Z",
+   "source": "Pool balances on Base at archive blocks, read from mainnet.base.org"
+  },
+  {
+   "id": "uncovered",
+   "what": "Debt of four positions with almost no collateral left, minute reads 23:16-23:33",
+   "text": [
+    "By 23:16 four positions owed $2,667 against less than a dollar of cbETH"
+   ],
+   "value": 2667.1,
+   "unit": "USD",
+   "at": "2026-12-04T23:33Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "left",
+   "what": "Fall of the supplied amount between 23:33 and 23:34",
+   "text": [
+    "in the minute after 23:33, $307k left the market, two fifths of all the money in it"
+   ],
+   "value": {
+    "usd": 307092,
+    "share": 0.406
+   },
+   "at": "2026-12-04T23:34Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "loss_left",
+   "what": "Change of the supply share's value, 22:40 to 23:33",
+   "text": [
+    "was down 0.47%"
+   ],
+   "value": -0.004656,
+   "at": "2026-12-04T23:33Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "loss_stayed",
+   "what": "Change of the supply share's value, 22:40 to 00:01",
+   "text": [
+    "1.05% down",
+    "was down 1.05%"
+   ],
+   "value": -0.010518,
+   "at": "2026-12-05T00:01Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "today",
+   "what": "Value of a supply share now against 22:40 on 4 December",
+   "text": [
+    "On 26 December a supply share was still worth 0.75% less than before that night"
+   ],
+   "value": -0.007481,
+   "at": "2026-12-26T00:52Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "vault",
+   "what": "1.05% of a tenth of the deposits",
+   "text": [
+    "A vault with a tenth of its deposits there would have shown a dip of about 0.1%"
+   ],
+   "value": 0.00105,
+   "at": "2026-12-26T00:52Z",
+   "source": "arithmetic on the figure above"
+  },
+  {
+   "id": "weth_free",
+   "what": "WETH/USDC 86% at 23:08: supplied minus borrowed, and supplied",
+   "text": [
+    "At 23:08 that night WETH/USDC 86% had $549 free to withdraw out of $82.3M",
+    "A minute later it was $4.3M"
+   ],
+   "value": {
+    "free": 549,
+    "supplied": 82346958,
+    "free_2309": 4314580
+   },
+   "unit": "USD",
+   "at": "2026-12-04T23:08Z",
+   "source": "Morpho Blue on Base: market(bytes32), oracle price() and position(bytes32,address) at archive blocks, once a minute, read from mainnet.base.org"
+  },
+  {
+   "id": "listed_day",
+   "what": "The day the list of markets was read",
+   "text": [
+    "I count markets that Morpho listed on 29 December"
+   ],
+   "value": "2026-12-29",
+   "at": "2026-12-29T00:01Z",
+   "source": "Morpho Read API, markets with listed=true on Base, 101 of them, 29 December 00:00:58 UTC; all 64 listed markets with a liquidation in 2026 up to 25 December are still on it"
+  },
+  {
+   "id": "unlisted",
+   "what": "Written off in wbCOIN, PT-apxUSD-18JUN2026, weETH and USR markets that Morpho does not list",
+   "text": [
+    "Outside the list I found about $12,270 written off in four markets with real tokens",
+    "wrote off about twice as much bad debt in real tokens"
+   ],
+   "value": 12270.98,
+   "unit": "USD",
+   "at": "2026-12-28T23:59Z",
+   "source": "Morpho API (api.morpho.org/graphql), every Liquidate transaction in Morpho Blue on Base from 1 January 2026, markets outside Morpho's list; write-offs in USD at Morpho's hourly price of the loan token; 25 to 28 December from the same contract's Liquidate events (base-rpc.publicnode.com, blocks 75184687-76560121): 20.69 USDC in wbCOIN/USDC"
+  },
+  {
+   "id": "unlisted_house",
+   "what": "Written off in WXRWA1/USDC 86% (0xe1e2f0eb...), not on Morpho's list on 29 December: more was repaid than its loans had drawn, so the write-off is interest",
+   "text": [
+    "wrote off $1,277, all of it unpaid interest"
+   ],
+   "value": 1276.99,
+   "unit": "USD",
+   "at": "2026-12-28T08:00Z",
+   "source": "Morpho Blue Liquidate events on Base, blocks 76271540 and 76272323 (base-rpc.publicnode.com): 412.03 USDC repaid; the loans drew 320.43 USDC at most"
+  },
+  {
+   "id": "open",
+   "what": "Listed positions owing more than their collateral is worth (lowest health factor 1.0002 of 67,590 positions)",
+   "text": [
+    "On 25 December Morpho's API, up to 40 minutes behind, showed no listed position owing more than its collateral was worth"
+   ],
+   "value": 0,
+   "at": "2026-12-25T19:45Z",
+   "source": "Morpho API, positions with debt in the 101 listed markets, read 2026-12-25 19:45:54 UTC"
+  },
+  {
+   "id": "moonwell",
+   "what": "Bad debt of Moonwell on Base, 15 February 2026",
+   "text": [
+    "Moonwell, about $1.78M",
+    "February's cbETH loss on Base was a different protocol"
+   ],
+   "value": 1780000.0,
+   "unit": "USD",
+   "at": "2026-02-18T12:00Z",
+   "source": "The Block, 18 February 2026"
+  },
+  {
+   "id": "biggest_month",
+   "what": "USDC repaid by liquidations in listed markets, December to the 25th against November, the next largest",
+   "text": [
+    "December, the biggest month, brought the rest"
+   ],
+   "value": {
+    "dec": 355700000.0,
+    "nov": 218200000.0
+   },
+   "unit": "USDC",
+   "at": "2026-12-28T23:59Z",
+   "source": "Morpho API, liquidations in the 101 listed markets on Base; 25 December 19:35 to 28 December 23:59 UTC from the same contract's Liquidate events (base-rpc.publicnode.com, blocks 75184687-76560121): no bad debt in listed markets, 343.30 USDC repaid"
+  },
+  {
+   "id": "oracles_apart",
+   "what": "cbETH price by the oracles of cbETH/USDC 86% and 77%: 23:03:00, then block 66175551 (23:04:45), the one before the first write-off",
+   "text": [
+    "At 23:03 they agreed, and just before the first write-off this one read $1,297 and the other $1,466"
+   ],
+   "value": {
+    "23:03": [
+     1324,
+     1325.17
+    ],
+    "23:04:45": [
+     1296.85,
+     1466
+    ]
+   },
+   "unit": "USD",
+   "at": "2026-12-04T23:04Z",
+   "source": "Morpho Blue state and market oracles on Base, public node mainnet.base.org"
+  },
+  {
+   "id": "still",
+   "what": "Share value unchanged (1.108214 to 1.108217) from 23:16 to the write-off at 23:44:06",
+   "text": [
+    "For the next 28 minutes the share price stood still"
+   ],
+   "value": 28,
+   "unit": "minutes",
+   "at": "2026-12-04T23:44Z",
+   "source": "Morpho Blue state and market oracles on Base, public node mainnet.base.org"
+  },
+  {
+   "id": "split",
+   "what": "Fall of a share if the $307k had stayed: 1 - (1 - 0.004656) x (1 - 2,666.91 / 756,664)",
+   "text": [
+    "had that money stayed, both would have ended 0.82% down"
+   ],
+   "value": -0.00816,
+   "unit": "share",
+   "at": "2026-12-05T00:01Z",
+   "source": "Morpho Blue state and market oracles on Base, public node mainnet.base.org"
+  },
+  {
+   "id": "unlisted_paper",
+   "what": "Nominal bad debt outside the list, and the part in the markets with sUSDX collateral (7 write-offs)",
+   "text": [
+    "The rest there is $2.6B on paper, $0.9B of it in"
+   ],
+   "value": {
+    "all": 2556757419.67,
+    "susdx": 903562256.22
+   },
+   "unit": "USD",
+   "at": "2026-12-25T19:35Z",
+   "source": "Morpho API, 81 unlisted markets on Base, amounts at the API's prices"
+  }
+ ]
+}
