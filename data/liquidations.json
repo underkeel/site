@@ -3,17 +3,17 @@
  "days": 30,
  "since": "2026-12-02",
  "until": "2027-01-01",
- "count": 25539,
- "bonus_usd": 16778348.647803184,
+ "count": 25540,
+ "bonus_usd": 16778352.153923307,
  "auction_bonus_usd": 10523460.394088145,
  "auction_bids_usd": 6323708.041460069,
- "repaid_usd": 357933737.3196947,
+ "repaid_usd": 357933817.3031486,
  "bad_debt_usd": 6113.808390545045,
  "pairs": [
   {
    "pair": "cbBTC/USDC",
-   "count": 14647,
-   "bonus_usd": 14286682.121240925,
+   "count": 14648,
+   "bonus_usd": 14286685.627361048,
    "auction_bonus_usd": 8933258.148493916
   },
   {
@@ -410,8 +410,8 @@
   },
   {
    "day": "2027-01-01",
-   "bonus_usd": 0.0,
-   "repaid_usd": 0.0,
+   "bonus_usd": 3.506120123343905,
+   "repaid_usd": 79.9834539200341,
    "bad_debt_usd": 0.0
   }
  ]
